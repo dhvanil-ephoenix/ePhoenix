@@ -1,0 +1,1118 @@
+{
+  "path": "/services/marketing-automation",
+  "url": "https://www.ephoenixsolutions.com/services/marketing-automation",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Marketing Automation Agency | ePhoenix Solutions",
+    "description": "Transform your CRM from a static database into an AI-enhanced revenue engine that unifies marketing, sales, and success.",
+    "canonical": "https://www.ephoenixsolutions.com/services/marketing-automation",
+    "robots": "index, follow",
+    "ogTitle": "Marketing Automation Agency | ePhoenix Solutions",
+    "ogDescription": "Transform your CRM from a static database into an AI-enhanced revenue engine that unifies marketing, sales, and success.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Marketing+Automation+Agency+%7C+ePhoenix+Solutions&description=Transform+your+CRM+from+a+static+database+into+an+AI-enhanced+revenue+engine+that+unifies+marketing%2C+sales%2C+and+success.&category=Services"
+  },
+  "h1": "Fix Your Lead-to-Sales Gap with Marketing Automation & CRM Services",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Fix Your Lead-to-Sales Gap with",
+      "url": "https://www.ephoenixsolutions.com/services/marketing-automation"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you implement CRM systems?",
+      "answer": "Yes. HubSpot, Salesforce, etc."
+    },
+    {
+      "question": "Can you automate lead nurturing?",
+      "answer": "Yes, we build Drip Campaigns and multi-channel workflows that engage prospects based on their real-time behavior and intent signals."
+    },
+    {
+      "question": "Do you integrate tools?",
+      "answer": "Yes, we use APIs and Webhooks to seamlessly connect your CRM with your website, ad platforms, and third-party internal tools."
+    },
+    {
+      "question": "Can you improve conversion rates?",
+      "answer": "Through automation and scoring."
+    },
+    {
+      "question": "Do you provide analytics?",
+      "answer": "Yes. Full reporting dashboards"
+    },
+    {
+      "question": "Can you automate 'Post-Purchase' follow-ups?",
+      "answer": "Yes, we set up automated retention workflows to improve customer LTV (Lifetime Value) through personalized reviews and up-sell triggers."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Fix Your Lead-to-Sales Gap with Marketing Automation & CRM Services",
+      "intro": [
+        "Growth fails when systems can’t keep up with leads, leading to manual friction and lost opportunities. At ePhoenix, we transform your CRM from a static database into an AI-enhanced revenue engine that unifies marketing, sales, and success. By automating the routine to elevate the human, we close the lead-to-sale gap and allow you to scale and close more deals without increasing your headcount."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "The solution is not hiring more people. It's engineering better systems. We build Always-On sales engines that nurture, score, and route leads automatically - so no opportunity goes cold."
+      ],
+      "items": [
+        {
+          "title": "The 'Leaky Funnel' Problem",
+          "text": [
+            "Most funnels don't break at the top. They leak in the middle. Revenue slips away quietly."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Leads Sit Untouched",
+          "text": [
+            "Prospects lose interest while waiting in overflowing inboxes - first-mover advantage lost."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Delayed Follow-Ups",
+          "text": [
+            "Manual processes mean hours or days pass before a lead hears from your team."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Data Entry Kills Selling Time",
+          "text": [
+            "Reps spend 30-40% of their day on admin tasks instead of closing deals."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Stale Customer Data",
+          "text": [
+            "Outdated records lead to wrong messaging, missed triggers, and embarrassing outreach."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Marketing Campaigns Operate In Isolation",
+          "text": [
+            "Marketing and sales operate in silos, creating disconnected customer journeys and missed revenue opportunities."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/marketing_automation/crm_ecosystem.webp",
+          "alt": "Leaky Funnel Concept"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/marketing_automation/automation_engine.webp",
+          "alt": "Automation Engine"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The 2026 Shift: The Agentic CRM",
+          "text": [
+            "Traditional CRMs store information. Modern CRMs act on it. Your CRM becomes an intelligent assistant - not a passive tool."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Our CRM & Automation Capabilities",
+          "text": [
+            "From CRM implementation to autonomous lead nurturing - we engineer the full revenue stack."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "CRM Implementation & Migration",
+          "text": [
+            "HubSpot, Salesforce, Pipedrive",
+            "Data cleansing & field mapping",
+            "Process redesign & integration validation"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Autonomous Lead Nurturing",
+          "text": [
+            "Email sequences on content downloads",
+            "LinkedIn outreach by engagement",
+            "SMS for high-intent prospects",
+            "Behavioral-based retargeting"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Lead Scoring & Predictive Insights",
+          "text": [
+            "Engagement depth scoring",
+            "Website behavior tracking",
+            "Historical close pattern modeling"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Sales Enablement Automation",
+          "text": [
+            "Proposal generation & contracts",
+            "Task creation automation",
+            "Deal stage alerts"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Revenue Operations (RevOps) Alignment",
+          "text": [
+            "Synchronize data across departments",
+            "Standardize lifecycle stages",
+            "Automated marketing-to-sales handoffs"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "HubSpot, Salesforce, Pipedrive",
+          "Data cleansing & field mapping",
+          "Process redesign & integration validation"
+        ],
+        [
+          "Email sequences on content downloads",
+          "LinkedIn outreach by engagement",
+          "SMS for high-intent prospects",
+          "Behavioral-based retargeting"
+        ],
+        [
+          "Engagement depth scoring",
+          "Website behavior tracking",
+          "Historical close pattern modeling"
+        ],
+        [
+          "Proposal generation & contracts",
+          "Task creation automation",
+          "Deal stage alerts"
+        ],
+        [
+          "Synchronize data across departments",
+          "Standardize lifecycle stages",
+          "Automated marketing-to-sales handoffs"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The ePhoenix Engine-Building Framework",
+          "text": [
+            "A structured 4-step process that transforms your marketing and sales infrastructure into a scalable revenue engine."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Discovery & Journey Mapping",
+          "text": [
+            "We analyze your entire customer lifecycle - from first touchpoint to retention. We identify automation gaps, friction points, and revenue leaks across every stage.",
+            "First touchpoint analysis",
+            "Qualification process audit",
+            "Onboarding & retention mapping"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "First touchpoint analysis",
+          "Qualification process audit",
+          "Onboarding & retention mapping"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Hyper-Personalization at Scale",
+          "text": [
+            "We implement AI-driven personalization systems that generate content tailored to every lead's unique context-without the manual overhead."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "If your CRM feels like a storage system instead of a growth engine, it's time for transformation."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "B2B Tech Companies",
+          "text": [
+            "You manage long sales cycles and complex buying committees. Our CRM ecosystems unify your sales, marketing, and CS teams into one intelligent revenue operation."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "High-Growth Startups",
+          "text": [
+            "You need scalable systems before expanding headcount. We build automation infrastructure that grows with you - without adding operational overhead."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Enterprise Marketing Teams",
+          "text": [
+            "You want to consolidate fragmented tools into a clean, modern MarTech stack. We architect the integrations and workflows that make your existing tools actually work together."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Built by Technical Architects, Not Tool Installers",
+          "text": [
+            "Our technical background allows us to build systems that process-oriented consultants simply cannot. Automation without structure creates chaos. Automation with architecture creates scale."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "From Leads to Lifetime Value",
+          "text": [
+            "In 2026, competitive advantage lies in speed of follow-up, quality of personalization, accuracy of data, and alignment between teams."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 10,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our marketing automation services"
+      ],
+      "items": [
+        {
+          "title": "Do you implement CRM systems?",
+          "text": [
+            "Yes. HubSpot, Salesforce, etc."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you automate lead nurturing?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you integrate tools?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you improve conversion rates?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you provide analytics?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you automate 'Post-Purchase' follow-ups?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 11,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/marketing_automation/crm_ecosystem.webp",
+      "alt": "Leaky Funnel Concept"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/marketing_automation/automation_engine.webp",
+      "alt": "Automation Engine"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Fix Your Lead-to-Sales Gap with",
+      "description": "Transform your CRM from a static database into an AI-enhanced revenue engine that unifies marketing, sales, and success.",
+      "url": "https://www.ephoenixsolutions.com/services/marketing-automation",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fix Your Lead-to-Sales Gap with"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fix Your Lead-to-Sales Gap with",
+          "item": "https://www.ephoenixsolutions.com/services/marketing-automation"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you implement CRM systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. HubSpot, Salesforce, etc."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you automate lead nurturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we build Drip Campaigns and multi-channel workflows that engage prospects based on their real-time behavior and intent signals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you integrate tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we use APIs and Webhooks to seamlessly connect your CRM with your website, ad platforms, and third-party internal tools."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you improve conversion rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Through automation and scoring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide analytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Full reporting dashboards"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you automate 'Post-Purchase' follow-ups?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we set up automated retention workflows to improve customer LTV (Lifetime Value) through personalized reviews and up-sell triggers."
+          }
+        }
+      ]
+    }
+  ]
+}

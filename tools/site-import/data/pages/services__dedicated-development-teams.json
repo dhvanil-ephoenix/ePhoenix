@@ -1,0 +1,1123 @@
+{
+  "path": "/services/dedicated-development-teams",
+  "url": "https://www.ephoenixsolutions.com/services/dedicated-development-teams",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Hire Dedicated Development Team | ePhoenix Solutions",
+    "description": "Deploy autonomous engineering squads with senior developers, designers, QA, and DevOps through Dedicated Development Teams by ePhoenix Solutions.",
+    "canonical": "https://www.ephoenixsolutions.com/services/dedicated-development-teams",
+    "robots": "index, follow",
+    "ogTitle": "Hire Dedicated Development Team | ePhoenix Solutions",
+    "ogDescription": "Deploy autonomous engineering squads with senior developers, designers, QA, and DevOps through Dedicated Development Teams by ePhoenix Solutions.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Hire+Dedicated+Development+Team+%7C+ePhoenix+Solutions&description=Deploy+autonomous+engineering+squads+with+senior+developers%2C+designers%2C+QA%2C+and+DevOps+through+Dedicated+Development+Teams+by+ePhoenix+Solutions.&category=Services"
+  },
+  "h1": "Fully Autonomous, Dedicated Engineering Squads",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Fully Autonomous,",
+      "url": "https://www.ephoenixsolutions.com/services/dedicated-development-teams"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the team composition?",
+      "answer": "A standard squad includes a Tech Lead/Architect, Senior Developers, QA, and a Project Manager. We adjust roles based on your specific product requirements."
+    },
+    {
+      "question": "How do you manage communication?",
+      "answer": "We use Slack/Teams for daily communication, Jira for sprint management, and conduct regular video standups to ensure complete transparency."
+    },
+    {
+      "question": "What if a team member isn't a good fit?",
+      "answer": "We offer a zero-friction replacement guarantee. If a developer isn't matching your expectations, we provide an immediate senior replacement at no extra cost."
+    },
+    {
+      "question": "Who owns the Intellectual Property?",
+      "answer": "You do. 100%. All source code, assets, and documentation are legally transferred to you upon completion, protected by strict NDAs."
+    },
+    {
+      "question": "What happens when the project ends?",
+      "answer": "We facilitate a complete knowledge transfer phase. Alternatively, many clients retain a scaled-down maintenance squad to ensure ongoing platform stability."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Fully Autonomous, Dedicated Engineering Squads",
+      "intro": [
+        "Stop micro-managing external developers. ePhoenix provides dedicated, self-governing teams of senior-level engineers, product designers, and DevOps architects who take complete ownership of your product. We integrate directly into your workflows, assume full accountability for delivery, and scale your technical capability without the overhead of building an internal department."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The Management Overhead Problem",
+      "intro": [
+        "Founders and technical leaders often spend more time managing engineers than shaping the future of the company. Strategy becomes secondary - your most valuable time gets consumed by operational friction.",
+        "Time drained on:",
+        "Our self-governing squad:",
+        "“You stay focused on growth and direction. We handle execution.”"
+      ],
+      "items": [
+        {
+          "title": "Built for the 2026 Engineering Reality",
+          "text": [
+            "AI-assisted workflows",
+            "Automated quality gates",
+            "Continuous deployment",
+            "Scalable architecture",
+            "Our teams operate within a shared AI-enabled development infrastructure that includes:",
+            "Standardized AI coding copilots",
+            "Automated CI/CD pipelines",
+            "Consistent code review protocols",
+            "Integrated testing frameworks",
+            "“Velocity without compromise.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Modern development demands:",
+          "text": [
+            "AI-assisted workflows",
+            "Automated quality gates",
+            "Continuous deployment",
+            "Scalable architecture",
+            "Our teams operate within a shared AI-enabled development infrastructure that includes:",
+            "Standardized AI coding copilots",
+            "Automated CI/CD pipelines",
+            "Consistent code review protocols",
+            "Integrated testing frameworks",
+            "“Velocity without compromise.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-enabled infrastructure:",
+          "text": [
+            "AI-assisted workflows",
+            "Automated quality gates",
+            "Continuous deployment",
+            "Scalable architecture",
+            "Our teams operate within a shared AI-enabled development infrastructure that includes:",
+            "Standardized AI coding copilots",
+            "Automated CI/CD pipelines",
+            "Consistent code review protocols",
+            "Integrated testing frameworks",
+            "“Velocity without compromise.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "This ensures:",
+          "text": [
+            "AI-assisted workflows",
+            "Automated quality gates",
+            "Continuous deployment",
+            "Scalable architecture",
+            "Our teams operate within a shared AI-enabled development infrastructure that includes:",
+            "Standardized AI coding copilots",
+            "Automated CI/CD pipelines",
+            "Consistent code review protocols",
+            "Integrated testing frameworks",
+            "“Velocity without compromise.”"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Reviewing pull requests manually",
+          "Resolving internal blockers",
+          "Clarifying tickets repeatedly",
+          "Coordinating between design, dev, and QA"
+        ],
+        [
+          "Manages its own sprints",
+          "Proposes solutions proactively",
+          "Tracks performance metrics",
+          "Takes accountability for delivery"
+        ],
+        [
+          "AI-assisted workflows",
+          "Automated quality gates",
+          "Continuous deployment",
+          "Scalable architecture"
+        ],
+        [
+          "Standardized AI coding copilots",
+          "Automated CI/CD pipelines",
+          "Consistent code review protocols",
+          "Integrated testing frameworks"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The Anatomy of an ePhoenix Dedicated Team",
+          "text": [
+            "A high-performing product requires more than developers. It requires ownership at every layer - from architecture to deployment."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Strategic Lead",
+          "text": [
+            "Your team includes a senior technical leader who ensures long-term sustainability - not short-term hacks."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Full-Stack Engineers",
+          "text": [
+            "Every engineer is senior-level. No hidden juniors. Experienced developers who:"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "UI/UX & Product Designers",
+          "text": [
+            "Design is not an afterthought. A great product must feel effortless. Your team includes product designers who:"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "QA & DevOps Engineers",
+          "text": [
+            "Quality and reliability are automated - not manual. Performance, security, and uptime are engineered from the start. Your team ensures:"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The Team-as-a-Service (TaaS) Framework",
+          "text": [
+            "Structure prevents future chaos. Improvement is ongoing. Our disciplined 4-phase process ensures alignment before the first line of code."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Knowledge Immersion",
+          "text": [
+            "Alignment precedes execution. Before writing a single line of code, we deep-dive into your world.",
+            "Business objectives",
+            "User personas",
+            "Competitive landscape",
+            "Technical constraints"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Framework Setup",
+          "text": [
+            "We establish the communication, tooling, and process scaffolding that prevents future chaos.",
+            "Communication channels (Slack, Teams)",
+            "Project management (Jira or equivalent)",
+            "Code standards and review protocols",
+            "Security and access controls"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Agile Execution",
+          "text": [
+            "Our teams operate in disciplined sprints. You always know where the product stands. No surprises.",
+            "Weekly demos",
+            "Transparent progress tracking",
+            "Clearly defined deliverables",
+            "Proactive issue escalation"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Continuous Optimization",
+          "text": [
+            "Through regular retrospectives, we refine everything that makes the team faster, cleaner, and more effective.",
+            "Velocity improvements",
+            "Workflow efficiency",
+            "Code quality standards",
+            "Process bottleneck removal"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Business objectives",
+          "User personas",
+          "Competitive landscape",
+          "Technical constraints"
+        ],
+        [
+          "Communication channels (Slack, Teams)",
+          "Project management (Jira or equivalent)",
+          "Code standards and review protocols",
+          "Security and access controls"
+        ],
+        [
+          "Weekly demos",
+          "Transparent progress tracking",
+          "Clearly defined deliverables",
+          "Proactive issue escalation"
+        ],
+        [
+          "Velocity improvements",
+          "Workflow efficiency",
+          "Code quality standards",
+          "Process bottleneck removal"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "If managing fragmented freelancers has become exhausting, this is your upgrade."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Series A/B Startups",
+          "text": [
+            "Build and scale your core product while focusing on fundraising and market expansion."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Non-Tech Enterprises",
+          "text": [
+            "Require a full engineering department without the overhead of building one internally."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Product Managers",
+          "text": [
+            "Want a cohesive team that executes reliably without constant oversight and status chasing."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Autonomous Squads, Outcome-Based Delivery",
+          "text": [
+            "Our teams do not wait for tickets. They act like internal product owners - not outsourced labor. You gain initiative, not dependency.",
+            "Suggest feature enhancements",
+            "Identify technical debt early",
+            "Recommend architecture improvements",
+            "Highlight performance risks"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "IP & Security Maturity",
+          "text": [
+            "Your intellectual property is protected under strict protocols. We build systems that meet modern privacy and regulatory expectations. Your code. Your data. Your ownership.",
+            "Secure repository management",
+            "Access controls",
+            "Encrypted communication",
+            "Data compliance alignment"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Seniority Guarantee",
+          "text": [
+            "We do not structure teams where juniors hide behind a single senior lead. Every team member is experienced, vetted, and accountable. We operate with a boutique engineering mindset - not a volume-based staffing model.",
+            "“Our teams have delivered complex, secure, high-availability platforms where performance and precision were non-negotiable. That standard applies to your product.”",
+            "A dedicated team gives you:",
+            "You gain a product engine that runs efficiently - without constant supervision."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Assemble Your Dedicated Team",
+          "text": [
+            "Let's build a self-managed, senior-level engineering squad aligned with your product vision and ready to deliver outcomes - not just code."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Suggest feature enhancements",
+          "Identify technical debt early",
+          "Recommend architecture improvements",
+          "Highlight performance risks"
+        ],
+        [
+          "Secure repository management",
+          "Access controls",
+          "Encrypted communication",
+          "Data compliance alignment"
+        ]
+      ],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [],
+      "items": [
+        {
+          "title": "What is the team composition?",
+          "text": [
+            "A standard squad includes a Tech Lead/Architect, Senior Developers, QA, and a Project Manager. We adjust roles based on your specific product requirements."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you manage communication?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What if a team member isn't a good fit?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Who owns the Intellectual Property?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What happens when the project ends?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Fully Autonomous,",
+      "description": "Deploy autonomous engineering squads with senior developers, designers, QA, and DevOps through Dedicated Development Teams by ePhoenix Solutions.",
+      "url": "https://www.ephoenixsolutions.com/services/dedicated-development-teams",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fully Autonomous,"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fully Autonomous,",
+          "item": "https://www.ephoenixsolutions.com/services/dedicated-development-teams"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the team composition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard squad includes a Tech Lead/Architect, Senior Developers, QA, and a Project Manager. We adjust roles based on your specific product requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage communication?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use Slack/Teams for daily communication, Jira for sprint management, and conduct regular video standups to ensure complete transparency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a team member isn't a good fit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We offer a zero-friction replacement guarantee. If a developer isn't matching your expectations, we provide an immediate senior replacement at no extra cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the Intellectual Property?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do. 100%. All source code, assets, and documentation are legally transferred to you upon completion, protected by strict NDAs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when the project ends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We facilitate a complete knowledge transfer phase. Alternatively, many clients retain a scaled-down maintenance squad to ensure ongoing platform stability."
+          }
+        }
+      ]
+    }
+  ]
+}

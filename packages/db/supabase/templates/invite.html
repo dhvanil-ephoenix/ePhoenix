@@ -1,0 +1,12 @@
+<h2>You have been invited to the admin</h2>
+<p>An owner has given you access to the website admin.</p>
+<p>
+  <a
+    href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&amp;type=invite&amp;next=/dashboard/account"
+  >
+    Accept the invitation and choose a password
+  </a>
+</p>
+<p>
+  The link works once and expires after 24 hours. If you were not expecting it, ignore this email.
+</p>

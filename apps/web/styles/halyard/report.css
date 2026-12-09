@@ -1,0 +1,383 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the report section and its scroll scene. #report is .hx-report; svh gaps are clamped. */
+
+@layer sections {
+  .hx-report {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: start;
+    gap: 6vw;
+    padding: clamp(74px, 16svh, 120px) var(--space-1) clamp(64px, 14svh, 112px);
+  }
+  .hx-report .report__cover {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    background: var(--color-10);
+    box-shadow: var(--shadow-1);
+  }
+  .hx-report .report__title {
+    position: absolute;
+    left: 8%;
+    top: 9%;
+    font-size: clamp(18px, 1.9vw, 28px);
+  }
+  .hx-report .report__badge {
+    position: absolute;
+    right: 7%;
+    top: 9%;
+  }
+  .hx-report .report__arrow {
+    position: absolute;
+    left: 0;
+    right: 6%;
+    top: 37%;
+    height: 40%;
+  }
+  .hx-report .report__logo {
+    position: absolute;
+    left: 8%;
+    bottom: 7%;
+  }
+  /* ePhoenix: the site logo image on the cover, at the wordmark's size. */
+  .hx-report .report__logo-image {
+    width: auto;
+    height: clamp(18px, 1.8vw, 26px);
+  }
+  .hx-report .report__bit {
+    position: absolute;
+  }
+  .hx-report .report__bit:nth-of-type(1) {
+    width: 15%;
+    height: 9%;
+    left: 24%;
+    top: 50%;
+  }
+  .hx-report .report__bit:nth-of-type(2) {
+    width: 9%;
+    height: 7%;
+    left: 56%;
+    top: 45%;
+  }
+  .hx-report .report__bit:nth-of-type(3) {
+    width: 12%;
+    height: 8%;
+    left: 71%;
+    top: 64%;
+  }
+  .hx-report .report__body {
+    display: grid;
+    gap: 30px;
+  }
+  .hx-report .report__lead {
+    max-width: 34rem;
+  }
+  .hx-report .report__chapters {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 3vw;
+  }
+  .hx-report .report__chapter {
+    position: relative;
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    padding: 14px 0;
+  }
+  .hx-report .report__chapter .m-rule {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .hx-report .report__num {
+    color: var(--color-9);
+    min-width: 1.4em;
+  }
+  .hx-report .report__form {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 18px;
+    margin-top: 10px;
+  }
+  .hx-report .report__form .m-btn {
+    justify-self: start;
+  }
+  .hx-report .report__status {
+    grid-column: 1 / -1;
+    min-height: 1.55em;
+  }
+  @media (max-width: 860px) {
+    .hx-report {
+      grid-template-columns: minmax(0, 1fr);
+      gap: clamp(37px, 8svh, 64px);
+    }
+    .hx-report .report__cover {
+      width: min(100%, 420px);
+    }
+    .hx-report .report__chapters {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-report .report__form {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] {
+    --ease-power2-inout: linear(
+      0,
+      0.0001,
+      0.0005,
+      0.0017,
+      0.004,
+      0.0078,
+      0.0135,
+      0.0214,
+      0.032,
+      0.0456,
+      0.0625,
+      0.0832,
+      0.108,
+      0.1373,
+      0.1715,
+      0.2109,
+      0.256,
+      0.3071,
+      0.3645,
+      0.4287,
+      0.5,
+      0.5713,
+      0.6355,
+      0.6929,
+      0.744,
+      0.7891,
+      0.8285,
+      0.8627,
+      0.892,
+      0.9168,
+      0.9375,
+      0.9544,
+      0.968,
+      0.9786,
+      0.9865,
+      0.9922,
+      0.996,
+      0.9983,
+      0.9995,
+      0.9999,
+      1
+    );
+  }
+  [data-8b-live] .hx-report .report__cover {
+    view-timeline: --report-t1 block;
+    view-timeline-inset: 0;
+  }
+  [data-8b-live] .hx-report .m-arrow__shaft,
+  [data-8b-live] .hx-report .m-arrow__upper,
+  [data-8b-live] .hx-report .m-arrow__lower,
+  [data-8b-live] .hx-report .report__cover > i:nth-of-type(-n + 3) {
+    animation-timeline: --report-t1;
+    animation-timing-function: var(--ease-power2-inout);
+    animation-fill-mode: both;
+    transform: none;
+  }
+  [data-8b-live] .hx-report .m-arrow__shaft {
+    animation-range: cover 18vh cover calc(41.6667% + 1.3333vh);
+  }
+  [data-8b-live] .hx-report .m-arrow__upper {
+    animation-range: cover calc(3.3333% + 16.6667vh) cover 45%;
+  }
+  [data-8b-live] .hx-report .m-arrow__lower {
+    animation-range: cover calc(5.8333% + 15.6667vh) cover calc(47.5% - 1vh);
+  }
+  [data-8b-live] .hx-report .report__cover > i:nth-of-type(-n + 3) {
+    animation-range: cover calc(8.3333% + 14.6667vh) cover calc(50% - 2vh);
+  }
+  @keyframes report-span-m-arrow-part-translate-d {
+    0% {
+      translate: -57.676% -22vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-span-m-arrow-part-translate-m {
+    0% {
+      translate: -20vw -22vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-span-m-arrow-part-rotate {
+    0% {
+      rotate: -32deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes report-span-m-arrow-part-translate-2-d {
+    0% {
+      translate: 86.514% -30vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-span-m-arrow-part-translate-2-m {
+    0% {
+      translate: 30vw -30vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-span-m-arrow-part-rotate-2 {
+    0% {
+      rotate: 72deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes report-span-m-arrow-part-translate-3-d {
+    0% {
+      translate: 74.979% 20vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-span-m-arrow-part-translate-3-m {
+    0% {
+      translate: 26vw 20vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-span-m-arrow-part-rotate-3 {
+    0% {
+      rotate: -84deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes report-i-m-bit-translate-d {
+    0% {
+      translate: -253.007% -34vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-i-m-bit-translate-m {
+    0% {
+      translate: -14vw -34vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-i-m-bit-rotate {
+    0% {
+      rotate: -40deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes report-i-m-bit-translate-2-d {
+    0% {
+      translate: 1024.377% -12vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-i-m-bit-translate-2-m {
+    0% {
+      translate: 34vw -12vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-i-m-bit-rotate-2 {
+    0% {
+      rotate: 50deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes report-i-m-bit-translate-3-d {
+    0% {
+      translate: 497.033% 22vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-i-m-bit-translate-3-m {
+    0% {
+      translate: 22vw 22vh;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes report-i-m-bit-rotate-3 {
+    0% {
+      rotate: -60deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @media (min-width: 861px) {
+    [data-8b-live] .hx-report .m-arrow__shaft {
+      animation-name: report-span-m-arrow-part-translate-d, report-span-m-arrow-part-rotate;
+    }
+    [data-8b-live] .hx-report .m-arrow__upper {
+      animation-name: report-span-m-arrow-part-translate-2-d, report-span-m-arrow-part-rotate-2;
+    }
+    [data-8b-live] .hx-report .m-arrow__lower {
+      animation-name: report-span-m-arrow-part-translate-3-d, report-span-m-arrow-part-rotate-3;
+    }
+    [data-8b-live] .hx-report .report__cover > i:nth-of-type(1) {
+      animation-name: report-i-m-bit-translate-d, report-i-m-bit-rotate;
+    }
+    [data-8b-live] .hx-report .report__cover > i:nth-of-type(2) {
+      animation-name: report-i-m-bit-translate-2-d, report-i-m-bit-rotate-2;
+    }
+    [data-8b-live] .hx-report .report__cover > i:nth-of-type(3) {
+      animation-name: report-i-m-bit-translate-3-d, report-i-m-bit-rotate-3;
+    }
+  }
+  @media (max-width: 860px) {
+    [data-8b-live] .hx-report .m-arrow__shaft {
+      animation-name: report-span-m-arrow-part-translate-m, report-span-m-arrow-part-rotate;
+    }
+    [data-8b-live] .hx-report .m-arrow__upper {
+      animation-name: report-span-m-arrow-part-translate-2-m, report-span-m-arrow-part-rotate-2;
+    }
+    [data-8b-live] .hx-report .m-arrow__lower {
+      animation-name: report-span-m-arrow-part-translate-3-m, report-span-m-arrow-part-rotate-3;
+    }
+    [data-8b-live] .hx-report .report__cover > i:nth-of-type(1) {
+      animation-name: report-i-m-bit-translate-m, report-i-m-bit-rotate;
+    }
+    [data-8b-live] .hx-report .report__cover > i:nth-of-type(2) {
+      animation-name: report-i-m-bit-translate-2-m, report-i-m-bit-rotate-2;
+    }
+    [data-8b-live] .hx-report .report__cover > i:nth-of-type(3) {
+      animation-name: report-i-m-bit-translate-3-m, report-i-m-bit-rotate-3;
+    }
+  }
+}

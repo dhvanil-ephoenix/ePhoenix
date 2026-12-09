@@ -1,0 +1,20 @@
+{
+  "site": "https://www.ephoenixsolutions.com",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "pages": 64,
+  "failures": [],
+  "faqs": 158,
+  "media": 0,
+  "byGroup": {
+    "/": 1,
+    "/about": 1,
+    "/blog": 4,
+    "/case-studies": 7,
+    "/clients": 1,
+    "/contact": 1,
+    "/industries": 8,
+    "/privacy-policy": 1,
+    "/services": 39,
+    "/terms-of-use": 1
+  }
+}

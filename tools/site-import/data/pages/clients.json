@@ -1,0 +1,964 @@
+{
+  "path": "/clients",
+  "url": "https://www.ephoenixsolutions.com/clients",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Our Trusted Client's List | ePhoenix Solutions",
+    "description": "Companies across healthcare, fintech, SaaS, and logistics partner with ePhoenix Solutions for reliable engineering and scalable digital products that support real business operations.",
+    "canonical": "https://www.ephoenixsolutions.com/clients",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "ogTitle": "Our Trusted Client's List | ePhoenix Solutions",
+    "ogDescription": "Companies across healthcare, fintech, SaaS, logistics, and more have chosen ePhoenix as their engineering partner.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Our+Trusted+Client%27s+List+%7C+ePhoenix+Solutions&description=Companies+across+healthcare%2C+fintech%2C+SaaS%2C+and+logistics+partner+with+ePhoenix+Solutions+for+reliable+engineering+and+scalable+digital+products+that+&category=ePhoenix+Solutions"
+  },
+  "h1": "Partnerships That Drive Real Outcomes",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Our Clients",
+      "url": "https://www.ephoenixsolutions.com/clients"
+    }
+  ],
+  "faqs": [],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Partnerships That Drive Real Outcomes",
+      "intro": [
+        "From seed-stage startups to Fortune 500 enterprises - ePhoenix has delivered precision-engineered software that scales. Every client is a long-term partner, not a transaction."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "Trusted by Teams Around the World",
+      "intro": [
+        "From startups building their first product to enterprises scaling mission-critical systems.",
+        "Bhimani Exports",
+        "Exports & Trade",
+        "India",
+        "Element Engineering",
+        "Engineering",
+        "HRF Incubation Centre",
+        "Incubation & Startup",
+        "iBhimani",
+        "P.B. Tractors Pvt. Ltd.",
+        "Automotive",
+        "Poisedon Overseas LLP",
+        "Transport",
+        "Shiva Enterprise",
+        "Enterprise",
+        "Doolen Strategic Partners",
+        "Learning",
+        "US",
+        "The Bullion Jewellers Association",
+        "Jewellers & Association",
+        "India Bullion & Jewellery",
+        "Metal Market INDIA Daily Rate",
+        "Ukani Industries",
+        "Chemical",
+        "MDLink",
+        "Healthcare",
+        "Caribbean",
+        "Motive",
+        "Digital Therapeutics",
+        "Frami",
+        "Employee Engagement / Health Tech",
+        "Norway",
+        "Pavitra Kailash Yatra",
+        "Travel & Tourism",
+        "New Way Tourism",
+        "B-Smart",
+        "Web Development",
+        "Netherlands"
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/bhimani_exports.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani.webp",
+          "alt": "iBhimani"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_ltd.webp",
+          "alt": "P.B. Tractors Pvt. Ltd."
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/shiva_enterprise.webp",
+          "alt": "Shiva Enterprise"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/doolen_strategy_partners.webp",
+          "alt": "Doolen Strategic Partners"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers Association"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/booleanspot.webp",
+          "alt": "India Bullion & Jewellery"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/metal_market_india_daily_rate.webp",
+          "alt": "Metal Market INDIA Daily Rate"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/ukani_industries.webp",
+          "alt": "Ukani Industries"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link.webp",
+          "alt": "MDLink"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/motive.webp",
+          "alt": "Motive"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/frami.webp",
+          "alt": "Frami"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/pky.webp",
+          "alt": "Pavitra Kailash Yatra"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/new_way_tourism.webp",
+          "alt": "New Way Tourism"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/bsmart.webp",
+          "alt": "B-Smart"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Bhimani Exports Exports & Trade India",
+          "href": "https://bhimaniexports.com/"
+        },
+        {
+          "label": "Element Engineering Engineering India",
+          "href": "https://www.elementengg.com/"
+        },
+        {
+          "label": "HRF Incubation Centre Incubation & Startup India",
+          "href": "https://www.hrfic.in/"
+        },
+        {
+          "label": "iBhimani Exports & Trade India",
+          "href": "https://ibhimani.com/"
+        },
+        {
+          "label": "P.B. Tractors Pvt. Ltd. Automotive India",
+          "href": "https://www.pbtractorparts.com/"
+        },
+        {
+          "label": "Shiva Enterprise Enterprise India",
+          "href": "https://shivaenterprise.in/"
+        },
+        {
+          "label": "Doolen Strategic Partners Learning US",
+          "href": "https://getdoolen.com/"
+        },
+        {
+          "label": "The Bullion Jewellers Association Jewellers & Association India",
+          "href": "https://play.google.com/store/apps/details?id=com.thebullionandjewelleryassodelhi"
+        },
+        {
+          "label": "India Bullion & Jewellery Jewellers & Association India",
+          "href": "https://play.google.com/store/apps/details?id=com.booleanspot"
+        },
+        {
+          "label": "Metal Market INDIA Daily Rate Jewellers & Association India",
+          "href": "https://play.google.com/store/apps/details?id=com.bullion.sunshine"
+        },
+        {
+          "label": "Ukani Industries Chemical India",
+          "href": "https://ukaniindustries.com/"
+        },
+        {
+          "label": "MDLink Healthcare Caribbean",
+          "href": "https://www.themdlink.com/"
+        },
+        {
+          "label": "Motive Digital Therapeutics US",
+          "href": "https://mymotive.com/"
+        },
+        {
+          "label": "Frami Employee Engagement / Health Tech Norway",
+          "href": "https://www.frami.eco/"
+        },
+        {
+          "label": "Pavitra Kailash Yatra Travel & Tourism India",
+          "href": "https://pavitrakailashyatra.com/"
+        },
+        {
+          "label": "New Way Tourism Travel & Tourism India",
+          "href": "https://newwaytourism.com/"
+        },
+        {
+          "label": "B-Smart Web Development Netherlands",
+          "href": "https://b-smart.biz/"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Outcomes We've Engineered for Our Clients",
+      "intro": [
+        "Beyond delivery - we engineer measurable competitive advantage. Here are the kinds of wins our clients talk about at board meetings."
+      ],
+      "items": [
+        {
+          "title": "99.99% Infrastructure Reliability",
+          "text": [
+            "For MDLink, we refactored the entire cloud architecture to support mission-critical healthcare data pipelines. The result was a HIPAA-compliant, battle-hardened system with zero unplanned downtime."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "35% Operational Cost Reduction",
+          "text": [
+            "Automated logistics pipelines for LogiTrack reduced manual overhead, eliminated redundant compute, and optimized server utilization - saving six figures annually."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "200x User Scale - No Crashes",
+          "text": [
+            "RetailIQ scaled from 10,000 to 2 million daily active users in under eight months. No platform crashes. No emergency war rooms. Just clean, horizontal scale."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "3x Faster Time-to-Market",
+          "text": [
+            "Reduced development cycles from quarterly releases to weekly deployments for three separate product teams - enabling faster feature iteration without sacrificing quality."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Engineer-to-Engineer Partnership",
+          "text": [
+            "We don't just provide headcount - we integrate into your sprint cycles, mentor internal engineers, and provide technical leadership that permanently elevates team velocity."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix.",
+        "\"Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.\"",
+        "Jon Doolen",
+        "Founder & CEO, Doolen Strategic Partners",
+        "\"ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.\"",
+        "Ché Bowen",
+        "Chief Executive Officer, MDLink",
+        "\"ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.\"",
+        "Bhimani Exports",
+        "Founder & CEO, Bhimani Exports",
+        "\"Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.\"",
+        "Poisedon Overseas LLP",
+        "Founder & CEO, Poisedon Overseas LLP",
+        "\"We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.\"",
+        "Element Engineering",
+        "Head of Engineering, Element Engineering",
+        "\"Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.\"",
+        "HRF Incubation Centre",
+        "Technology Lead, HRF Incubation Centre",
+        "\"ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.\"",
+        "P.B. Tractors",
+        "CEO, P.B. Tractors Pvt. Ltd.",
+        "\"From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.\"",
+        "The Bullion Jewellers",
+        "Secretary General & Founder, The Bullion Jewellers"
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "Across Every Industry That Matters",
+      "intro": [
+        "Domain knowledge isn't a nice-to-have - it's how we ship products that actually work in the real world."
+      ],
+      "items": [
+        {
+          "title": "Healthcare & MedTech",
+          "text": [
+            "HIPAA-compliant platforms, clinical workflows, and patient-facing apps with zero compromise on regulatory adherence.",
+            "Core Verticals",
+            "Zero-Downtime Migration",
+            "Bank-Grade Security",
+            "Microservices Architecture",
+            "Performance Optimization"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "FinTech & Banking",
+          "text": [
+            "Transaction engines, lending platforms, and investment dashboards with bank-grade security."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SaaS & Cloud Platforms",
+          "text": [
+            "Multi-tenant architectures, self-serve onboarding, and feature flagging systems that scale."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "E-Commerce & Retail",
+          "text": [
+            "High-volume storefronts, inventory management systems, and recommendation engines that convert at scale.",
+            "Core Verticals",
+            "Zero-Downtime Migration",
+            "Bank-Grade Security",
+            "Microservices Architecture",
+            "Performance Optimization"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Logistics & Supply Chain",
+          "text": [
+            "Real-time tracking, route optimization, and warehouse automation built for operational reliability.",
+            "Core Verticals",
+            "Zero-Downtime Migration",
+            "Bank-Grade Security",
+            "Microservices Architecture",
+            "Performance Optimization"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "EdTech & Learning",
+          "text": [
+            "Adaptive learning platforms, live collaboration tools, and content management systems."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Zero-Downtime Migration",
+          "Bank-Grade Security",
+          "Microservices Architecture",
+          "Performance Optimization"
+        ],
+        [
+          "Zero-Downtime Migration",
+          "Bank-Grade Security",
+          "Microservices Architecture",
+          "Performance Optimization"
+        ],
+        [
+          "Zero-Downtime Migration",
+          "Bank-Grade Security",
+          "Microservices Architecture",
+          "Performance Optimization"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "Ready to Build Something Great",
+      "intro": [
+        "Every great product starts with a conversation. Let's talk about your goals, your timeline, and how ePhoenix can help you ship faster and smarter.",
+        "No commitment required · Free 30-minute discovery session · Response within 24 hours"
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/bhimani_exports.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani.webp",
+      "alt": "iBhimani"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_ltd.webp",
+      "alt": "P.B. Tractors Pvt. Ltd."
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/shiva_enterprise.webp",
+      "alt": "Shiva Enterprise"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/doolen_strategy_partners.webp",
+      "alt": "Doolen Strategic Partners"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers Association"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/booleanspot.webp",
+      "alt": "India Bullion & Jewellery"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/metal_market_india_daily_rate.webp",
+      "alt": "Metal Market INDIA Daily Rate"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/ukani_industries.webp",
+      "alt": "Ukani Industries"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link.webp",
+      "alt": "MDLink"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/motive.webp",
+      "alt": "Motive"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/frami.webp",
+      "alt": "Frami"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/pky.webp",
+      "alt": "Pavitra Kailash Yatra"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/new_way_tourism.webp",
+      "alt": "New Way Tourism"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/bsmart.webp",
+      "alt": "B-Smart"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": [
+      "https://b-smart.biz/",
+      "https://bhimaniexports.com/",
+      "https://getdoolen.com/",
+      "https://ibhimani.com/",
+      "https://mymotive.com/",
+      "https://newwaytourism.com/",
+      "https://pavitrakailashyatra.com/",
+      "https://play.google.com/store/apps/details?id=com.booleanspot",
+      "https://play.google.com/store/apps/details?id=com.bullion.sunshine",
+      "https://play.google.com/store/apps/details?id=com.thebullionandjewelleryassodelhi",
+      "https://shivaenterprise.in/",
+      "https://ukaniindustries.com/",
+      "https://www.elementengg.com/",
+      "https://www.frami.eco/",
+      "https://www.hrfic.in/",
+      "https://www.pbtractorparts.com/",
+      "https://www.themdlink.com/"
+    ]
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Our Clients",
+          "item": "https://www.ephoenixsolutions.com/clients"
+        }
+      ]
+    }
+  ]
+}

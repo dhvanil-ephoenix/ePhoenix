@@ -1,0 +1,95 @@
+/*
+  The big statement (components/halyard/statement.tsx): one sentence in the display serif at
+  poster size, the highlighted words in the logo blue over a drawn rule, the source and a link
+  under it. Under data-8b-live each word goes from dim to full as the sentence scrolls up the
+  screen, one after another (word --w of --n), and the highlight's rule draws in after them.
+*/
+@layer sections {
+  .hx-statement {
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-statement .statement__inner {
+    display: grid;
+    justify-items: start;
+    gap: clamp(20px, 3.4svh, 36px);
+  }
+  .hx-statement .statement__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    color: var(--color-9);
+  }
+  .hx-statement .statement__eyebrow::before {
+    content: '';
+    width: 36px;
+    height: 1px;
+    background: currentColor;
+  }
+  .hx-statement .statement__text {
+    max-width: none;
+    margin: 0;
+    font-family: var(--font-1);
+    font-size: clamp(24px, 3vw, 44px);
+    font-weight: 320;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .hx-statement .statement__mark {
+    padding-bottom: 0.04em;
+    background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 100% max(2px, 0.05em);
+    color: var(--color-3);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .hx-sheet[data-tone='dark'] .hx-statement .statement__mark {
+    color: var(--color-4);
+  }
+  .hx-statement .statement__foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 32px;
+  }
+  .hx-statement .statement__source {
+    margin: 0;
+    color: var(--color-9);
+  }
+  .hx-statement .statement__source::before {
+    content: '— ';
+  }
+}
+
+@layer scenes {
+  [data-8b-live] .hx-statement .statement__text {
+    view-timeline: --statement block;
+  }
+  [data-8b-live] .hx-statement .statement__word {
+    animation: statement-word linear both;
+    animation-timeline: --statement;
+    animation-range: cover calc(8% + 32% * var(--w) / max(var(--n), 1)) cover
+      calc(16% + 32% * var(--w) / max(var(--n), 1));
+  }
+  [data-8b-live] .hx-statement .statement__mark {
+    animation: statement-rule linear both;
+    animation-timeline: --statement;
+    animation-range: cover 40% cover 54%;
+  }
+  @keyframes statement-word {
+    from {
+      opacity: 0.16;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes statement-rule {
+    from {
+      background-size: 0% max(2px, 0.05em);
+    }
+    to {
+      background-size: 100% max(2px, 0.05em);
+    }
+  }
+}

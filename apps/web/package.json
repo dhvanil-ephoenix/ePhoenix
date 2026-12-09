@@ -1,0 +1,35 @@
+{
+  "name": "@ephoenix/web",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3101",
+    "build": "next build",
+    "start": "next start -p 3101",
+    "lint": "oxlint -c ../../.oxlintrc.json .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@ephoenix/content": "workspace:*",
+    "@ephoenix/db": "workspace:*",
+    "@ephoenix/seo": "workspace:*",
+    "next": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@ephoenix/typescript-config": "workspace:*",
+    "@playwright/test": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "happy-dom": "21.0.4",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

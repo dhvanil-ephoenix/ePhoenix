@@ -1,0 +1,970 @@
+{
+  "path": "/services/functional-testing",
+  "url": "https://www.ephoenixsolutions.com/services/functional-testing",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Functional Software Testing Services | ePhoenix Solutions",
+    "description": "Functional Software Testing Services by ePhoenix Solutions covering end-to-end, exploratory, cross-platform, and regression testing with WCAG audits and bug reporting. Ensure consistent quality.",
+    "canonical": "https://www.ephoenixsolutions.com/services/functional-testing",
+    "robots": "index, follow",
+    "ogTitle": "Functional Software Testing Services | ePhoenix Solutions",
+    "ogDescription": "Functional Software Testing Services by ePhoenix Solutions covering end-to-end, exploratory, cross-platform, and regression testing with WCAG audits and bug reporting. Ensure consistent quality.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Functional+Software+Testing+Services+%7C+ePhoenix+Solutions&description=Functional+Software+Testing+Services+by+ePhoenix+Solutions+covering+end-to-end%2C+exploratory%2C+cross-platform%2C+and+regression+testing+with+WCAG+audits+a&category=Services"
+  },
+  "h1": "Functional Software Testing Services to Ensure User-Ready, Error-Free Applications",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Functional Software Testing Services",
+      "url": "https://www.ephoenixsolutions.com/services/functional-testing"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why is manual testing still needed?",
+      "answer": "Humans catch subjective edge cases and usability nuances that automated scripts often miss."
+    },
+    {
+      "question": "Do you test on real devices?",
+      "answer": "Yes. We verify functionality across a wide range of real physical devices, platforms, and network environments."
+    },
+    {
+      "question": "Do you provide UX feedback?",
+      "answer": "Yes, our testers provide Heuristic Evaluations to identify friction points and ensure your interface is intuitive for the end-user."
+    },
+    {
+      "question": "Can you test accessibility?",
+      "answer": "Yes. We perform comprehensive WCAG compliance and usability testing to ensure your product is inclusive."
+    },
+    {
+      "question": "How are bugs reported?",
+      "answer": "We provide detailed Bug Reports including reproduction steps, console logs, and video evidence for rapid Root Cause Analysis."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Functional Software Testing Services to Ensure User-Ready, Error-Free Applications",
+      "intro": [
+        "Automation can confirm that code executes. Only humans can confirm that it makes sense. At ePhoenix, our Functional & Manual Testing Services ensure your product is not just technically functional - but truly user-ready. Pixel-perfect. Logic-accurate. Experience-validated."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "Why Manual Testing Still Matters",
+      "intro": [],
+      "items": [
+        {
+          "title": "The 2026 Reality: Device Fragmentation Is Real",
+          "text": [
+            "There is a growing misconception that automation can catch everything. It can't. Automated scripts test what they are programmed to test. Humans test what real users actually do.",
+            "The \"weird\" bugs - the ones that damage first impressions - are often the ones automation misses.",
+            "Before your first 1,000 users explore your product, we do.",
+            "2026 Reality",
+            "Today's users access software across a growing spectrum of devices and environments. Real-device testing is no longer optional - it's a premium necessity. We test on physical hardware, not just emulators.",
+            "6+",
+            "Device categories requiring real-world validation",
+            "This ensures behavior matches real-world usage conditions - not lab conditions."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Our Manual Testing Specializations",
+      "intro": [
+        "Four core testing disciplines - each designed to catch what automated tools miss and ensure your product is truly ready for real users.",
+        "We look beyond defects. We evaluate experience."
+      ],
+      "items": [
+        {
+          "title": "End-to-End Functional Testing",
+          "text": [
+            "We verify - not assume",
+            "From login to checkout to backend processing - we test complete user journeys."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Exploratory Testing",
+          "text": [
+            "Real users don't follow scripts"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Cross-Platform & Device Verification",
+          "text": [
+            "Kotlin & Swift ecosystem experts",
+            "Our MDLink mobile experience reflects our ability to test mission-critical environments with precision."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Regression & Sanity Testing",
+          "text": [
+            "Confidence before every release"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Usability & UX Feedback",
+          "text": [
+            "Because feeling right matters"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Accessibility (WCAG) Audits",
+          "text": [
+            "Inclusion is not optional in 2026"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Localization & Linguistic Testing",
+          "text": [
+            "Globally ready - carefully validated"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "Reporting Excellence Developers Appreciate",
+      "intro": [
+        "Bug reports should accelerate development - not slow it down. Our reports are structured for fast resolution and integrate seamlessly with your existing workflows."
+      ],
+      "items": [
+        {
+          "title": "What Every Bug Report Includes",
+          "text": [
+            "Structured Reports",
+            "Developers receive clarity. Fix cycles shorten. Releases accelerate."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Seamless Tool Integration",
+          "text": [
+            "Zero Disruption",
+            "We integrate directly with your existing project management stack - no workflow disruption."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "Who This Service Is For",
+      "intro": [
+        "If you believe automation alone is enough, this may not be the right service. If you care about user perception, reliability, and experience - manual testing is essential."
+      ],
+      "items": [
+        {
+          "title": "Startups Launching an MVP",
+          "text": [
+            "Early Stage"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Enterprise Product Managers",
+          "text": [
+            "Enterprise"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Mobile Development Teams",
+          "text": [
+            "Mobile"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Why ePhoenix",
+          "text": [
+            "Detail-Obsessed Testing",
+            "We are detail-obsessed. We treat your product like it carries our name. Our experience delivering high-compliance platforms like MDLink - where a functional error could directly impact healthcare delivery - reflects our commitment to precision.",
+            "Quality isn't just about eliminating bugs. It's about protecting trust."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Your Users Notice Everything",
+          "text": [
+            "User Perception",
+            "Tiny inconsistencies",
+            "Broken micro-interactions",
+            "Confusing flows",
+            "They may not report them - but they will remember them. Manual testing ensures your product feels polished, reliable, and intentional."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Get a Comprehensive QA Audit",
+          "text": [
+            "Let's examine your product from a real user's perspective and ensure it's truly ready for launch."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "Functional Testing FAQs",
+      "intro": [
+        "Understanding how we ensure your software works flawlessly across all user scenarios and environments."
+      ],
+      "items": [
+        {
+          "title": "Why is manual testing still needed?",
+          "text": [
+            "Humans catch subjective edge cases and usability nuances that automated scripts often miss."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you test on real devices?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you provide UX feedback?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you test accessibility?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How are bugs reported?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Functional Software Testing Services",
+      "description": "Functional Software Testing Services by ePhoenix Solutions covering end-to-end, exploratory, cross-platform, and regression testing with WCAG audits and bug reporting. Ensure consistent quality.",
+      "url": "https://www.ephoenixsolutions.com/services/functional-testing",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Functional Software Testing Services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Functional Software Testing Services",
+          "item": "https://www.ephoenixsolutions.com/services/functional-testing"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is manual testing still needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Humans catch subjective edge cases and usability nuances that automated scripts often miss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you test on real devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We verify functionality across a wide range of real physical devices, platforms, and network environments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide UX feedback?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our testers provide Heuristic Evaluations to identify friction points and ensure your interface is intuitive for the end-user."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you test accessibility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We perform comprehensive WCAG compliance and usability testing to ensure your product is inclusive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are bugs reported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We provide detailed Bug Reports including reproduction steps, console logs, and video evidence for rapid Root Cause Analysis."
+          }
+        }
+      ]
+    }
+  ]
+}

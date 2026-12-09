@@ -1,0 +1,584 @@
+{
+  "path": "/services/security-testing",
+  "url": "https://www.ephoenixsolutions.com/services/security-testing",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Penetration Testing Service | Security Testing | ePhoenix Solutions",
+    "description": "Penetration Testing Service and Security Testing by ePhoenix Solutions to identify vulnerabilities early, strengthen defenses, and support compliance in zero-trust environments.",
+    "canonical": "https://www.ephoenixsolutions.com/services/security-testing",
+    "robots": "index, follow",
+    "ogTitle": "Penetration Testing Service | Security Testing | ePhoenix Solutions",
+    "ogDescription": "Penetration Testing Service and Security Testing by ePhoenix Solutions to identify vulnerabilities early, strengthen defenses, and support compliance in zero-trust environments.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Penetration+Testing+Service+%7C+Security+Testing+%7C+ePhoenix+Solutions&description=Penetration+Testing+Service+and+Security+Testing+by+ePhoenix+Solutions+to+identify+vulnerabilities+early%2C+strengthen+defenses%2C+and+support+compliance+&category=Services"
+  },
+  "h1": "Protect Your Applications from Real-World Attacks with Advanced Security Testing Services",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Protect Your Applications from",
+      "url": "https://www.ephoenixsolutions.com/services/security-testing"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is penetration testing?",
+      "answer": "The process of simulating authorized cyberattacks on your system to identify and evaluate security vulnerabilities before hackers can exploit them."
+    },
+    {
+      "question": "Do you test APIs?",
+      "answer": "Yes, we conduct deep-dive audits into REST/GraphQL endpoints to prevent broken object-level authorization and unauthorized data exposure."
+    },
+    {
+      "question": "Can you secure AI systems?",
+      "answer": "Yes. We provide specialized security for GenAI, protecting against prompt injection, model poisoning, and sensitive data leaks."
+    },
+    {
+      "question": "Do you follow compliance standards?",
+      "answer": "Yes. Our testing frameworks align with global and regional standards including DPDP (India), GDPR (Europe), and HIPAA (Healthcare)."
+    },
+    {
+      "question": "Do you provide remediation steps?",
+      "answer": "Absolutely. Every vulnerability found comes with a clear, prioritized action plan and technical guidance to help your team fix the issue."
+    },
+    {
+      "question": "Do you offer 'Continuous Security' monitoring?",
+      "answer": "Yes, we integrate DevSecOps tools into your pipeline to provide real-time vulnerability scanning with every code deployment."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Protect Your Applications from Real-World Attacks with Advanced Security Testing Services",
+      "intro": [
+        "In 2026, security is no longer about reacting to incidents. It's about anticipating them. AI-powered botnets scan your infrastructure 24/7. Automated phishing campaigns adapt in real time. Attackers weaponize machine learning to exploit weak configurations within minutes. At ePhoenix, we don't wait for breaches. We simulate them."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The Price of a Breach",
+      "intro": [
+        "A single successful intrusion can lead to:",
+        "Consequences",
+        "For fintech, healthcare, and AI-driven platforms, the consequences are even greater.",
+        "\"Sensitive PII, medical records, financial data, and proprietary AI models must be protected with uncompromising rigor.\""
+      ],
+      "items": [],
+      "lists": [
+        [
+          "Exposure of sensitive customer data",
+          "Loss of proprietary intellectual property",
+          "Multi-million-dollar regulatory penalties",
+          "Contractual violations",
+          "Permanent brand damage"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "The 2026 Threat Landscape",
+      "intro": [
+        "In 2026, security is not just about perimeter defense - it's about intelligence and architecture. We monitor the evolving threat landscape to ensure your defenses stay ahead of attackers."
+      ],
+      "items": [
+        {
+          "title": "AI-Enhanced Attacks",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Data Sovereignty & Privacy",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Regulatory Pressure",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "The ePhoenix Defense-in-Depth Framework",
+      "intro": [
+        "We follow a structured, high-rigor methodology."
+      ],
+      "items": [
+        {
+          "title": "Reconnaissance & Attack Surface Mapping",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/reconnaissance.webp",
+            "alt": "Reconnaissance & Attack Surface Mapping"
+          },
+          "href": null
+        },
+        {
+          "title": "Ethical Exploitation",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/exploitation.webp",
+            "alt": "Ethical Exploitation"
+          },
+          "href": null
+        },
+        {
+          "title": "Impact Analysis",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/impact_analysis.webp",
+            "alt": "Impact Analysis"
+          },
+          "href": null
+        },
+        {
+          "title": "Remediation Roadmap",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/remediation.webp",
+            "alt": "Remediation Roadmap"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/reconnaissance.webp",
+          "alt": "Reconnaissance & Attack Surface Mapping"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/exploitation.webp",
+          "alt": "Ethical Exploitation"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/impact_analysis.webp",
+          "alt": "Impact Analysis"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/remediation.webp",
+          "alt": "Remediation Roadmap"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "Our Core Security Specializations",
+      "intro": [
+        "We provide deep technical testing across your entire stack. Each specialization is handled by experts dedicated to that specific domain of security."
+      ],
+      "items": [
+        {
+          "title": "Vulnerability Assessment & Penetration Testing (VAPT)",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Cloud Security Audits (AWS-Focused)",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "API Security Testing",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI Security & Red Teaming",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "Security Culture & Philosophy",
+      "intro": [
+        "Security is not a one-time event. Threats evolve daily. Attackers automate. Regulations tighten. Security must be proactive, continuous, and engineered."
+      ],
+      "items": [
+        {
+          "title": "Compliance-Ready Testing",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Secure-by-Design Philosophy",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Who This Service Is For",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Think Like an Attacker. Protect Like a Partner.",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Security Is Not a One-Time Event",
+          "text": [
+            "Threats evolve. Attackers automate.",
+            "Let's assess your infrastructure before attackers do."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": "Security Testing FAQs",
+      "intro": [
+        "Learn how we protect your digital assets, APIs, and AI models from evolving cyber threats."
+      ],
+      "items": [
+        {
+          "title": "What is penetration testing?",
+          "text": [
+            "The process of simulating authorized cyberattacks on your system to identify and evaluate security vulnerabilities before hackers can exploit them."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you test APIs?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you secure AI systems?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you follow compliance standards?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you provide remediation steps?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you offer 'Continuous Security' monitoring?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/reconnaissance.webp",
+      "alt": "Reconnaissance & Attack Surface Mapping"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/exploitation.webp",
+      "alt": "Ethical Exploitation"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/impact_analysis.webp",
+      "alt": "Impact Analysis"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/remediation.webp",
+      "alt": "Remediation Roadmap"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Protect Your Applications from",
+      "description": "Penetration Testing Service and Security Testing by ePhoenix Solutions to identify vulnerabilities early, strengthen defenses, and support compliance in zero-trust environments.",
+      "url": "https://www.ephoenixsolutions.com/services/security-testing",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Protect Your Applications from"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Protect Your Applications from",
+          "item": "https://www.ephoenixsolutions.com/services/security-testing"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is penetration testing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The process of simulating authorized cyberattacks on your system to identify and evaluate security vulnerabilities before hackers can exploit them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you test APIs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we conduct deep-dive audits into REST/GraphQL endpoints to prevent broken object-level authorization and unauthorized data exposure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you secure AI systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We provide specialized security for GenAI, protecting against prompt injection, model poisoning, and sensitive data leaks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you follow compliance standards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our testing frameworks align with global and regional standards including DPDP (India), GDPR (Europe), and HIPAA (Healthcare)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide remediation steps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Every vulnerability found comes with a clear, prioritized action plan and technical guidance to help your team fix the issue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer 'Continuous Security' monitoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we integrate DevSecOps tools into your pipeline to provide real-time vulnerability scanning with every code deployment."
+          }
+        }
+      ]
+    }
+  ]
+}

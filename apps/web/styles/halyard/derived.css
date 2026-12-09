@@ -1,0 +1,802 @@
+/*
+  ePhoenix additions in Halyard's language (8B, MIT; notice in styles/tokens.css): sections and
+  details the template has no original for, built only from its atoms, colours, rules and type.
+  Spacing uses the shared --pad-top / --pad-bottom / --head-gap tokens, so no section adds a gap
+  of its own.
+*/
+
+@layer sections {
+  /*
+    A section head with no lead beside it: Halyard holds its headings to 12–14 characters because
+    a lead fills the other column. Without one the heading runs the full row, so it neither leaves
+    an empty half nor clips a long word in its line mask.
+  */
+  :is(.hx-shifts, .hx-sessions, .hx-voices, .hx-contact, .hx-field)
+    :is(.shifts__head, .sessions__head, .voices__head, .contact__head, .field__head):not(:has(> p))
+    > :is(h1, h2) {
+    grid-column: 1 / -1;
+    max-width: none;
+  }
+
+  /* ── Client band (logo_wall) ─────────────────────────────────────────── */
+  .hx-clients {
+    position: relative;
+    display: grid;
+    gap: 22px;
+    padding: 28px var(--space-1) 32px;
+  }
+  .hx-clients .clients__title {
+    color: var(--color-9);
+  }
+  .hx-clients .clients__lane {
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  }
+  .hx-clients .clients__track {
+    display: flex;
+    width: max-content;
+  }
+  .hx-clients .clients__row {
+    display: flex;
+    gap: 10px;
+    margin: 0;
+    padding: 0 10px 0 0;
+    list-style: none;
+  }
+  .hx-clients .clients__plate {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 168px;
+    height: 84px;
+    padding: 16px 22px;
+    background: var(--color-10);
+  }
+  .hx-clients .clients__plate a {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+  }
+  .hx-clients .clients__plate img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 40px;
+    object-fit: contain;
+    filter: grayscale(1) contrast(1.1);
+    mix-blend-mode: multiply;
+    transition: filter 0.4s ease;
+  }
+  @media (hover: hover) {
+    .hx-clients .clients__plate a:hover img {
+      filter: none;
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hx-clients .clients__track {
+      animation: hx-clients-run calc(var(--clients-count, 12) * 3s) linear infinite;
+    }
+    .hx-clients .clients__lane:hover .clients__track,
+    .hx-clients .clients__lane:focus-within .clients__track {
+      animation-play-state: paused;
+    }
+  }
+  @keyframes hx-clients-run {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-clients .clients__lane {
+      mask-image: none;
+    }
+    .hx-clients .clients__track {
+      width: auto;
+    }
+    .hx-clients .clients__row {
+      flex-wrap: wrap;
+      padding: 0;
+    }
+    .hx-clients .clients__row[aria-hidden='true'] {
+      display: none;
+    }
+  }
+
+  /* ── Numbers ledger (stats) ──────────────────────────────────────────── */
+  /*
+    The ledger takes the sections' shared rhythm (pages.css --sec-top / --sec-bottom), so a band
+    with a heading, or one that opens its own sheet, has the same room above as below. Only a
+    ledger without a heading that follows another section on the same sheet joins it, with no
+    space above, reading as that section's figures.
+  */
+  .hx-numbers {
+    display: grid;
+    gap: var(--head-gap);
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  :is(section, .hx-block) + .hx-numbers:not([aria-labelledby]),
+  :is(section, .hx-block) + .hx-block > .hx-numbers:not([aria-labelledby]) {
+    padding-top: 0;
+  }
+  .hx-numbers .numbers__list {
+    display: grid;
+    grid-template-columns: repeat(var(--numbers-cols, 4), minmax(0, 1fr));
+    margin: 0;
+  }
+  .hx-numbers .numbers__cell {
+    position: relative;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 26px 24px 0 0;
+  }
+  .hx-numbers .numbers__cell + .numbers__cell {
+    padding-left: 24px;
+    box-shadow: inset 1px 0 0 color-mix(in srgb, var(--color-2) 32%, transparent);
+  }
+  .hx-numbers .numbers__cell .m-rule {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .hx-numbers .numbers__value {
+    margin: 0;
+  }
+  .hx-numbers .numbers__label {
+    color: var(--color-9);
+  }
+  @media (max-width: 760px) {
+    .hx-numbers .numbers__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 28px;
+    }
+    .hx-numbers .numbers__cell:nth-child(odd) {
+      padding-left: 0;
+      box-shadow: none;
+    }
+  }
+  /*
+    The split layout: the heading on the left, the figures two by two on the right in a larger
+    serif, so four figures stand as a block beside a short heading.
+  */
+  .hx-numbers[data-layout='split'] {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    align-items: start;
+    column-gap: clamp(40px, 8vw, 120px);
+  }
+  .hx-numbers[data-layout='split'] .numbers__list {
+    row-gap: clamp(32px, 4vw, 56px);
+  }
+  .hx-numbers[data-layout='split'] .numbers__cell:nth-child(odd) {
+    padding-left: 0;
+    box-shadow: none;
+  }
+  .hx-numbers[data-layout='split'] .numbers__value {
+    font-size: clamp(44px, 5.4vw, 84px);
+    line-height: 1;
+  }
+  @media (max-width: 860px) {
+    .hx-numbers[data-layout='split'] {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 32px;
+    }
+  }
+
+  /* ── Signals: the services as links, the category link, anchors ─────── */
+  .hx-signals .signals__item {
+    scroll-margin-top: 80px;
+  }
+  /* Halyard adds the dial ticks only while the scene runs; without motion the dial is bare. */
+  .hx-signals .signals__tick {
+    display: none;
+  }
+  [data-8b-live] .hx-signals .signals__tick {
+    display: block;
+  }
+  .hx-signals .signals__stack-word {
+    display: inline;
+  }
+  .hx-signals .signals__name-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .hx-signals .signals__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    max-width: 36rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: var(--color-9);
+  }
+
+  /* ── Sessions: summaries held to Halyard's three-line strips ─────────── */
+  .hx-sessions .sessions__copy {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+
+  /* ── Field notes: the caption names the industry and links to it ─────── */
+  .hx-field .field__cap-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  @media (hover: hover) {
+    .hx-field .field__cap-link:hover {
+      color: var(--color-7);
+    }
+  }
+  /*
+    The whole piece links to its industry: the caption link's hit area stretches over the photo,
+    so photo and caption are one link (one tab stop, one name for screen readers).
+  */
+  .hx-field .field__piece {
+    position: relative;
+  }
+  .hx-field .field__cap-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  .hx-field .field__cap-link:focus-visible {
+    outline: none;
+  }
+  .hx-field .field__piece:has(.field__cap-link:focus-visible) {
+    outline: 2px solid var(--color-3);
+    outline-offset: 6px;
+  }
+  /*
+    The shards' layer spans the whole stage, over the quote in its middle: only the pieces take
+    the pointer, so the quote's "All industries" link stays reachable once they move apart.
+  */
+  .hx-field .field__shards {
+    pointer-events: none;
+  }
+  .hx-field .field__piece {
+    pointer-events: auto;
+  }
+  /* Pointing at a piece brings its photo into colour and lifts the blue tint. */
+  .hx-field .field__piece .m-shard__img,
+  .hx-field .field__piece .m-shard__tint {
+    transition:
+      filter 0.45s ease,
+      opacity 0.45s ease;
+  }
+  .hx-field .field__piece:has(.field__cap-link:is(:hover, :focus-visible)) .m-shard__img {
+    filter: none;
+  }
+  .hx-field .field__piece:has(.field__cap-link:is(:hover, :focus-visible)) .m-shard__tint {
+    opacity: 0;
+  }
+  .hx-field .field__piece:has(.field__cap-link:focus-visible) .field__cap-link {
+    color: var(--color-7);
+  }
+
+  /* ── Voices: a paper-cut initials plate where there is no photo ──────── */
+  .hx-voices .voices__plate {
+    display: grid;
+    place-items: center;
+  }
+  .hx-voices .voices__initials {
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-1);
+    font-size: clamp(52px, 5.6vw, 96px);
+    font-weight: 320;
+    font-variation-settings: 'opsz' 60;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--color-4);
+  }
+  .hx-voices .voices__line {
+    margin: 0;
+  }
+  /*
+    A company logo where a testimonial has no face (components/halyard/voices.tsx LogoPlate): a
+    paper plate in the photo's torn cut, the logo centred, whole and in its own colours. The paper
+    stays light on the dark sheet too, as the client logos' plates do (design.css).
+  */
+  .voices__logo-plate {
+    display: grid;
+    place-items: center;
+    background: #f8f9fa;
+  }
+  .voices__logo-plate::after {
+    opacity: 0.16;
+  }
+  .voices__logo-plate .voices__logo {
+    position: relative;
+    z-index: 1;
+    width: auto;
+    height: auto;
+    max-width: 68%;
+    max-height: 52%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+  .quotes__face.voices__logo-plate .voices__logo {
+    max-width: 78%;
+    max-height: 62%;
+  }
+
+  /* ── FAQ: an intro under the stack, when the block has one ───────────── */
+  .hx-faq .faq__intro {
+    max-width: 30rem;
+    color: var(--color-9);
+  }
+
+  /* ── Forms: the lead form's pairs, check box, errors, honeypot ───────── */
+  .hx-contact .contact__form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hx-contact .contact__form .m-field:nth-of-type(3) {
+    grid-column: auto;
+  }
+  .hx-contact .contact__pair {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+  }
+  .hx-contact .contact__check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--color-9);
+  }
+  .hx-contact .contact__check input {
+    width: 18px;
+    height: 18px;
+    margin: 4px 0 0;
+    accent-color: var(--color-2);
+  }
+  .hx-contact .contact__done {
+    align-content: start;
+  }
+  .hx-report .report__service {
+    grid-column: 1 / -1;
+  }
+  .hx-report .report__more {
+    margin-top: 6px;
+  }
+  .hx-field-error {
+    color: var(--color-error);
+  }
+  .m-field__control[aria-invalid='true'] {
+    border-color: var(--color-error);
+  }
+  .hx-honeypot {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  @media (max-width: 560px) {
+    .hx-contact .contact__pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}
+
+@layer sections {
+  /*
+    The logo's letter roll: the image cut into its glyph columns
+    (components/halyard/logo-roll.tsx); on hover of the link each glyph slides up and out while
+    the same glyph in the deep blue (the logo as a mask; a coloured glyph, the X, keeps its own
+    colours) slides up from below, 30ms apart from the last glyph back to the first, over 0.45s.
+    Each glyph's column clips both faces, so a letter never shows outside its own line.
+  */
+  .hx-logo {
+    position: relative;
+    display: inline-block;
+    aspect-ratio: var(--logo-ratio);
+    vertical-align: middle;
+  }
+  .hx-logo .hx-logo__base {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .hx-logo[data-ready] .hx-logo__base {
+    visibility: hidden;
+  }
+  .hx-logo__roll,
+  .hx-logo__slice,
+  .hx-logo__face {
+    position: absolute;
+    inset: 0;
+  }
+  .hx-logo__slice {
+    clip-path: inset(0 var(--to) 0 var(--from));
+  }
+  .hx-logo__face {
+    background: var(--logo) center / 100% 100% no-repeat;
+    transition:
+      transform 0.45s ease,
+      opacity 0.45s ease;
+    transition-delay: var(--delay);
+  }
+  .hx-logo__face--hover {
+    background: var(--color-7);
+    mask: var(--logo) center / 100% 100% no-repeat;
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  /* A coloured glyph (the X) rolls into itself, so it stays distinct from the dark letters. */
+  .hx-logo__face--hover.hx-logo__face--keep {
+    background: var(--logo) center / 100% 100% no-repeat;
+    mask: none;
+  }
+  .hx-logo-trigger:is(:hover, :focus-visible) .hx-logo__face {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  .hx-logo-trigger:is(:hover, :focus-visible) .hx-logo__face--hover {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-logo__face,
+    .hx-logo-trigger:is(:hover, :focus-visible) .hx-logo__face {
+      transform: none;
+      transition: opacity 0.2s ease;
+    }
+  }
+  .hx-nav .nav__panel-logo {
+    display: inline-flex;
+  }
+}
+
+@layer sections {
+  /*
+    The header over the home hero's photo (styles/halyard/thesis.css): until the page moves (the
+    bar then fills with the light ground) and while the menu is closed, the links, the Menu button
+    and the logo's neutral letters read light; the logo's coloured glyph (the X) keeps its
+    colours, as on the live site's dark logo. On hover the letters roll into sky blue.
+  */
+  /*
+    Before the header hydrates, :has() finds the hero; after, the hero's own mark does, since Next
+    keeps a page it leaves in the document (hidden) and :has() would still find its hero.
+  */
+  :root:is([data-hero-photo], :not([data-nav-ready]):has(.hx-thesis[data-photo]))
+    .hx-nav:not([data-scrolled]):not([data-open]) {
+    & .nav__bar {
+      color: var(--color-1);
+    }
+    & .nav__menu {
+      border-color: rgb(240 240 240 / 0.75);
+      color: var(--color-1);
+    }
+    & .hx-logo:not([data-ready]) .hx-logo__base {
+      filter: brightness(0) invert(0.94);
+    }
+    & .hx-logo__slice:not(.hx-logo__slice--keep) .hx-logo__face {
+      background: var(--color-1);
+      mask: var(--logo) center / 100% 100% no-repeat;
+    }
+    & .hx-logo__slice:not(.hx-logo__slice--keep) .hx-logo__face--hover {
+      background: var(--color-4);
+    }
+  }
+  .hx-nav .nav__bar {
+    transition:
+      transform 0.45s cubic-bezier(0.7, 0, 0.2, 1),
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+}
+
+@layer sections {
+  /* A torn photo that keeps its own colours (hover previews). */
+  .m-shard[data-colour] .m-shard__img {
+    filter: none;
+  }
+
+  /*
+    Link previews (components/halyard/peek.tsx): on hover or keyboard focus, a paper plate rises
+    above the link with the page's photo, title and summary. components/halyard/peek-fit.tsx
+    nudges it inside the window (--peek-x) and opens it below when there is no room above.
+  */
+  .hx-peek {
+    position: relative;
+    display: inline-block;
+  }
+  .hx-peek .peek__card {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 14px);
+    z-index: 30;
+    display: grid;
+    gap: 8px;
+    width: 272px;
+    padding: 10px 10px 16px;
+    color: var(--color-2);
+    text-align: left;
+    pointer-events: none;
+    filter: drop-shadow(0 18px 28px rgb(11 28 46 / 0.28));
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(calc(-50% + var(--peek-x, 0px)), 10px) rotate(-1.2deg);
+    transition:
+      opacity 0.22s ease,
+      transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+      visibility 0s linear 0.35s;
+  }
+  .hx-peek .peek__card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-10);
+    clip-path: polygon(0 2%, 3% 0, 97% 1.5%, 100% 0, 99% 98%, 96% 100%, 2% 98.5%, 0 100%);
+  }
+  .hx-peek[data-below] .peek__card {
+    top: calc(100% + 14px);
+    bottom: auto;
+  }
+  @media (hover: hover) {
+    .hx-peek:hover .peek__card {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(calc(-50% + var(--peek-x, 0px)), 0) rotate(-1.2deg);
+      transition-delay: 0.08s, 0.08s, 0s;
+    }
+  }
+  .hx-peek:focus-within .peek__card {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(calc(-50% + var(--peek-x, 0px)), 0) rotate(-1.2deg);
+    transition-delay: 0s;
+  }
+  .hx-peek .peek__photo {
+    aspect-ratio: 16 / 10;
+    height: auto;
+  }
+  .hx-peek .peek__title {
+    font-family: var(--font-1);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.012em;
+    font-variation-settings: 'opsz' 60;
+  }
+  .hx-peek .peek__text {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    font-family: var(--font-2);
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--color-9);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hx-peek .peek__card {
+      transition: opacity 0.15s ease;
+    }
+  }
+}
+
+@layer sections {
+  /*
+    Client logo cards (components/halyard/clients.tsx, client-peek-layer.tsx): one floating card
+    per logo, outside the band's clipped lane, placed over the hovered logo by the layer. The band
+    pauses while a card is open.
+  */
+  .hx-clients,
+  .hx-clientgrid {
+    position: relative;
+  }
+  .hx-clients[data-peeking] .clients__track {
+    animation-play-state: paused;
+  }
+  .clientpeek__layer {
+    position: absolute;
+    inset: 0;
+    z-index: 40;
+    pointer-events: none;
+  }
+  .clientpeek__card {
+    position: absolute;
+    display: grid;
+    justify-items: start;
+    gap: 10px;
+    width: 300px;
+    padding: 18px 18px 20px;
+    color: var(--color-2);
+    pointer-events: auto;
+    filter: drop-shadow(0 18px 28px rgb(11 28 46 / 0.28));
+    transition:
+      opacity 0.22s ease,
+      translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  @starting-style {
+    .clientpeek__card {
+      opacity: 0;
+      translate: 0 10px;
+    }
+  }
+  .clientpeek__card[data-below] {
+    transform-origin: 50% 0;
+  }
+  .clientpeek__card[hidden] {
+    display: none;
+  }
+  .clientpeek__card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-10);
+    clip-path: polygon(0 2%, 3% 0, 97% 1.5%, 100% 0, 99% 98%, 96% 100%, 2% 98.5%, 0 100%);
+  }
+  .clientpeek__logo {
+    width: auto;
+    max-width: 160px;
+    height: auto;
+    max-height: 40px;
+    object-fit: contain;
+  }
+  /* The same title as the service cards (.peek__title): 20px, regular. */
+  .clientpeek__name {
+    margin: 0;
+    font-family: var(--font-1);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.012em;
+    font-variation-settings: 'opsz' 60;
+  }
+  .clientpeek__quote {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+  }
+  .clientpeek__quote p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    margin: 0;
+    font-family: var(--font-2);
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--color-9);
+  }
+  .clientpeek__quote footer {
+    color: var(--color-9);
+    font-size: 11px;
+  }
+  .clientpeek__card .clientpeek__action {
+    min-height: 42px;
+    margin-top: 4px;
+    padding: 0 16px 0 20px;
+    font-size: 14px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .clientpeek__card {
+      transition: opacity 0.15s ease;
+    }
+  }
+
+  .hx-voices.hx-team .voices__track {
+    --voices-photo: min(40svh, 380px);
+  }
+  /* The row stops short of the edge, so the thread's arrowhead shows past the last photo. */
+  .hx-voices.hx-team .voices__list {
+    padding-right: clamp(44px, 4vw, 72px);
+  }
+  @media (max-width: 960px) {
+    .hx-voices.hx-team .voices__track {
+      --voices-photo: min(52vw, 46svh);
+    }
+    /* Two rows of two: one thread cannot run through both, so there is none. */
+    .hx-voices.hx-team .voices__thread {
+      display: none;
+    }
+  }
+}
+
+/* The team keeps still: these override the voices scene, so they live in the same layer. */
+@layer scenes {
+  /*
+    The team (components/halyard/team.tsx) shares the voices markup but not its sideways scene:
+    four people sit still in one row at the usual gap, the photo sized to the screen.
+  */
+  [data-8b-live] .hx-voices.hx-team {
+    view-timeline: none;
+  }
+  [data-8b-live] .hx-voices.hx-team::after {
+    display: none;
+  }
+  [data-8b-live] .hx-voices.hx-team .voices__pin {
+    position: static;
+    min-height: 0;
+  }
+  [data-8b-live] .hx-voices.hx-team .voices__track {
+    width: auto;
+    animation: none;
+  }
+  [data-8b-live] .hx-voices.hx-team .voices__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2vw;
+    padding-right: clamp(44px, 4vw, 72px);
+  }
+  [data-8b-live] .hx-voices.hx-team .voices__card {
+    width: auto;
+  }
+  [data-8b-live] .hx-voices.hx-team .m-shard__tint {
+    animation: none;
+  }
+  /* Without the thread (more people than one row, or two rows on narrow screens), the room kept
+     for its arrowhead goes back to the photos. */
+  .hx-voices.hx-team .voices__track:not(:has(> .voices__thread)) .voices__list {
+    padding-right: 0;
+  }
+  @media (max-width: 960px) {
+    [data-8b-live] .hx-voices.hx-team .voices__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: clamp(28px, 6svh, 48px);
+    }
+    .hx-voices.hx-team .voices__list,
+    [data-8b-live] .hx-voices.hx-team .voices__list {
+      padding-right: 0;
+    }
+  }
+}
+
+@layer sections {
+  /*
+    Case-study cards (components/halyard/sessions.tsx): the shared floating card, wider, with the
+    case study's photo, its industry, its title and a pill to it. It follows the pointer along the
+    strip, gliding rather than jumping.
+  */
+  .hx-sessions .casepeek__card {
+    width: 320px;
+    transition:
+      opacity 0.22s ease,
+      translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+      left 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .hx-sessions .casepeek__photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+  .hx-sessions .casepeek__when {
+    color: var(--color-9);
+  }
+  @media (hover: none), (max-width: 960px) {
+    .hx-sessions .clientpeek__layer {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-sessions .casepeek__card {
+      transition: opacity 0.15s ease;
+    }
+  }
+}
+
+@layer sections {
+  /*
+    Titles across the site take one or two lines (their measures above allow it); a longer title
+    may run on. Balanced wrapping keeps the lines of a title even.
+  */
+  main :is(h1, h2) {
+    text-wrap: balance;
+  }
+}

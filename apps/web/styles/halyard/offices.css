@@ -1,0 +1,215 @@
+/*
+  The offices section (components/halyard/offices.tsx, office-map.tsx): a dotted world map in a
+  faint ink with a pin per office in the logo blue (the headquarters larger, ringed), and the
+  offices as ruled cards under it. The office under the pointer or focus (data-active) lifts its
+  pin and names its city on the map and draws its card's top rule; the other pins dim. Under
+  data-8b-live each pin sends out a slow ring, one after another.
+*/
+@layer sections {
+  .hx-offices {
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-offices .offices__body {
+    display: grid;
+    gap: clamp(28px, 5svh, 56px);
+  }
+
+  /* ── The map ────────────────────────────────────────────────────────── */
+  .hx-offices .offices__map {
+    position: relative;
+    justify-self: center;
+    width: 100%;
+    max-width: 1180px;
+    aspect-ratio: 360 / 140;
+    color: color-mix(in srgb, var(--color-2) 20%, transparent);
+  }
+  .hx-offices .offices__land {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .hx-offices .offices__land path {
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+  }
+  .hx-offices .offices__pin {
+    position: absolute;
+    z-index: 1;
+    width: 12px;
+    height: 12px;
+    margin: -6px 0 0 -6px;
+    border-radius: 50%;
+    background: var(--color-3);
+    box-shadow: 0 0 0 3px var(--sheet-bg, var(--color-1));
+    transition:
+      scale 0.3s cubic-bezier(0.2, 0.7, 0.1, 1),
+      opacity 0.3s ease;
+  }
+  .hx-offices .offices__pin[data-kind='hq'] {
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    box-shadow:
+      0 0 0 3px var(--sheet-bg, var(--color-1)),
+      0 0 0 4px var(--color-3);
+  }
+  .hx-offices .offices__pin::after {
+    content: '';
+    position: absolute;
+    inset: -7px;
+    border: 1px solid var(--color-3);
+    border-radius: 50%;
+    opacity: 0;
+  }
+  .hx-offices .offices__label {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    padding: 6px 10px;
+    background: var(--color-2);
+    color: var(--color-1);
+    font-family: var(--font-2);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    translate: -50% 4px;
+    transition:
+      opacity 0.25s ease,
+      translate 0.25s ease;
+  }
+  .hx-offices .offices__pin[data-active] {
+    z-index: 2;
+    scale: 1.4;
+  }
+  .hx-offices .offices__pin[data-active] .offices__label {
+    opacity: 1;
+    translate: -50% 0;
+  }
+  .hx-offices .offices__body[data-has-active] .offices__pin:not([data-active]) {
+    opacity: 0.4;
+  }
+
+  /* ── The cards ──────────────────────────────────────────────────────── */
+  .hx-offices .offices__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+    column-gap: clamp(20px, 3vw, 40px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-offices .offices__card {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: 4px;
+    padding: 22px 0 28px;
+    border-top: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent);
+  }
+  .hx-offices .offices__card::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    right: 0;
+    left: 0;
+    height: 2px;
+    background: var(--color-3);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.5s cubic-bezier(0.7, 0, 0.2, 1);
+  }
+  .hx-offices .offices__card[data-active]::before {
+    transform: none;
+  }
+  .hx-offices .offices__kind {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 8px;
+    color: var(--color-9);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .hx-offices .offices__kind::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-3);
+  }
+  .hx-offices .offices__card[data-kind='hq'] .offices__kind::before {
+    box-shadow:
+      0 0 0 2px var(--sheet-bg, var(--color-1)),
+      0 0 0 3px var(--color-3);
+  }
+  .hx-offices .offices__city,
+  .hx-offices .offices__country,
+  .hx-offices .offices__address,
+  .hx-offices .offices__contact {
+    margin: 0;
+  }
+  .hx-offices .offices__country,
+  .hx-offices .offices__address {
+    color: var(--color-9);
+  }
+  .hx-offices .offices__address {
+    margin-top: 10px;
+    white-space: pre-line;
+  }
+  .hx-offices .offices__contact {
+    display: grid;
+    justify-items: start;
+    gap: 2px;
+    margin-top: 10px;
+  }
+  .hx-offices .offices__contact a {
+    color: inherit;
+    text-decoration-color: color-mix(in srgb, var(--color-2) 30%, transparent);
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 699.98px) {
+    .hx-offices .offices__pin {
+      width: 8px;
+      height: 8px;
+      margin: -4px 0 0 -4px;
+    }
+    .hx-offices .offices__pin[data-kind='hq'] {
+      width: 10px;
+      height: 10px;
+      margin: -5px 0 0 -5px;
+    }
+    .hx-offices .offices__label {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-offices .offices__pin,
+    .hx-offices .offices__label,
+    .hx-offices .offices__card::before {
+      transition: none;
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] .hx-offices .offices__pin::after {
+    animation: offices-ring 3s ease-out infinite;
+    animation-delay: calc(var(--p) * 0.4s);
+  }
+  @keyframes offices-ring {
+    from {
+      opacity: 0.7;
+      scale: 0.5;
+    }
+    to {
+      opacity: 0;
+      scale: 2.2;
+    }
+  }
+}

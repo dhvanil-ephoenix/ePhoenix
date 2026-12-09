@@ -1,0 +1,340 @@
+{
+  "logo": {
+    "src": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+    "alt": "ePhoenix Solutions"
+  },
+  "headerLinks": [
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "About us",
+      "href": "/about"
+    },
+    {
+      "label": "Our Work",
+      "href": "/case-studies"
+    },
+    {
+      "label": "Industries",
+      "href": "/industries"
+    },
+    {
+      "label": "Clients",
+      "href": "/clients"
+    },
+    {
+      "label": "Blogs",
+      "href": "/blog"
+    }
+  ],
+  "footer": {
+    "headings": [
+      "Address",
+      "Contact via Email",
+      "We Are Available",
+      "Follow Us",
+      "Our Recognition",
+      "Quick Links",
+      "Industries",
+      "Our Services"
+    ],
+    "links": [
+      {
+        "label": "getstarted@ephoenixsolutions.com",
+        "href": "mailto:getstarted@ephoenixsolutions.com"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "About us",
+        "href": "/about"
+      },
+      {
+        "label": "Our Work",
+        "href": "/case-studies"
+      },
+      {
+        "label": "Industries",
+        "href": "/industries"
+      },
+      {
+        "label": "Clients",
+        "href": "/clients"
+      },
+      {
+        "label": "Blogs",
+        "href": "/blog"
+      },
+      {
+        "label": "Healthcare",
+        "href": "/industries/healthcare"
+      },
+      {
+        "label": "Finance & Banking",
+        "href": "/industries/finance-banking"
+      },
+      {
+        "label": "Retail & E-Commerce",
+        "href": "/industries/retail-ecommerce"
+      },
+      {
+        "label": "Manufacturing",
+        "href": "/industries/manufacturing"
+      },
+      {
+        "label": "Transportation & Logistics",
+        "href": "/industries/transportation-logistics"
+      },
+      {
+        "label": "Media & Entertainment",
+        "href": "/industries/media-entertainment"
+      },
+      {
+        "label": "Security Industries",
+        "href": "/industries/security-industries"
+      },
+      {
+        "label": "MVP Development",
+        "href": "/services/mvp-development-services"
+      },
+      {
+        "label": "Web Application Development",
+        "href": "/services/web-application-development"
+      },
+      {
+        "label": "Mobile Application Development",
+        "href": "/services/mobile-application-development"
+      },
+      {
+        "label": "Legacy System Modernization",
+        "href": "/services/legacy-system-modernization"
+      },
+      {
+        "label": "Custom Integration Solutions",
+        "href": "/services/custom-integration-solutions"
+      },
+      {
+        "label": "Maintenance & Support",
+        "href": "/services/application-support"
+      },
+      {
+        "label": "End-to-End Generative AI Application Development",
+        "href": "/services/generative-ai-development"
+      },
+      {
+        "label": "Agentic AI & Autonomous AI Agent Development",
+        "href": "/services/autonomous-ai-agents"
+      },
+      {
+        "label": "Generative AI Consulting & Strategy Services",
+        "href": "/services/genai-consulting"
+      },
+      {
+        "label": "Generative AI Integration & ChatGPT Solutions",
+        "href": "/services/chatgpt-integration"
+      },
+      {
+        "label": "Custom Model Fine-Tuning & Training Services",
+        "href": "/services/model-fine-tuning"
+      },
+      {
+        "label": "Generative AI on AWS & Cloud AI Engineering",
+        "href": "/services/cloud-ai-engineering"
+      },
+      {
+        "label": "Cloud Consulting & Managed Services",
+        "href": "/services/cloud-consulting"
+      },
+      {
+        "label": "AWS Engineering & Consulting",
+        "href": "/services/aws-engineering"
+      },
+      {
+        "label": "QA Strategy & Quality Assurance Consulting",
+        "href": "/services/qa-strategy"
+      },
+      {
+        "label": "Functional & Manual Testing Services",
+        "href": "/services/functional-testing"
+      },
+      {
+        "label": "Automated Testing Services",
+        "href": "/services/test-automation"
+      },
+      {
+        "label": "Performance, Load & Scalability Testing",
+        "href": "/services/performance-testing"
+      },
+      {
+        "label": "Security Testing & Penetration Testing",
+        "href": "/services/security-testing"
+      },
+      {
+        "label": "User Acceptance Testing & QA Governance",
+        "href": "/services/uat-governance"
+      },
+      {
+        "label": "AI & Data Consulting",
+        "href": "/services/ai-data-consulting"
+      },
+      {
+        "label": "Machine Learning Engineering",
+        "href": "/services/ml-engineering"
+      },
+      {
+        "label": "IoT Product & App Development",
+        "href": "/services/iot-app-development"
+      },
+      {
+        "label": "BI & Power BI Solutions",
+        "href": "/services/power-bi-solutions"
+      },
+      {
+        "label": "Advanced Analytics & AI",
+        "href": "/services/advanced-analytics"
+      },
+      {
+        "label": "Data Visualization",
+        "href": "/services/data-visualization"
+      },
+      {
+        "label": "Managed Analytics & DataOps",
+        "href": "/services/dataops"
+      },
+      {
+        "label": "SEO & Content Marketing",
+        "href": "/services/seo-content-marketing"
+      },
+      {
+        "label": "Performance Marketing & Paid Advertising",
+        "href": "/services/performance-marketing"
+      },
+      {
+        "label": "Marketing Automation & CRM Solutions",
+        "href": "/services/marketing-automation"
+      },
+      {
+        "label": "UI/UX Design & Digital Experience",
+        "href": "/services/ui-ux-design"
+      },
+      {
+        "label": "Marketing Analytics, Attribution & Insights",
+        "href": "/services/marketing-analytics"
+      },
+      {
+        "label": "eCommerce SEO & Marketplace Optimization",
+        "href": "/services/ecommerce-seo"
+      },
+      {
+        "label": "Hire Dedicated Developers",
+        "href": "/services/hire-dedicated-developers"
+      },
+      {
+        "label": "Hire Remote Developers",
+        "href": "/services/hire-remote-developers"
+      },
+      {
+        "label": "Staff Augmentation Services",
+        "href": "/services/staff-augmentation"
+      },
+      {
+        "label": "Dedicated Development Teams",
+        "href": "/services/dedicated-development-teams"
+      },
+      {
+        "label": "Hire AI Software Developers",
+        "href": "/services/hire-ai-developers"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms-of-use"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      }
+    ],
+    "text": [
+      "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House Prahlad Nagar, Ahmedabad, Gujarat 380015",
+      "getstarted@ephoenixsolutions.com",
+      "Mon-Fri: 10:00 AM - 7:00 PM",
+      "Services",
+      "About us",
+      "Our Work",
+      "Industries",
+      "Clients",
+      "Blogs",
+      "Healthcare",
+      "Finance & Banking",
+      "Retail & E-Commerce",
+      "Manufacturing",
+      "Transportation & Logistics",
+      "Media & Entertainment",
+      "Security Industries",
+      "Custom Software Engineering",
+      "MVP Development",
+      "Web Application Development",
+      "Mobile Application Development",
+      "Legacy System Modernization",
+      "Custom Integration Solutions",
+      "Maintenance & Support",
+      "AI & Generative Solutions",
+      "End-to-End Generative AI Application Development",
+      "Agentic AI & Autonomous AI Agent Development",
+      "Generative AI Consulting & Strategy Services",
+      "Generative AI Integration & ChatGPT Solutions",
+      "Custom Model Fine-Tuning & Training Services",
+      "Generative AI on AWS & Cloud AI Engineering",
+      "Cloud & DevOps Enablement",
+      "Cloud Consulting & Managed Services",
+      "AWS Engineering & Consulting",
+      "Quality Engineering & Testing",
+      "QA Strategy & Quality Assurance Consulting",
+      "Functional & Manual Testing Services",
+      "Automated Testing Services",
+      "Performance, Load & Scalability Testing",
+      "Security Testing & Penetration Testing",
+      "User Acceptance Testing & QA Governance",
+      "IoT & Edge Solutions",
+      "AI & Data Consulting",
+      "Machine Learning Engineering",
+      "IoT Product & App Development",
+      "Data Analytics & Power BI",
+      "BI & Power BI Solutions",
+      "Advanced Analytics & AI",
+      "Data Visualization",
+      "Managed Analytics & DataOps",
+      "Digital Marketing & SEO",
+      "SEO & Content Marketing",
+      "Performance Marketing & Paid Advertising",
+      "Marketing Automation & CRM Solutions",
+      "UI/UX Design & Digital Experience",
+      "Marketing Analytics, Attribution & Insights",
+      "eCommerce SEO & Marketplace Optimization",
+      "Hire Dedicated Teams",
+      "Hire Dedicated Developers",
+      "Hire Remote Developers",
+      "Staff Augmentation Services",
+      "Dedicated Development Teams",
+      "Hire AI Software Developers"
+    ],
+    "images": [
+      {
+        "src": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+        "alt": "ePhoenix Solutions"
+      }
+    ],
+    "emails": [
+      "getstarted@ephoenixsolutions.com"
+    ],
+    "phones": [],
+    "socials": [
+      "https://www.instagram.com/ephoenixtechnologies/",
+      "https://www.linkedin.com/company/ephoenix-technologies"
+    ]
+  }
+}

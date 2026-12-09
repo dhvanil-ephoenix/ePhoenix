@@ -1,0 +1,1063 @@
+{
+  "path": "/services/ui-ux-design",
+  "url": "https://www.ephoenixsolutions.com/services/ui-ux-design",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "UI/UX Design & Product",
+    "description": "At ePhoenix, we transform complex systems into intuitive, human-centered digital journeys that prioritize frictionless user experiences and measurable business impact. By focusing on purposeful architecture and modern design, we ensure every interaction reduces churn and drives the high-level performance today's users demand.",
+    "canonical": "https://www.ephoenixsolutions.com/services/ui-ux-design",
+    "robots": "index, follow",
+    "ogTitle": "UI/UX Design & Product",
+    "ogDescription": "At ePhoenix, we transform complex systems into intuitive, human-centered digital journeys that prioritize frictionless user experiences and measurable business impact. By focusing on purposeful architecture and modern design, we ensure every interaction reduces churn and drives the high-level performance today's users demand.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=UI%2FUX+Design+%26+Product&description=At+ePhoenix%2C+we+transform+complex+systems+into+intuitive%2C+human-centered+digital+journeys+that+prioritize+frictionless+user+experiences+and+measurable&category=Services"
+  },
+  "h1": "UI/UX Design & Product Experience Services That Drive Engagement & Retention",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "UI/UX Design & Product",
+      "url": "https://www.ephoenixsolutions.com/services/ui-ux-design"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you do user research?",
+      "answer": "Yes. Personas, journeys, and testing."
+    },
+    {
+      "question": "Can you redesign existing products?",
+      "answer": "Yes. With improved usability."
+    },
+    {
+      "question": "Do you provide prototypes?",
+      "answer": "Yes. Interactive clickable prototypes."
+    },
+    {
+      "question": "Is design mobile-first?",
+      "answer": "Yes. Always."
+    },
+    {
+      "question": "Do you test usability?",
+      "answer": "Yes. With real users."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "UI/UX Design & Product Experience Services That Drive Engagement & Retention",
+      "intro": [
+        "At ePhoenix, we transform complex systems into intuitive, human-centered digital journeys that prioritize frictionless user experiences and measurable business impact. By focusing on purposeful architecture and modern design, we ensure every interaction reduces churn and drives the high-level performance today's users demand."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "The issue isn't capability. It's clarity. We simplify complex systems into human-centered journeys that increase adoption, reduce churn, and drive measurable business results."
+      ],
+      "items": [
+        {
+          "title": "The Complexity Problem",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "High Churn Rates",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Low Activation",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Support Overload",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Frustrated Internal Teams",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Designing for the AI-Native Era",
+          "text": [
+            "In 2026, interfaces are no longer static. They adapt, respond, and learn from user behavior. We design Generative and Adaptive UI systems that make AI understandable and controllable.",
+            "“Your interface becomes intelligent - without becoming overwhelming.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Intent-Aware Content",
+          "text": [
+            "Adjust content dynamically based on user intent signals, behavioral patterns, and real-time context. The interface learns what each user needs."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Dynamic Insight Surfacing",
+          "text": [
+            "Surface relevant data and insights at exactly the right moment - reducing cognitive load while increasing information density where it matters."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Personalized Dashboards",
+          "text": [
+            "Real-time personalization that adapts layouts and data displays based on user role, usage history, and current workflow context."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Human–AI Collaboration",
+          "text": [
+            "Design interfaces with clear prompt UIs, transparent AI actions, confidence indicators, and escalation options. Users feel empowered - not confused."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "Our UI/UX Capabilities",
+      "intro": [],
+      "items": [
+        {
+          "title": "User Research & Product Strategy",
+          "text": [
+            "From research to pixel-perfect implementation - we cover every stage of the design process with precision and intention.",
+            "Every design decision starts with understanding people. We uncover the real motivations, goals, and frustrations of your users before writing a single line of design.",
+            "Stakeholder interviews",
+            "User persona development",
+            "Empathy & journey mapping",
+            "Jobs-to-be-Done analysis",
+            "Competitive UX benchmarking"
+          ],
+          "image": null,
+          "href": "/services/mobile-application-development"
+        }
+      ],
+      "lists": [
+        [
+          "Stakeholder interviews",
+          "User persona development",
+          "Empathy & journey mapping",
+          "Jobs-to-be-Done analysis",
+          "Competitive UX benchmarking"
+        ]
+      ],
+      "images": [],
+      "ctas": [
+        {
+          "label": "Mobile-First & Responsive Design",
+          "href": "/services/mobile-application-development"
+        },
+        {
+          "label": "Accessibility by Default",
+          "href": "/services/functional-testing"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "The ePhoenix Human-Centered Lifecycle",
+      "intro": [
+        "A proven 4-step process that transforms complex problems into intuitive, high-performance digital experiences."
+      ],
+      "items": [
+        {
+          "title": "Empathize & Define",
+          "text": [
+            "We uncover the core user problem and align it with your business goals. Clarity comes first."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Ideate & Wireframe",
+          "text": [
+            "We rapidly iterate layouts and flows. Multiple versions are tested before refinement."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Visual Identity & Motion",
+          "text": [
+            "We apply visual design principles and motion systems to create a cohesive digital language. Your brand becomes recognizable and memorable."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Usability Testing & Refinement",
+          "text": [
+            "Real users test the experience. We observe, measure, and refine. This prevents expensive redesign cycles post-launch."
+          ],
+          "image": null,
+          "href": "/services/qa-strategy"
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "Let's explore how we can transform your product into an intuitive, intelligent, and high-conversion digital experience that users genuinely enjoy using."
+      ],
+      "items": [
+        {
+          "title": "Design Is a Growth Lever",
+          "text": [
+            "Clear, intuitive interfaces directly impact your bottom line. When users feel comfortable, they stay longer. When they stay longer, revenue grows."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "40%",
+          "text": [
+            "Churn Reduction",
+            "Intuitive interfaces keep users engaged and returning."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "3×",
+          "text": [
+            "User Confidence",
+            "Clear design signals trust, reducing abandonment and hesitation."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "60%",
+          "text": [
+            "Support Costs",
+            "Self-explanatory UX means fewer tickets and faster resolution."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "2×",
+          "text": [
+            "Onboarding Speed",
+            "Users who get value faster stay and convert at higher rates."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "35%",
+          "text": [
+            "Conversion Rate",
+            "Frictionless funnels turn more visitors into paying customers."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "If your product feels harder than it should, redesign is not cosmetic. It’s strategic."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Simplify to Scale",
+          "text": [
+            "You need to simplify a complex product to increase activation and retention."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Modernize Internally",
+          "text": [
+            "You want to modernize legacy systems to improve employee productivity."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Launch Investor-Ready",
+          "text": [
+            "You need an MVP that looks and feels investor-ready from day one."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our UI/UX design services"
+      ],
+      "items": [
+        {
+          "title": "Do you do user research?",
+          "text": [
+            "Yes. Personas, journeys, and testing."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you redesign existing products?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you provide prototypes?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Is design mobile-first?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you test usability?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/services/functional-testing",
+      "/services/mobile-application-development",
+      "/services/qa-strategy"
+    ],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "UI/UX Design & Product",
+      "description": "At ePhoenix, we transform complex systems into intuitive, human-centered digital journeys that prioritize frictionless user experiences and measurable business impact. By focusing on purposeful architecture and modern design, we ensure every interaction reduces churn and drives the high-level performance today's users demand.",
+      "url": "https://www.ephoenixsolutions.com/services/ui-ux-design",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "UI/UX Design & Product"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "UI/UX Design & Product",
+          "item": "https://www.ephoenixsolutions.com/services/ui-ux-design"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you do user research?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Personas, journeys, and testing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you redesign existing products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. With improved usability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide prototypes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Interactive clickable prototypes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is design mobile-first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Always."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you test usability?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. With real users."
+          }
+        }
+      ]
+    }
+  ]
+}

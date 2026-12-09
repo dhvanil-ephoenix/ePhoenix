@@ -1,0 +1,202 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the voices section and its scroll scene. #voices is .hx-voices; svh gaps are clamped. */
+
+@layer sections {
+  .hx-voices {
+    position: relative;
+  }
+  .hx-voices .voices__pin {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    gap: clamp(28px, clamp(28px, 6svh, 48px), 60px);
+    /* ePhoenix: the 100svh pin height applies only while the sideways scene runs (scenes layer). */
+    padding: clamp(55px, 12svh, 96px) var(--space-1) clamp(37px, 8svh, 64px);
+    overflow: clip;
+  }
+  .hx-voices .voices__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start; /* ePhoenix: the title starts level with the text beside it. */
+    gap: 24px 5vw;
+  }
+  .hx-voices .voices__head h2 {
+    max-width: var(--title-measure);
+  }
+  .hx-voices .voices__intro {
+    max-width: 30rem;
+  }
+  .hx-voices .voices__track {
+    --voices-photo: min(44svh, 420px);
+    position: relative;
+  }
+  .hx-voices .voices__thread {
+    position: absolute;
+    left: calc(-1 * var(--space-1));
+    right: 0;
+    top: calc(var(--voices-photo) / 2 - 34px);
+    height: 68px;
+  }
+  .hx-voices .voices__list {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 3vw;
+    list-style: none;
+    padding: 0;
+  }
+  .hx-voices .voices__card {
+    display: grid;
+    align-content: start;
+    gap: 10px;
+  }
+  .hx-voices .voices__photo {
+    height: var(--voices-photo);
+    margin-bottom: 14px;
+  }
+  /* A lighter blue over the people's photos: the brand tint at half strength, softer grain. */
+  .hx-voices .voices__photo:not(.voices__plate) .m-shard__tint {
+    opacity: 0.5;
+  }
+  .hx-voices .voices__photo:not(.voices__plate)::after {
+    opacity: 0.18;
+  }
+  .hx-voices .voices__role {
+    color: var(--color-9);
+  }
+  .hx-voices .voices__line {
+    max-width: 26rem;
+  }
+  @media (max-width: 960px) {
+    .hx-voices .voices__head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-voices .voices__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: clamp(28px, 6svh, 48px);
+    }
+    .hx-voices .voices__track {
+      --voices-photo: min(52vw, 46svh);
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] .hx-voices {
+    view-timeline: --voices-t block;
+    view-timeline-inset: 0;
+  }
+  [data-8b-live] .hx-voices::after {
+    content: '';
+    display: block;
+    height: var(--voices-travel, 0px);
+  }
+  [data-8b-live] .hx-voices .voices__pin {
+    position: sticky;
+    top: 0;
+  }
+  [data-8b-live] .hx-voices .voices__track {
+    width: max-content;
+    animation-name: voices-track;
+    animation-timeline: --voices-t;
+    animation-range: cover 100vh cover calc(100vh + max(var(--voices-travel, 0px), 1px));
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+  }
+  [data-8b-live] .hx-voices .voices__list {
+    display: flex;
+    gap: 7vw;
+    /* ePhoenix: at least the arrowhead's width, so on a phone it ends past the last card. */
+    padding-right: max(8vw, 88px);
+  }
+  [data-8b-live] .hx-voices .voices__card {
+    width: min(30vw, 400px);
+  }
+  [data-8b-live] .hx-voices .m-shard__tint {
+    animation-name: voices-tint, voices-tint-hold;
+    animation-timeline: --voices-t, --voices-t;
+    animation-range:
+      cover calc(100vh + var(--voices-tint-start, 0px)) cover
+        calc(100vh + var(--voices-tint-end, 1px)),
+      cover 0% cover 100vh;
+    animation-timing-function:
+      linear(
+        0,
+        0.0731,
+        0.1426,
+        0.2085,
+        0.271,
+        0.3301,
+        0.3859,
+        0.4385,
+        0.488,
+        0.5345,
+        0.5781,
+        0.6189,
+        0.657,
+        0.6925,
+        0.7254,
+        0.7559,
+        0.784,
+        0.8099,
+        0.8336,
+        0.8553,
+        0.875,
+        0.8928,
+        0.9089,
+        0.9232,
+        0.936,
+        0.9473,
+        0.9571,
+        0.9657,
+        0.973,
+        0.9792,
+        0.9844,
+        0.9886,
+        0.992,
+        0.9946,
+        0.9966,
+        0.998,
+        0.999,
+        0.9996,
+        0.9999,
+        1,
+        1
+      ),
+      linear;
+    animation-fill-mode: both, backwards;
+  }
+  @media (max-width: 960px) {
+    [data-8b-live] .hx-voices .voices__card {
+      width: 74vw;
+    }
+  }
+  @keyframes voices-track {
+    0% {
+      translate: 0px 0px;
+    }
+    100% {
+      translate: calc(-1 * var(--voices-travel, 0px)) 0px;
+    }
+  }
+  @keyframes voices-tint {
+    0% {
+      translate: 30% 0px;
+    }
+    100% {
+      translate: 0% 0px;
+    }
+  }
+  @keyframes voices-tint-hold {
+    0%,
+    100% {
+      translate: var(--voices-tint-hold, 30%) 0px;
+    }
+  }
+}
+
+/* ePhoenix: the pinned stage fills the screen only while the sideways scene runs. */
+@layer scenes {
+  [data-8b-live] .hx-voices .voices__pin {
+    min-height: 100svh;
+  }
+}

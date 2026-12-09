@@ -1,0 +1,356 @@
+/*
+  The case-study showcase (components/halyard/case-showcase.tsx, showcase-row.tsx): a row of
+  cards on the navy ground. The open card takes the free width and shows its cover (or its clip),
+  the client's logo, title, summary and buttons over a navy shade; the closed ones are narrow,
+  dimmed, with the client's logo (or name, read sideways) over a round +. On narrow screens the
+  cards scroll sideways, every one open. The light text keeps at least 4.5:1 on the shade. Also
+  the video popup (video-dialog.tsx).
+*/
+@layer sections {
+  .hx-showcase {
+    --showcase-strip: clamp(84px, 8.5vw, 124px);
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-showcase .showcase {
+    position: relative;
+    margin-top: clamp(28px, 5svh, 48px);
+  }
+  .hx-showcase .showcase__row {
+    display: flex;
+    gap: 8px;
+    height: clamp(480px, 72svh, 640px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-showcase .showcase__card {
+    position: relative;
+    isolation: isolate;
+    flex: 0 0 var(--showcase-strip);
+    min-width: 0;
+    overflow: hidden;
+    background: var(--color-5);
+    color: var(--color-1);
+    transition: flex 0.7s cubic-bezier(0.2, 0.7, 0.1, 1);
+  }
+  .hx-showcase .showcase__card[data-open] {
+    flex: 1 1 0;
+  }
+
+  /* The cover, the clip over it, and the shade over both. */
+  .hx-showcase .showcase__media {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+  }
+  .hx-showcase .showcase__cover {
+    object-fit: cover;
+  }
+  .hx-showcase .showcase__clip {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hx-showcase .showcase__shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgb(11 28 46 / 0.66);
+    transition: background-color 0.5s ease;
+  }
+  .hx-showcase .showcase__card[data-open] .showcase__shade {
+    background:
+      linear-gradient(
+        0deg,
+        rgb(11 28 46 / 0.94) 0,
+        rgb(11 28 46 / 0.62) 46%,
+        rgb(11 28 46 / 0) 76%
+      ),
+      linear-gradient(90deg, rgb(11 28 46 / 0.5) 0, rgb(11 28 46 / 0) 60%);
+  }
+
+  /* A closed card's button: the whole card, the client's logo or name over a round +. */
+  .hx-showcase .showcase__toggle {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 28px 10px;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  .hx-showcase .showcase__toggle:focus-visible {
+    outline: 2px solid var(--color-4);
+    outline-offset: -4px;
+  }
+  .hx-showcase .showcase__peek {
+    display: grid;
+    justify-items: center;
+    width: 100%;
+    min-height: 0;
+  }
+  .hx-showcase .showcase__name {
+    max-height: 22rem;
+    overflow: hidden;
+    writing-mode: vertical-rl;
+    rotate: 180deg;
+    letter-spacing: 0.14em;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hx-showcase .showcase__logo {
+    width: auto;
+    max-width: min(100%, 160px);
+    height: 40px;
+    padding: 8px 10px;
+    border-radius: 4px;
+    background: var(--color-1);
+    object-fit: contain;
+  }
+  .hx-showcase .showcase__plus {
+    position: relative;
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgb(240 240 240 / 0.6);
+    border-radius: 50%;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+  .hx-showcase .showcase__plus::before,
+  .hx-showcase .showcase__plus::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 1.5px;
+    background: currentColor;
+    translate: -50% -50%;
+  }
+  .hx-showcase .showcase__plus::after {
+    rotate: 90deg;
+  }
+  @media (hover: hover) {
+    .hx-showcase .showcase__card:not([data-open]):hover .showcase__plus {
+      background: var(--color-1);
+      color: var(--color-5);
+    }
+    .hx-showcase .showcase__card:not([data-open]):hover .showcase__shade {
+      background: rgb(11 28 46 / 0.48);
+    }
+  }
+  /* The open card keeps its button for keyboard users, out of sight; the card shows its focus. */
+  .hx-showcase .showcase__card[data-open] .showcase__toggle {
+    inset: 0 auto auto 0;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .hx-showcase .showcase__card[data-open]:has(.showcase__toggle:focus-visible) {
+    outline: 2px solid var(--color-4);
+    outline-offset: -4px;
+  }
+
+  /*
+    The open card's words, at a set width so they do not reflow while the card widens; they come
+    in once it has, and go at once when it closes.
+  */
+  .hx-showcase .showcase__content {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+    display: grid;
+    justify-items: start;
+    gap: clamp(12px, 2.2svh, 20px);
+    width: min(40rem, 56vw);
+    padding: clamp(24px, 3vw, 44px);
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 16px;
+    transition:
+      opacity 0.2s ease,
+      translate 0.2s ease,
+      visibility 0s linear 0.2s;
+  }
+  .hx-showcase .showcase__card[data-open] .showcase__content {
+    opacity: 1;
+    visibility: visible;
+    translate: 0 0;
+    transition:
+      opacity 0.5s ease 0.3s,
+      translate 0.6s cubic-bezier(0.2, 0.7, 0.1, 1) 0.3s,
+      visibility 0s linear 0s;
+  }
+  .hx-showcase .showcase__title {
+    max-width: 24ch;
+    margin: 0;
+  }
+  .hx-showcase .showcase__summary {
+    display: -webkit-box;
+    max-width: 34rem;
+    margin: 0;
+    overflow: hidden;
+    color: rgb(240 240 240 / 0.88);
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+  .hx-showcase .showcase__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 4px;
+  }
+  /* Light buttons on the photo, as on the photo hero. */
+  .hx-showcase .m-btn {
+    border-color: var(--color-1);
+    background: var(--color-1);
+    color: var(--color-2);
+  }
+  .hx-showcase .m-btn-2 {
+    border-color: rgb(240 240 240 / 0.75);
+    color: var(--color-1);
+  }
+  .hx-showcase .showcase__watch {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+  }
+  .hx-showcase .showcase__watch svg {
+    width: 12px;
+    height: 12px;
+  }
+  .hx-showcase .showcase__watch svg path {
+    fill: currentColor;
+  }
+
+  .hx-showcase .showcase__pause {
+    position: absolute;
+    right: clamp(16px, 2.4vw, 32px);
+    bottom: clamp(16px, 2.4vw, 32px);
+    z-index: 3;
+    width: 42px;
+    height: 42px;
+    border-color: rgb(240 240 240 / 0.6);
+    border-radius: 50%;
+    background: rgb(11 28 46 / 0.45);
+    color: var(--color-1);
+  }
+  .hx-showcase .showcase__pause svg path {
+    fill: currentColor;
+  }
+
+  /* Narrow screens: every card open, scrolling sideways; no clip plays. */
+  @media (max-width: 899.98px) {
+    .hx-showcase .showcase__row {
+      gap: 12px;
+      height: auto;
+      margin-inline: calc(-1 * var(--space-1));
+      padding: 0 var(--space-1) 8px;
+      overflow-x: auto;
+      scroll-padding-inline: var(--space-1);
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+    }
+    .hx-showcase .showcase__card,
+    .hx-showcase .showcase__card[data-open] {
+      flex: 0 0 min(84vw, 420px);
+      height: clamp(440px, 70svh, 540px);
+      scroll-snap-align: start;
+      transition: none;
+    }
+    .hx-showcase .showcase__toggle,
+    .hx-showcase .showcase__pause {
+      display: none;
+    }
+    .hx-showcase .showcase__card .showcase__shade {
+      background: linear-gradient(
+        0deg,
+        rgb(11 28 46 / 0.95) 0,
+        rgb(11 28 46 / 0.7) 55%,
+        rgb(11 28 46 / 0.1) 85%
+      );
+    }
+    .hx-showcase .showcase__card .showcase__content {
+      right: 0;
+      width: auto;
+      padding: 22px;
+      opacity: 1;
+      visibility: visible;
+      translate: none;
+      transition: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hx-showcase :is(.showcase__card, .showcase__shade, .showcase__content, .showcase__plus) {
+      transition: none;
+    }
+  }
+
+  /* ── The video popup ────────────────────────────────────────────────── */
+  .video-dialog {
+    width: min(1100px, 92vw);
+    max-width: none;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    color: var(--color-1);
+  }
+  .video-dialog::backdrop {
+    background: rgb(11 28 46 / 0.88);
+  }
+  .video-dialog__frame {
+    aspect-ratio: 16 / 9;
+    background: #000;
+  }
+  .video-dialog__frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video-dialog__close {
+    position: absolute;
+    top: -54px;
+    right: 0;
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgb(240 240 240 / 0.6);
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+  .video-dialog__close:focus-visible {
+    outline: 2px solid var(--color-4);
+    outline-offset: 3px;
+  }
+  .video-dialog__close svg {
+    width: 16px;
+    height: 16px;
+  }
+  .video-dialog__close svg path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+  }
+}

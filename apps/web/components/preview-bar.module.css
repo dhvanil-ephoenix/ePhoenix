@@ -1,0 +1,36 @@
+/* The draft-mode bar in Halyard's language: an ink pill with the red live pill to exit. */
+@layer sections {
+  .bar {
+    position: fixed;
+    left: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 60;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 6px 6px 18px;
+    border-radius: 999px;
+    background: var(--color-2);
+    color: var(--color-1);
+    font-family: var(--font-2);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+  .exit {
+    min-height: 32px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-7);
+    color: var(--color-8);
+    font: inherit;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  .exit:hover,
+  .exit:focus-visible {
+    background: var(--color-3);
+  }
+}

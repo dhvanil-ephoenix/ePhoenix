@@ -1,0 +1,10 @@
+{
+  "extends": "@ephoenix/typescript-config/library.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "allowImportingTsExtensions": true
+  },
+  "include": [
+    "src/**/*.ts"
+  ]
+}

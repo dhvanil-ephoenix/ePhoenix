@@ -1,0 +1,29 @@
+{
+  "name": "@ephoenix/site-import",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "description": "Extracts the live site's pages, FAQs, media and metadata into structured JSON for the content import.",
+  "scripts": {
+    "extract": "tsx src/cli.ts",
+    "lint": "oxlint -c ../../.oxlintrc.json src",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "content:import": "tsx src/import/run.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "image-size": "^2.1.0",
+    "p-limit": "^7.3.3",
+    "zod": "catalog:",
+    "@supabase/supabase-js": "catalog:"
+  },
+  "devDependencies": {
+    "@ephoenix/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "tsx": "^4.23.15",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

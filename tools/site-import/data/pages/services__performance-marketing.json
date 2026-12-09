@@ -1,0 +1,1188 @@
+{
+  "path": "/services/performance-marketing",
+  "url": "https://www.ephoenixsolutions.com/services/performance-marketing",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Performance Marketing Agency | ePhoenix Solutions",
+    "description": "Performance Marketing Agency by ePhoenix Solutions building systems that prioritize revenue over vanity metrics through disciplined attribution and high-velocity creative. Drive consistent results.",
+    "canonical": "https://www.ephoenixsolutions.com/services/performance-marketing",
+    "robots": "index, follow",
+    "ogTitle": "Performance Marketing Agency | ePhoenix Solutions",
+    "ogDescription": "Performance Marketing Agency by ePhoenix Solutions building systems that prioritize revenue over vanity metrics through disciplined attribution and high-velocity creative. Drive consistent results.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Performance+Marketing+Agency+%7C+ePhoenix+Solutions&description=Performance+Marketing+Agency+by+ePhoenix+Solutions+building+systems+that+prioritize+revenue+over+vanity+metrics+through+disciplined+attribution+and+hi&category=Services"
+  },
+  "h1": "Performance Marketing & Paid Advertising Scale with Scientific Certainty",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Performance Marketing",
+      "url": "https://www.ephoenixsolutions.com/services/performance-marketing"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you measure ROI?",
+      "answer": "Through conversion tracking and attribution models."
+    },
+    {
+      "question": "Do you manage Google & Meta ads?",
+      "answer": "Yes. Full funnel campaigns."
+    },
+    {
+      "question": "Do you optimize creatives?",
+      "answer": "Yes, we use Data-Driven Creative Testing and dynamic iterations to ensure your ads maintain high engagement and low fatigue."
+    },
+    {
+      "question": "What is CAPI?",
+      "answer": "Server-side tracking for better data accuracy."
+    },
+    {
+      "question": "Can you reduce CAC?",
+      "answer": "Yes. Through targeting and optimization."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Performance Marketing & Paid Advertising Scale with Scientific Certainty",
+      "intro": [
+        "Measurable ROI. Zero Guesswork. In 2026, paid advertising is not about spending more. It's about spending smarter. Algorithms decide who sees your ads. Privacy rules reshape attribution. AI optimizes bids in milliseconds. But most companies still struggle with one question: 'Where is our money actually going?' At ePhoenix, we build performance marketing systems that remove uncertainty. Every campaign is engineered around revenue - not vanity metrics. We don't chase clicks. We engineer growth."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Scale with clarity, not guesswork",
+          "text": [
+            "Reports filled with impressions, click-through rates, and CPC often fail to answer the real question: Did this generate pipeline? Did it increase MRR? Did it lower CAC sustainably?"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Vanity Metric Reliance",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Attribution Ambiguity",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Leaking Budget",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Unscalable Strategies",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The 2026 Shift: Predictive & Value-Based Bidding",
+          "text": [
+            "Algorithms handle targeting: Traditional bidding strategies focused on lowering CPC. That's outdated. Instead of optimizing for cheap clicks, we optimize for profitable customers."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Our Performance Marketing Capabilities",
+          "text": [
+            "We capture high-intent demand and build multi-channel engines designed to scale your revenue profitably."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Search Engine Marketing (SEM)",
+          "text": [
+            "Structuring campaigns around buying intent",
+            "Using AI-enhanced bidding models",
+            "Optimizing Quality Scores",
+            "Testing ad extensions and structured snippets"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Paid Social (LinkedIn & Meta)",
+          "text": [
+            "Professional demographic targeting",
+            "Company-size segmentation",
+            "Industry-specific filtering",
+            "Lookalike modeling based on high-value customers"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Programmatic & Display",
+          "text": [
+            "Behavior-driven",
+            "Context-aware",
+            "Optimized for brand safety",
+            "Performance-measured"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Retargeting & Lifecycle",
+          "text": [
+            "Conversion rates",
+            "Lead quality",
+            "Customer lifetime value"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Structuring campaigns around buying intent",
+          "Using AI-enhanced bidding models",
+          "Optimizing Quality Scores",
+          "Testing ad extensions and structured snippets"
+        ],
+        [
+          "Professional demographic targeting",
+          "Company-size segmentation",
+          "Industry-specific filtering",
+          "Lookalike modeling based on high-value customers"
+        ],
+        [
+          "Behavior-driven",
+          "Context-aware",
+          "Optimized for brand safety",
+          "Performance-measured"
+        ],
+        [
+          "Conversion rates",
+          "Lead quality",
+          "Customer lifetime value"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The ePhoenix High-Velocity Framework",
+          "text": [
+            "Our disciplined approach removes the guessing game from advertising and builds a scalable ROI engine."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Audit & Benchmarking",
+          "text": [
+            "Identifying budget leaks, underperforming channels, and attribution blind spots for immediate impact.",
+            "Budget Leak Audit",
+            "Channel Analysis",
+            "Attribution blind spots",
+            "Misaligned bidding strategies"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Budget Leak Audit",
+          "Channel Analysis",
+          "Attribution blind spots",
+          "Misaligned bidding strategies"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "AI-Powered Media Buying (With Human Oversight)",
+      "intro": [
+        "Platforms like Performance Max and Advantage+ automate bidding and targeting. We leverage these systems - but never blindly.",
+        "Time drained on:",
+        "Our self-governing squad:",
+        "“”"
+      ],
+      "items": [
+        {
+          "title": "Human Expertise",
+          "text": [
+            "Ensuring automated algorithms never compromise your brand safety or long-term reputation.",
+            "Mapping media performance directly to high-level business goals beyond platform metrics.",
+            "Verifying that platform-reported ROAS translates to actual cash-in-bank and unit economics.",
+            "AI accelerates execution. Human expertise ensures direction.",
+            "“AI accelerates execution. Human expertise ensures direction.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Modern development demands:",
+          "text": [
+            "Ensuring automated algorithms never compromise your brand safety or long-term reputation.",
+            "Mapping media performance directly to high-level business goals beyond platform metrics.",
+            "Verifying that platform-reported ROAS translates to actual cash-in-bank and unit economics.",
+            "AI accelerates execution. Human expertise ensures direction.",
+            "“AI accelerates execution. Human expertise ensures direction.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-enabled infrastructure:",
+          "text": [
+            "Ensuring automated algorithms never compromise your brand safety or long-term reputation.",
+            "Mapping media performance directly to high-level business goals beyond platform metrics.",
+            "Verifying that platform-reported ROAS translates to actual cash-in-bank and unit economics.",
+            "AI accelerates execution. Human expertise ensures direction.",
+            "“AI accelerates execution. Human expertise ensures direction.”"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Guardrails for brand safety",
+          "Strategic alignment with business goals",
+          "Audience segmentation oversight",
+          "Budget control mechanisms"
+        ],
+        [
+          "Ensuring automated algorithms never compromise your brand safety or long-term reputation.",
+          "Mapping media performance directly to high-level business goals beyond platform metrics.",
+          "Verifying that platform-reported ROAS translates to actual cash-in-bank and unit economics."
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Privacy-First Attribution in a Post-Cookie World",
+          "text": [
+            "Third-party cookies are fading. Data accuracy is harder than ever. You cannot optimize what you cannot measure."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": "Creative Is the New Targeting",
+      "intro": [
+        "Algorithms now handle audience targeting. The competitive edge has shifted to creative.",
+        "Time drained on:",
+        "Our self-governing squad:",
+        "“”"
+      ],
+      "items": [
+        {
+          "title": "Creative Velocity",
+          "text": [
+            "First 3 seconds that stop the scroll and capture attention.",
+            "Benefit-driven copy that addresses core customer desires.",
+            "Testing bundles, discounts, and value-adds for conversions.",
+            "Comparing UGC-style content vs. high-production assets.",
+            "Creative velocity drives performance velocity. Our rapid testing cycle ensures you never hit creative fatigue.",
+            "“Winning creatives are scaled aggressively. Underperforming assets are retired quickly.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Modern development demands:",
+          "text": [
+            "First 3 seconds that stop the scroll and capture attention.",
+            "Benefit-driven copy that addresses core customer desires.",
+            "Testing bundles, discounts, and value-adds for conversions.",
+            "Comparing UGC-style content vs. high-production assets.",
+            "Creative velocity drives performance velocity. Our rapid testing cycle ensures you never hit creative fatigue.",
+            "“Winning creatives are scaled aggressively. Underperforming assets are retired quickly.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-enabled infrastructure:",
+          "text": [
+            "First 3 seconds that stop the scroll and capture attention.",
+            "Benefit-driven copy that addresses core customer desires.",
+            "Testing bundles, discounts, and value-adds for conversions.",
+            "Comparing UGC-style content vs. high-production assets.",
+            "Creative velocity drives performance velocity. Our rapid testing cycle ensures you never hit creative fatigue.",
+            "“Winning creatives are scaled aggressively. Underperforming assets are retired quickly.”"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Who should we target?",
+          "What message converts best?"
+        ],
+        [
+          "First 3 seconds that stop the scroll and capture attention.",
+          "Benefit-driven copy that addresses core customer desires.",
+          "Testing bundles, discounts, and value-adds for conversions.",
+          "Comparing UGC-style content vs. high-production assets."
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Advertising Without Guesswork",
+          "text": [
+            "In 2026, paid media must operate like an investment portfolio: Calculated, Measured, Optimized, Scaled with discipline."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "We work best with results-driven teams where growth accelerates, waste decreases, and confidence increases."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SaaS & Fintech Founders",
+          "text": [
+            "Build a predictable lead flow to scale Monthly Recurring Revenue (MRR) through venture stages."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Marketing Directors",
+          "text": [
+            "Obtain transparent reporting tied directly to pipeline growth and revenue accountability."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "E-commerce & D2C Leaders",
+          "text": [
+            "Optimize CAC and break through return-on-ad-spend plateaus in hyper-competitive markets."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 10,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Full-Stack Growth Advantage",
+          "text": [
+            "We don't just buy media; we build the technical infrastructure required for precise tracking and insights."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 11,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 12,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our performance marketing services"
+      ],
+      "items": [
+        {
+          "title": "How do you measure ROI?",
+          "text": [
+            "Through conversion tracking and attribution models."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you manage Google & Meta ads?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you optimize creatives?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What is CAPI?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you reduce CAC?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 13,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Performance Marketing",
+      "description": "Performance Marketing Agency by ePhoenix Solutions building systems that prioritize revenue over vanity metrics through disciplined attribution and high-velocity creative. Drive consistent results.",
+      "url": "https://www.ephoenixsolutions.com/services/performance-marketing",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Performance Marketing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Performance Marketing",
+          "item": "https://www.ephoenixsolutions.com/services/performance-marketing"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you measure ROI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Through conversion tracking and attribution models."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you manage Google & Meta ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Full funnel campaigns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you optimize creatives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we use Data-Driven Creative Testing and dynamic iterations to ensure your ads maintain high engagement and low fatigue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is CAPI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Server-side tracking for better data accuracy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you reduce CAC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Through targeting and optimization."
+          }
+        }
+      ]
+    }
+  ]
+}

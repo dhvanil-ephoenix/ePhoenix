@@ -1,0 +1,948 @@
+{
+  "path": "/services/application-support",
+  "url": "https://www.ephoenixsolutions.com/services/application-support",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Application Maintenance and Support Service | ePhoenix Solutions",
+    "description": "Application Maintenance and Support Service by ePhoenix Solutions ensuring stable, secure systems with 24/7 monitoring and rapid issue resolution. Maintain performance with continuous optimization.",
+    "canonical": "https://www.ephoenixsolutions.com/services/application-support",
+    "robots": "index, follow",
+    "ogTitle": "Application Maintenance and Support Service | ePhoenix Solutions",
+    "ogDescription": "Application Maintenance and Support Service by ePhoenix Solutions ensuring stable, secure systems with 24/7 monitoring and rapid issue resolution. Maintain performance with continuous optimization.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Application+Maintenance+and+Support+Service+%7C+ePhoenix+Solutions&description=Application+Maintenance+and+Support+Service+by+ePhoenix+Solutions+ensuring+stable%2C+secure+systems+with+24%2F7+monitoring+and+rapid+issue+resolution.+Mai&category=Services"
+  },
+  "h1": "Engineering-Led Application Support & Maintenance Services That Keep Systems Always On",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Engineering-Led Application Support",
+      "url": "https://www.ephoenixsolutions.com/services/application-support"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is included in maintenance and support services?",
+      "answer": "Our services include monitoring, bug fixing, performance optimization, security updates, and continuous system improvements."
+    },
+    {
+      "question": "Do you provide 24/7 support?",
+      "answer": "Absolutely. Your business doesn't pause-and neither do we. Using proven Site Reliability Engineering (SRE) practices combined with smart, automated alerting, we continuously monitor your systems and respond instantly to any anomalies. The result? Maximum uptime, faster issue resolution, and complete peace of mind."
+    },
+    {
+      "question": "What is predictive maintenance?",
+      "answer": "Predictive maintenance helps you stay ahead of problems instead of reacting to them. By leveraging AI-driven telemetry, we continuously analyze system behavior to detect early warning signs-so issues are resolved before they impact performance, users, or revenue."
+    },
+    {
+      "question": "How do you handle security updates?",
+      "answer": "We perform continuous vulnerability scanning and apply patches proactively to protect systems from emerging threats."
+    },
+    {
+      "question": "Can you maintain AI-based applications?",
+      "answer": "Yes-and we go beyond basic support. With advanced MLOps practices, we actively monitor your AI systems for model drift, maintain data pipeline integrity, and continuously fine-tune performance. This ensures your AI stays accurate, reliable, and aligned with real-world conditions as your business evolves."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Engineering-Led Application Support & Maintenance Services That Keep Systems Always On",
+      "intro": [
+        "Continuous Reliability. Protecting Your Digital Investment. Launching software is only the beginning. Keeping it fast, secure, and dependable over time is what determines long-term success. At ePhoenix, we provide engineering-led maintenance and support services designed to ensure your digital systems remain stable, secure, and continuously optimized. We don't treat support as a reactive helpdesk function. We operate as a lifecycle reliability partner, ensuring your technology evolves without disruption."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "What Happens When Support Is an Afterthought",
+      "intro": [
+        "Most teams focus entirely on launching - and treat ongoing maintenance as optional. The consequences compound silently until they become critical."
+      ],
+      "items": [
+        {
+          "title": "Unplanned Downtime",
+          "text": [
+            "Without proactive monitoring and a dedicated support team, system failures surface in production - costing you revenue, users, and trust."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security Vulnerabilities",
+          "text": [
+            "Unpatched dependencies and outdated infrastructure silently accumulate risk. Without continuous maintenance, your systems become easy targets."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Performance Degradation",
+          "text": [
+            "As usage scales, untended systems slow down. Without systematic performance tuning, the user experience quietly erodes over time."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Support That Scales With Your Needs",
+      "intro": [
+        "From reactive incident resolution to a full lifecycle reliability partnership - choose the support model that fits where you are today."
+      ],
+      "items": [
+        {
+          "title": "Reactive Support",
+          "text": [
+            "Break-Fix & Issue Resolution",
+            "24/7 incident response",
+            "Bug fixes and hotfixes",
+            "SLA-backed response times",
+            "Root cause analysis reports"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Proactive Maintenance",
+          "text": [
+            "Continuous Health & Security",
+            "Automated monitoring & alerting",
+            "Dependency & security patching",
+            "Performance profiling",
+            "Monthly health reports"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Strategic Partnership",
+          "text": [
+            "Lifecycle Reliability Partner",
+            "Dedicated engineering pod",
+            "Roadmap-aligned improvements",
+            "Capacity planning & scaling",
+            "Quarterly architecture reviews"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "24/7 incident response",
+          "Bug fixes and hotfixes",
+          "SLA-backed response times",
+          "Root cause analysis reports"
+        ],
+        [
+          "Automated monitoring & alerting",
+          "Dependency & security patching",
+          "Performance profiling",
+          "Monthly health reports"
+        ],
+        [
+          "Dedicated engineering pod",
+          "Roadmap-aligned improvements",
+          "Capacity planning & scaling",
+          "Quarterly architecture reviews"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "How We Keep Your Systems Always On",
+      "intro": [
+        "Our SRE-informed reliability framework covers every layer of your application - from infrastructure to user experience."
+      ],
+      "items": [
+        {
+          "title": "24/7 Monitoring",
+          "text": [
+            "Continuous observability across infrastructure, services, and application layers with intelligent alerting."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Incident Response",
+          "text": [
+            "Rapid triage, root cause analysis, and resolution with clear post-incident reports and prevention plans."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Performance Tuning",
+          "text": [
+            "Systematic profiling, database query optimization, and caching strategies to keep response times low."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Continuous Updates",
+          "text": [
+            "Proactive dependency upgrades, security patches, and compatibility maintenance on a rolling schedule."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Health Reporting",
+          "text": [
+            "Monthly reliability reports with SLA compliance data, incident summaries, and improvement recommendations."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "AI-Powered Support at the Core",
+      "intro": [
+        "We embed AI-driven observability and automation into every layer of your support coverage - turning reactive firefighting into intelligent, proactive reliability."
+      ],
+      "items": [
+        {
+          "title": "Predictive Issue Detection",
+          "text": [
+            "AI-driven telemetry continuously analyses system behaviour patterns to surface anomalies before they escalate into outages."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "MLOps-Backed AI App Support",
+          "text": [
+            "For AI-powered applications, we monitor model drift, maintain data pipeline integrity, and continuously fine-tune performance."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Intelligent Alerting",
+          "text": [
+            "Smart noise-reduction filters separate critical signals from routine fluctuations - so your team only acts on what matters."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Automated Remediation",
+          "text": [
+            "Scripted runbooks and self-healing workflows resolve common failure patterns automatically, reducing mean time to recovery."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "A Support Partner, Not Just a Vendor",
+      "intro": [
+        "Most support providers react to problems. We prevent them. Here's what makes ePhoenix's approach different."
+      ],
+      "items": [
+        {
+          "title": "We Care About Long-Term Outcomes",
+          "text": [
+            "We don't disappear after launch. We operate as a long-term reliability partner invested in your success, not just ticket closures."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SRE-Informed Practices",
+          "text": [
+            "Every engagement is built on Site Reliability Engineering principles - turning operations into a strategic advantage."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security-First Mindset",
+          "text": [
+            "Continuous vulnerability scanning and proactive patching ensure your systems stay protected as the threat landscape evolves."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Transparent Communication",
+          "text": [
+            "Clear SLAs, regular reporting, and dedicated contacts - you always know the health of your systems and what we're doing about it."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-Enhanced Support",
+          "text": [
+            "We use AI observability tools and MLOps practices to deliver faster detection, smarter alerting, and lower MTTR than traditional support."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "Built for Teams That Can't Afford Downtime",
+      "intro": [
+        "Whether you're a fast-growing startup or an enterprise with mission-critical systems, our support scales to meet your reliability demands."
+      ],
+      "items": [
+        {
+          "title": "SaaS & Product Companies",
+          "text": [
+            "You've shipped. Now you need continuous reliability as your user base grows and product evolves - without rebuilding your team."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-Powered Applications",
+          "text": [
+            "Model drift, pipeline failures, and data quality issues require specialised monitoring that traditional support teams can't provide."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "E-Commerce & Retail Platforms",
+          "text": [
+            "Downtime during peak traffic means direct revenue loss. Our 24/7 support ensures your storefront is always operational."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Enterprise Software Systems",
+          "text": [
+            "Complex, interconnected systems require deep architectural knowledge and proactive maintenance to avoid cascading failures."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Mobile & Cross-Platform Apps",
+          "text": [
+            "OS updates, device fragmentation, and API deprecations require ongoing vigilance to maintain a seamless user experience."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Startups Scaling Fast",
+          "text": [
+            "When your team is focused on growth, we handle the operational reliability so nothing breaks under the weight of success."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": "Ready to Stop Firefighting and Start Preventing?",
+      "intro": [
+        "Let ePhoenix handle the reliability so your team can focus on building. Get in touch to discuss the right support model for your systems."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our application support services"
+      ],
+      "items": [
+        {
+          "title": "What is included in maintenance and support services?",
+          "text": [
+            "Our services include monitoring, bug fixing, performance optimization, security updates, and continuous system improvements."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you provide 24/7 support?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What is predictive maintenance?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you handle security updates?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you maintain AI-based applications?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Engineering-Led Application Support",
+      "description": "Application Maintenance and Support Service by ePhoenix Solutions ensuring stable, secure systems with 24/7 monitoring and rapid issue resolution. Maintain performance with continuous optimization.",
+      "url": "https://www.ephoenixsolutions.com/services/application-support",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Engineering-Led Application Support"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Engineering-Led Application Support",
+          "item": "https://www.ephoenixsolutions.com/services/application-support"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included in maintenance and support services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our services include monitoring, bug fixing, performance optimization, security updates, and continuous system improvements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide 24/7 support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Your business doesn't pause-and neither do we. Using proven Site Reliability Engineering (SRE) practices combined with smart, automated alerting, we continuously monitor your systems and respond instantly to any anomalies. The result? Maximum uptime, faster issue resolution, and complete peace of mind."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is predictive maintenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Predictive maintenance helps you stay ahead of problems instead of reacting to them. By leveraging AI-driven telemetry, we continuously analyze system behavior to detect early warning signs-so issues are resolved before they impact performance, users, or revenue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle security updates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We perform continuous vulnerability scanning and apply patches proactively to protect systems from emerging threats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you maintain AI-based applications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes-and we go beyond basic support. With advanced MLOps practices, we actively monitor your AI systems for model drift, maintain data pipeline integrity, and continuously fine-tune performance. This ensures your AI stays accurate, reliable, and aligned with real-world conditions as your business evolves."
+          }
+        }
+      ]
+    }
+  ]
+}

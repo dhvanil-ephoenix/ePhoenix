@@ -1,0 +1,356 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the nav section. #nav is .hx-nav; svh gaps are clamped. */
+
+@layer sections {
+  .hx-nav {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 50;
+  }
+  /* The bar's height, shared with what must start below it (the notice sheet). */
+  :root {
+    --nav-bar: 68px;
+  }
+  @media (max-width: 960px) {
+    :root {
+      --nav-bar: 60px;
+    }
+  }
+  .hx-nav .nav__bar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    height: var(--nav-bar);
+    padding: 0 var(--space-1);
+    background: transparent;
+    transition:
+      transform 0.45s cubic-bezier(0.7, 0, 0.2, 1),
+      background-color 0.3s ease;
+  }
+  .hx-nav[data-scrolled] .nav__bar {
+    background: var(--color-1);
+  }
+  .hx-nav[data-hidden] .nav__bar {
+    transform: translateY(-100%);
+  }
+  /*
+    ePhoenix: the logo takes the bar's ink, like the links, so the site name (shown when no logo
+    image is set) reads light over the home hero's photo too, not dark on the navy. It is a flex
+    box, so the logo image sits on no line of text (which pushed it 2px low) and is exactly
+    centred in the bar, the same space above and below it.
+  */
+  .hx-nav .nav__logo {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    color: inherit;
+  }
+  /*
+    The links row spans the bar's full height (the labels stay centred), so a pointer moving
+    between two menu triggers, even a little above or below the labels, stays inside the row and
+    keeps the open menu (header.tsx).
+  */
+  .hx-nav .nav__links {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    gap: 26px;
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .hx-nav .nav__menu {
+    display: none;
+    min-height: 40px;
+    padding: 0 18px;
+    font-size: 14px;
+  }
+  /*
+    ePhoenix: the phone menu, in the desktop mega menu's language. A native modal <dialog> (focus
+    trap, inert page, Escape) over the grey ground: the logo and Close, then a white sheet with cut
+    corners holding the items as numbered serif rows. An item with links (Services, Industries)
+    has a toggle with its count that unfolds them as the mega menu's grid tiles. The current page
+    is pale blue; the call to action is a full-width pill pinned at the bottom.
+  */
+  .hx-nav .nav__panel {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    align-content: start;
+    gap: 18px;
+    width: auto;
+    height: auto;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 20px var(--space-1) 0;
+    border: 0;
+    background: var(--color-1);
+    color: var(--color-2);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .hx-nav .nav__panel:not([open]) {
+    display: none;
+  }
+  .hx-nav .nav__panel::backdrop {
+    background: transparent;
+  }
+  .hx-nav .nav__panel-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hx-nav .nav__close {
+    min-height: 40px;
+    padding: 0 18px;
+    font-size: 14px;
+  }
+
+  /* The sheet. */
+  .hx-nav .nav__panel-links {
+    position: relative;
+    isolation: isolate;
+    padding: 6px 16px 10px;
+    filter: drop-shadow(0 18px 30px rgb(11 28 46 / 0.1));
+  }
+  .hx-nav .nav__panel-links::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: #fbfcfd;
+    clip-path: polygon(
+      16px 0,
+      calc(100% - 16px) 0,
+      100% 16px,
+      100% calc(100% - 16px),
+      calc(100% - 16px) 100%,
+      16px 100%,
+      0 calc(100% - 16px),
+      0 16px
+    );
+  }
+  .hx-nav .nav__panel-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-nav .nav__panel-item + .nav__panel-item {
+    border-top: 1px solid color-mix(in srgb, var(--color-2) 9%, transparent);
+  }
+
+  /* An item: number, serif label, and (with links) the toggle. */
+  .hx-nav .nav__panel-row {
+    display: grid;
+    grid-template-columns: 2.1em minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+    min-height: 62px;
+  }
+  .hx-nav .nav__panel-num {
+    color: var(--color-9);
+  }
+  .hx-nav .nav__panel-link {
+    padding: 12px 0;
+    font-family: var(--font-1);
+    font-size: clamp(26px, 7vw, 36px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.012em;
+    font-variation-settings: 'opsz' 60;
+    color: inherit;
+    text-decoration: none;
+  }
+  .hx-nav .nav__panel-link[aria-current] {
+    color: var(--color-7);
+  }
+  .hx-nav .nav__panel-row:has([aria-current]) .nav__panel-num {
+    color: var(--color-3);
+  }
+  .hx-nav .nav__panel-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 58px;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    background: color-mix(in srgb, var(--color-2) 4%, transparent);
+    color: var(--color-2);
+    font: 600 12px / 1 var(--font-2);
+    cursor: pointer;
+    clip-path: polygon(
+      8px 0,
+      calc(100% - 8px) 0,
+      100% 8px,
+      100% calc(100% - 8px),
+      calc(100% - 8px) 100%,
+      8px 100%,
+      0 calc(100% - 8px),
+      0 8px
+    );
+    transition:
+      background 0.2s ease,
+      color 0.2s ease;
+  }
+  .hx-nav .nav__panel-toggle[aria-expanded='true'] {
+    background: color-mix(in srgb, var(--color-3) 12%, #fff);
+    color: var(--color-7);
+  }
+  .hx-nav .nav__panel-toggle:focus-visible {
+    outline: 2px solid var(--color-3);
+    outline-offset: -4px;
+  }
+  .hx-nav .nav__panel-caret {
+    width: 10px;
+    height: 6px;
+    transition: rotate 0.25s ease;
+  }
+  .hx-nav .nav__panel-toggle[aria-expanded='true'] .nav__panel-caret {
+    rotate: 180deg;
+  }
+
+  /* The unfolded links: the mega menu's grid tiles, two to a row. */
+  .hx-nav .nav__panel-sub {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    margin: 0 0 14px;
+    padding: 0;
+    list-style: none;
+    animation: panel-unfold 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .hx-nav .nav__panel-sub[hidden] {
+    display: none;
+  }
+  .hx-nav .nav__panel-tile {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 7px;
+    height: 100%;
+    padding: 10px 11px 12px;
+    background: color-mix(in srgb, var(--color-2) 3%, transparent);
+    color: inherit;
+    text-decoration: none;
+    clip-path: polygon(
+      9px 0,
+      calc(100% - 9px) 0,
+      100% 9px,
+      100% calc(100% - 9px),
+      calc(100% - 9px) 100%,
+      9px 100%,
+      0 calc(100% - 9px),
+      0 9px
+    );
+    transition:
+      background 0.2s ease,
+      color 0.2s ease;
+  }
+  .hx-nav .nav__panel-tile-title {
+    font-family: var(--font-1);
+    font-size: 15.5px;
+    line-height: 1.2;
+    font-variation-settings: 'opsz' 60;
+  }
+  .hx-nav .nav__panel-tile-count {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-9);
+  }
+  .hx-nav .nav__panel-tile:is(:hover, :active) {
+    background: color-mix(in srgb, var(--color-3) 6%, transparent);
+  }
+  .hx-nav .nav__panel-tile:focus-visible {
+    outline: 2px solid var(--color-3);
+    outline-offset: -2px;
+  }
+  .hx-nav .nav__panel-tile[aria-current] {
+    background: color-mix(in srgb, var(--color-3) 10%, #fff);
+    color: var(--color-7);
+  }
+  .hx-nav .nav__panel-tile[aria-current] :is(.nav__panel-num, .nav__panel-tile-count) {
+    color: var(--color-3);
+  }
+
+  /* The call to action, pinned to the bottom of the screen over a fade of the ground. */
+  .hx-nav .nav__panel-foot {
+    position: sticky;
+    bottom: 0;
+    align-self: end;
+    padding: 22px 0 max(20px, env(safe-area-inset-bottom));
+    background: linear-gradient(transparent, var(--color-1) 40%);
+  }
+  .hx-nav .nav__panel-live {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* The rows rise in one after another as the menu opens. */
+  .hx-nav .nav__panel[open] .nav__panel-item {
+    animation: panel-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 45ms + 60ms);
+  }
+  @keyframes panel-rise {
+    from {
+      opacity: 0;
+      translate: 0 12px;
+    }
+  }
+  @keyframes panel-unfold {
+    from {
+      opacity: 0;
+      translate: 0 -6px;
+    }
+  }
+  @media (max-width: 340px) {
+    .hx-nav .nav__panel-sub {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-nav .nav__panel[open] .nav__panel-item,
+    .hx-nav .nav__panel-sub {
+      animation: none;
+    }
+  }
+  /* ePhoenix: an uploaded logo image sits at the logo's height. */
+  .hx-nav .nav__logo-image {
+    width: auto;
+    height: 30px;
+  }
+  @media (max-width: 960px) {
+    .hx-nav .nav__links {
+      display: none;
+    }
+    .hx-nav .nav__menu {
+      display: inline-flex;
+    }
+    .hx-nav .nav__bar {
+      gap: 12px;
+    }
+    .hx-nav .nav__logo-image {
+      height: 24px;
+    }
+  }
+  /*
+    ePhoenix: the logo is an image now, wider than the serif name. On narrow phones the call to
+    action leaves the bar (the menu lists it as its last item), so logo and Menu fit on one row.
+  */
+  @media (max-width: 520px) {
+    .hx-nav .nav__bar .nav__live {
+      display: none;
+    }
+  }
+  @media (max-width: 360px) {
+    .hx-nav .nav__logo-image {
+      height: 21px;
+    }
+    .hx-nav .nav__menu {
+      min-height: 40px;
+      padding: 0 16px;
+    }
+  }
+}

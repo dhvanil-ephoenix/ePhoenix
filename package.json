@@ -1,0 +1,30 @@
+{
+  "name": "ephoenix",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "format": "oxfmt --write . '!**/*.md' '!**/*.mdc' '!**/*.mdx' '!**/*.yml' '!**/*.yaml'",
+    "format:check": "oxfmt --check . '!**/*.md' '!**/*.mdc' '!**/*.mdx' '!**/*.yml' '!**/*.yaml'",
+    "db:start": "pnpm --filter @ephoenix/db db:start",
+    "db:stop": "pnpm --filter @ephoenix/db db:stop",
+    "db:reset": "pnpm --filter @ephoenix/db db:reset",
+    "db:status": "pnpm --filter @ephoenix/db db:status",
+    "db:types": "pnpm --filter @ephoenix/db db:types",
+    "db:test": "pnpm --filter @ephoenix/db db:test"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.78.0",
+    "oxlint": "^1.93.0",
+    "turbo": "^2.11.10",
+    "typescript": "catalog:"
+  },
+  "engines": {
+    "node": ">=22.12 <23"
+  },
+  "packageManager": "pnpm@12.18.0"
+}

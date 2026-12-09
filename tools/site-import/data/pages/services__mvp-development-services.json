@@ -1,0 +1,1135 @@
+{
+  "path": "/services/mvp-development-services",
+  "url": "https://www.ephoenixsolutions.com/services/mvp-development-services",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "MVP Development Services Company | ePhoenix Solutions",
+    "description": "MVP development services by ePhoenix Solutions help you build, validate, and launch scalable products faster. Connect with experts to turn your idea into a market-ready solution.",
+    "canonical": "https://www.ephoenixsolutions.com/services/mvp-development-services",
+    "robots": "index, follow",
+    "ogTitle": "MVP Development Services Company | ePhoenix Solutions",
+    "ogDescription": "MVP development services by ePhoenix Solutions help you build, validate, and launch scalable products faster. Connect with experts to turn your idea into a market-ready solution.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=MVP+Development+Services+Company+%7C+ePhoenix+Solutions&description=MVP+development+services+by+ePhoenix+Solutions+help+you+build%2C+validate%2C+and+launch+scalable+products+faster.+Connect+with+experts+to+turn+your+idea+i&category=Services"
+  },
+  "h1": "MVP Development Services for Rapid and Scalable Product Development",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "MVP Development Services for",
+      "url": "https://www.ephoenixsolutions.com/services/mvp-development-services"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How fast can you build an MVP?",
+      "answer": "ePhoenix delivers high-performance MVPs in 4-8 weeks by using a modular Next.js and AWS architecture."
+    },
+    {
+      "question": "Will the MVP be scalable?",
+      "answer": "Yes, We build scalable, production-ready MVPs that handle traffic spikes and grow seamlessly into full-scale products."
+    },
+    {
+      "question": "How do you define \"Minimum\" in MVP?",
+      "answer": "We focus only on core features required to validate your idea with real users."
+    },
+    {
+      "question": "Do you help with product validation?",
+      "answer": "Yes, We integrate real-time analytics and feedback loops directly into your Next.js and AWS stack to measure user behavior from day one."
+    },
+    {
+      "question": "Can non-technical founders work with you?",
+      "answer": "Absolutely, We handle the technical side while you focus on business vision."
+    },
+    {
+      "question": "What happens after the MVP is launched?",
+      "answer": "ePhoenix provides post-launch maintenance, AWS monitoring, and iterative feature development based on the real user data we collect during your validation phase."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "MVP Development Services for Rapid and Scalable Product Development",
+      "intro": [
+        "From Idea to Market in 8-12 Weeks - Built to Scale, Not to Scrap. Launch Fast. Validate Smarter. Scale Confidently."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The MVP Trap: Why 90% Fail Before They Scale",
+      "intro": [
+        "Most startups don’t fail because their idea was bad. They fail because they:",
+        "An MVP is not about building less, It’s about building right-sized, The balance between speed and experience, Between minimal and meaningful, Between launch and long-term vision, That balance is where ePhoenix operates."
+      ],
+      "items": [
+        {
+          "title": "Build too many features too early",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Burn budget before validation",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Confuse “feature-rich” with “valuable”",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Treat MVP code as temporary",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Ignore scalability until it's too late",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Our Build to Scale MVP Philosophy",
+      "intro": [
+        "We don’t build throwaway products. We design MVPs with:",
+        "The result, When your product gains traction, you scale forward - not rebuild from scratch, That’s the difference between a quick demo and a serious MVP."
+      ],
+      "items": [
+        {
+          "title": "Clean architecture",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Secure foundations",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Performance-first thinking",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Future expansion in mind",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "Our MVP Development Process",
+      "intro": [],
+      "items": [
+        {
+          "title": "Discovery & Scoping Defining the Core Value Proposition",
+          "text": [
+            "Transparent. Agile. Founder-focused.",
+            "Before we write a single line of code, we answer:",
+            "What is the one problem this product solves?",
+            "Who is the primary user?",
+            "What must exist for this to be viable?",
+            "What can wait?",
+            "This is where we identify the “Minimum” while protecting the “Viable.”",
+            "We strip away assumptions.",
+            "We reduce complexity.",
+            "We define measurable success criteria.",
+            "For early-stage founders, this sharpens investor conversations.",
+            "For enterprise teams, this protects budget and timelines."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "Tech Stack Agnostic. Performance First.",
+      "intro": [
+        "We don't push technology for the sake of it. We choose what supports:",
+        "The foundation matters - even at MVP stage.",
+        "Because scale should feel natural, not painful."
+      ],
+      "items": [
+        {
+          "title": "Speed",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Scalability",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Maintainability",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Frequently Used",
+          "text": [
+            "Backend",
+            "Frontend / Mobile"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "We Focus On",
+          "text": [
+            "Clean architecture",
+            "Secure code practices",
+            "Regulatory awareness where required",
+            "Cloud-ready deployment"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Clean architecture",
+          "Secure code practices",
+          "Regulatory awareness where required",
+          "Cloud-ready deployment"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "The 2026 Edge: Faster, Smarter, Leaner",
+      "intro": [
+        "Modern product development has evolved. Today, MVPs benefit from:",
+        "We use these efficiencies responsibly, Not to cut corners - but to reduce waste, That means faster time to market while maintaining structural integrity."
+      ],
+      "items": [
+        {
+          "title": "AI-assisted coding acceleration",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Automated testing workflows",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Rapid cloud provisioning",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Modular API-driven systems",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Faster Development",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Uptime Guarantee",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Integrations",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "Why ePhoenix Solutions",
+      "intro": [
+        "We operate with a Founder-First mindset. We understand:",
+        "We think beyond launch day, We think about version 2.0, 3.0, and enterprise scale."
+      ],
+      "items": [
+        {
+          "title": "Investor pressure",
+          "text": [
+            "We deliver products that demonstrate the technical maturity and scalability investors look for in early stages.",
+            "Investor-ready architecture & documentation",
+            "Technical due diligence support",
+            "Scalable foundations from day one",
+            "Clean, auditable codebase",
+            "Rapid iteration without breaking the core",
+            "Proof-of-concept to production-grade pipeline"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Budget constraints",
+          "text": [
+            "Strategic scoping to ensure every dollar spent contributes directly to market validation and user value."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Launch urgency",
+          "text": [
+            "Optimized workflows to get your product from concept to real users in weeks, not months."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Regulatory concerns",
+          "text": [
+            "Expertise in building compliant platforms, ensuring your MVP meets industry standards from the start."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Long-term scalability demands",
+          "text": [
+            "Foundations built to support millions of users, so you never have to worry about outgrowing your codebase."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Investor-ready architecture & documentation",
+          "Technical due diligence support",
+          "Scalable foundations from day one",
+          "Clean, auditable codebase",
+          "Rapid iteration without breaking the core",
+          "Proof-of-concept to production-grade pipeline"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "If you need full enterprise transformation - that’s a different engagement, If you need a focused, scalable, validation-ready MVP - this is where we excel."
+      ],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "This service is ideal if you are:"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "A startup founder preparing for Seed or Series A",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "A product manager validating a new initiative",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "An innovation lab testing a market hypothesis",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "A non-technical visionary needing execution support",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our MVP development services."
+      ],
+      "items": [
+        {
+          "title": "How fast can you build an MVP?",
+          "text": [
+            "ePhoenix delivers high-performance MVPs in 4-8 weeks by using a modular Next.js and AWS architecture."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Will the MVP be scalable?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you define \"Minimum\" in MVP?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you help with product validation?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can non-technical founders work with you?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What happens after the MVP is launched?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 10,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "MVP Development Services for",
+      "description": "MVP development services by ePhoenix Solutions help you build, validate, and launch scalable products faster. Connect with experts to turn your idea into a market-ready solution.",
+      "url": "https://www.ephoenixsolutions.com/services/mvp-development-services",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "MVP Development Services for"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MVP Development Services for",
+          "item": "https://www.ephoenixsolutions.com/services/mvp-development-services"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How fast can you build an MVP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ePhoenix delivers high-performance MVPs in 4-8 weeks by using a modular Next.js and AWS architecture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the MVP be scalable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, We build scalable, production-ready MVPs that handle traffic spikes and grow seamlessly into full-scale products."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you define \"Minimum\" in MVP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We focus only on core features required to validate your idea with real users."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you help with product validation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, We integrate real-time analytics and feedback loops directly into your Next.js and AWS stack to measure user behavior from day one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can non-technical founders work with you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely, We handle the technical side while you focus on business vision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the MVP is launched?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ePhoenix provides post-launch maintenance, AWS monitoring, and iterative feature development based on the real user data we collect during your validation phase."
+          }
+        }
+      ]
+    }
+  ]
+}

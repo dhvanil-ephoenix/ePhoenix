@@ -1,0 +1,293 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the sessions section and its scroll scene. #sessions is .hx-sessions; svh gaps are clamped. */
+
+@layer sections {
+  .hx-sessions {
+    position: relative;
+    z-index: 2;
+    padding: clamp(83px, 18svh, 120px) var(--space-1) clamp(83px, 18svh, 120px);
+  }
+  /*
+    ePhoenix: the blue sheet swings in from a tilt (scenes below), and while it is tilted its far
+    corner rises past the section's top. The sheet just before it sits above it, so that corner
+    comes up from behind the sheet instead of over its text. An open case-study card still rises
+    above both.
+  */
+  .hx-sheet:has(+ .hx-sessions, + .hx-block > .hx-sessions) {
+    z-index: 3;
+  }
+  .hx-sessions[data-peeking] {
+    z-index: 5;
+  }
+  .hx-sessions .sessions__sheet {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -14vw;
+    right: -14vw;
+    z-index: 0;
+    /*
+      ePhoenix: the brand blue a shade deeper, so the heading and lead read in white at AA
+      (4.5:1 or more); on the brand blue itself neither white nor the dark ink reaches it.
+    */
+    background: color-mix(in srgb, var(--color-3) 88%, #000);
+    transform-origin: 14vw 0;
+    clip-path: polygon(
+      0 22px,
+      4% 6px,
+      8% 20px,
+      12% 2px,
+      17% 16px,
+      22% 0,
+      27% 18px,
+      32% 6px,
+      37% 24px,
+      42% 4px,
+      47% 14px,
+      52% 0,
+      57% 20px,
+      62% 6px,
+      67% 22px,
+      72% 2px,
+      77% 18px,
+      82% 4px,
+      87% 20px,
+      92% 6px,
+      96% 16px,
+      100% 4px,
+      100% calc(100% - 14px),
+      93% 100%,
+      85% calc(100% - 18px),
+      76% calc(100% - 4px),
+      66% calc(100% - 20px),
+      55% 100%,
+      44% calc(100% - 16px),
+      33% calc(100% - 2px),
+      22% calc(100% - 18px),
+      11% calc(100% - 4px),
+      0 calc(100% - 16px)
+    );
+  }
+  .hx-sessions .sessions__sheet::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--color-4);
+    opacity: 0.5;
+    mask:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14 0 0 0 -7.2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E")
+        0 0 / 260px 260px repeat,
+      linear-gradient(var(--color-2), transparent 160px);
+    mask-composite: intersect;
+  }
+  .hx-sessions .sessions__head,
+  .hx-sessions .sessions__list {
+    position: relative;
+    z-index: 1;
+  }
+  .hx-sessions .sessions__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start; /* ePhoenix: the title starts level with the text beside it. */
+    gap: 24px 5vw;
+    color: #fff; /* ePhoenix: on the blue sheet (above) */
+  }
+  .hx-sessions .sessions__head h2 {
+    max-width: var(--title-measure);
+  }
+  .hx-sessions .sessions__list {
+    list-style: none;
+    display: grid;
+    gap: 18px;
+    margin-top: clamp(37px, 8svh, 64px);
+    padding: 0;
+  }
+  .hx-sessions .sessions__strip {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.55fr) minmax(0, 1.5fr) minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 18px 3vw;
+    padding: 34px 36px;
+    /* ePhoenix: the torn plate is drawn behind the strip, so its photo can rise out of it. */
+    position: relative;
+    isolation: isolate;
+  }
+  .hx-sessions .sessions__strip::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-10);
+    clip-path: polygon(0 4%, 1.2% 0, 99% 5%, 100% 94%, 98.6% 100%, 0.8% 96%);
+  }
+  .hx-sessions .sessions__strip:nth-child(odd) {
+    margin-right: 6vw;
+  }
+  .hx-sessions .sessions__strip:nth-child(even) {
+    margin-left: 6vw;
+  }
+  .hx-sessions .sessions__when {
+    display: grid;
+    justify-items: start;
+    gap: 10px;
+  }
+  /*
+    ePhoenix: a long industry ("Agricultural machinery manufacturing & global export") keeps to
+    two balanced lines in its narrow column; the whole name is still in the page for readers.
+  */
+  .hx-sessions .sessions__when .m-text-4 {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    text-wrap: balance;
+  }
+  .hx-sessions .sessions__copy {
+    color: var(--color-9);
+  }
+  @media (max-width: 960px) {
+    .hx-sessions .sessions__head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-sessions .sessions__strip {
+      grid-template-columns: minmax(0, 1fr);
+      padding: 28px 24px;
+    }
+    .hx-sessions .sessions__strip:nth-child(odd) {
+      margin-right: 4vw;
+    }
+    .hx-sessions .sessions__strip:nth-child(even) {
+      margin-left: 4vw;
+    }
+    .hx-sessions .sessions__strip .m-btn-2 {
+      justify-self: start;
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] .hx-sessions {
+    view-timeline: --sessions-t1 block;
+    view-timeline-inset: 0;
+  }
+  [data-8b-live] .hx-sessions .sessions__list > li {
+    view-timeline: --sessions-item block;
+    view-timeline-inset: 0;
+    animation-timeline: --sessions-item;
+    animation-range: cover 2vh cover 42vh;
+    animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+    animation-fill-mode: both;
+    transform: none;
+  }
+  [data-8b-live] .hx-sessions .sessions__sheet {
+    animation-timeline: --sessions-t1;
+    animation-range: cover 0% cover 60vh;
+    animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1);
+    animation-fill-mode: both;
+    transform: none;
+  }
+  @keyframes sessions-div-sessions-sheet-rotate-d {
+    0% {
+      rotate: -10deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes sessions-div-sessions-sheet-rotate-m {
+    0% {
+      rotate: -17deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-rotate-d {
+    0% {
+      rotate: -5deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-rotate-m {
+    0% {
+      rotate: -3deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-translate-d {
+    0% {
+      translate: -16% 60px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-translate-m {
+    0% {
+      translate: -10% 60px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-rotate-2-d {
+    0% {
+      rotate: 5deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-rotate-2-m {
+    0% {
+      rotate: 3deg;
+    }
+    100% {
+      rotate: 0deg;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-translate-2-d {
+    0% {
+      translate: 16% 60px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes sessions-li-sessions-strip-translate-2-m {
+    0% {
+      translate: 10% 60px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @media (min-width: 761px) {
+    [data-8b-live] .hx-sessions .sessions__list > li:nth-of-type(2n + 1) {
+      animation-name: sessions-li-sessions-strip-rotate-d, sessions-li-sessions-strip-translate-d;
+    }
+    [data-8b-live] .hx-sessions .sessions__list > li:nth-of-type(2n + 2) {
+      animation-name:
+        sessions-li-sessions-strip-rotate-2-d, sessions-li-sessions-strip-translate-2-d;
+    }
+    [data-8b-live] .hx-sessions .sessions__sheet {
+      animation-name: sessions-div-sessions-sheet-rotate-d;
+    }
+  }
+  @media (max-width: 760px) {
+    [data-8b-live] .hx-sessions .sessions__list > li:nth-of-type(2n + 1) {
+      animation-name: sessions-li-sessions-strip-rotate-m, sessions-li-sessions-strip-translate-m;
+    }
+    [data-8b-live] .hx-sessions .sessions__list > li:nth-of-type(2n + 2) {
+      animation-name:
+        sessions-li-sessions-strip-rotate-2-m, sessions-li-sessions-strip-translate-2-m;
+    }
+    [data-8b-live] .hx-sessions .sessions__sheet {
+      animation-name: sessions-div-sessions-sheet-rotate-m;
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "path": "/industries",
+  "url": "https://www.ephoenixsolutions.com/industries",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Industries - ePhoenix",
+    "description": "Explore the industries we serve with innovative digital solutions.",
+    "canonical": "https://www.ephoenixsolutions.com",
+    "robots": "index, follow",
+    "ogTitle": "ePhoenix Solutions - AI-Powered Development & Digital Innovation",
+    "ogDescription": "Transform your business with AI-powered development, MVP services, and cloud solutions. Expert team delivering scalable applications.",
+    "ogImage": "https://www.ephoenixsolutions.com/images/og_image.webp"
+  },
+  "h1": "Industries We Serve & Transform",
+  "breadcrumbs": [],
+  "faqs": [],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Industries We Serve & Transform",
+      "intro": [
+        "Explore how our tailored digital solutions drive innovation and growth across various sectors."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "Sectors We Empower",
+      "intro": [
+        "Discover our deep domain expertise across a diverse range of global industries."
+      ],
+      "items": [
+        {
+          "title": "Healthcare",
+          "text": [
+            "Innovative digital solutions for modern healthcare providers and medical institutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Healthcare Solutions",
+          "text": [
+            "Innovative digital solutions for modern healthcare providers and medical institutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Finance & Banking",
+          "text": [
+            "Secure and scalable financial technology solutions for banking and fintech companies."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Financial Technology",
+          "text": [
+            "Secure and scalable financial technology solutions for banking and fintech companies."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Retail & E-Commerce",
+          "text": [
+            "Transform your retail business with cutting-edge e-commerce platforms and solutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Retail Solutions",
+          "text": [
+            "Transform your retail business with cutting-edge e-commerce platforms and solutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Manufacturing",
+          "text": [
+            "Smart manufacturing solutions to optimize production and streamline operations."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Industrial Solutions",
+          "text": [
+            "Smart manufacturing solutions to optimize production and streamline operations."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Transportation & Logistics",
+          "text": [
+            "Advanced logistics management systems for efficient supply chain operations."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Logistics Solutions",
+          "text": [
+            "Advanced logistics management systems for efficient supply chain operations."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Media & Entertainment",
+          "text": [
+            "Engaging digital experiences for media companies and entertainment platforms."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Media Solutions",
+          "text": [
+            "Engaging digital experiences for media companies and entertainment platforms."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security Industries",
+          "text": [
+            "Robust security solutions to protect your business and customer data."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security Solutions",
+          "text": [
+            "Robust security solutions to protect your business and customer data."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/healthcare.webp",
+          "alt": "Healthcare"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking.webp",
+          "alt": "Finance & Banking"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/retail_ecommerce.webp",
+          "alt": "Retail & E-Commerce"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/manufacturing.webp",
+          "alt": "Manufacturing"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/transportation_logistics.webp",
+          "alt": "Transportation & Logistics"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment.webp",
+          "alt": "Media & Entertainment"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/security_industries.webp",
+          "alt": "Security Industries"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/healthcare.webp",
+      "alt": "Healthcare"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking.webp",
+      "alt": "Finance & Banking"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/retail_ecommerce.webp",
+      "alt": "Retail & E-Commerce"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/manufacturing.webp",
+      "alt": "Manufacturing"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/transportation_logistics.webp",
+      "alt": "Transportation & Logistics"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment.webp",
+      "alt": "Media & Entertainment"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/security_industries.webp",
+      "alt": "Security Industries"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics"
+    ],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    }
+  ]
+}

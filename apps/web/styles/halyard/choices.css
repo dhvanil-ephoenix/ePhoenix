@@ -1,0 +1,53 @@
+/*
+  Choices an editor makes in the admin that override a scene's own design (lib/heading.ts). They
+  sit in the last layer, so they win over any scene's title size without !important.
+
+  Heading sizes follow the site's own scale:
+    display  the hero headline (--text-display)
+    large    a section heading (m-text-2, --text-heading)
+    medium   a card or item title (m-text-5, --text-title)
+    small    the uppercase label (m-text-4)
+*/
+
+@layer choices {
+  [data-heading-size] {
+    font-style: normal;
+    max-width: none;
+  }
+  [data-heading-size='display'] {
+    font-family: var(--font-1);
+    font-size: var(--text-display);
+    font-weight: 320;
+    line-height: 0.94;
+    letter-spacing: -0.03em;
+    text-transform: none;
+    font-variation-settings: 'opsz' 60;
+  }
+  [data-heading-size='large'] {
+    font-family: var(--font-1);
+    font-size: var(--text-heading);
+    font-weight: 320;
+    line-height: 0.94;
+    letter-spacing: -0.028em;
+    text-transform: none;
+    font-variation-settings: 'opsz' 60;
+  }
+  [data-heading-size='medium'] {
+    font-family: var(--font-1);
+    font-size: var(--text-title);
+    font-weight: 360;
+    line-height: 1.02;
+    letter-spacing: -0.018em;
+    text-transform: none;
+    font-variation-settings: 'opsz' 60;
+  }
+  [data-heading-size='small'] {
+    font-family: var(--font-2);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    font-variation-settings: normal;
+  }
+}

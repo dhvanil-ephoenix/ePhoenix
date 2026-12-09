@@ -1,0 +1,6 @@
+/* The admin's one theme (light and dark, accent from the site's brand colour). */
+@import './admin-theme.css';
+
+body {
+  @apply overscroll-none;
+}

@@ -1,0 +1,1184 @@
+{
+  "path": "/services/marketing-analytics",
+  "url": "https://www.ephoenixsolutions.com/services/marketing-analytics",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Marketing Analytics",
+    "description": "In 2026, marketing success is defined by absolute accountability and data-backed proof. ePhoenix replaces guesswork and vanity metrics with sophisticated measurement systems that bridge the gap between ad spend and actual revenue. Their approach eliminates blind spots, ensuring every growth milestone is incremental and intentional rather than accidental.",
+    "canonical": "https://www.ephoenixsolutions.com/services/marketing-analytics",
+    "robots": "index, follow",
+    "ogTitle": "Marketing Analytics",
+    "ogDescription": "In 2026, marketing success is defined by absolute accountability and data-backed proof. ePhoenix replaces guesswork and vanity metrics with sophisticated measurement systems that bridge the gap between ad spend and actual revenue. Their approach eliminates blind spots, ensuring every growth milestone is incremental and intentional rather than accidental.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Marketing+Analytics&description=In+2026%2C+marketing+success+is+defined+by+absolute+accountability+and+data-backed+proof.+ePhoenix+replaces+guesswork+and+vanity+metrics+with+sophistica&category=Services"
+  },
+  "h1": "Connecting Marketing Spend to Revenue with Advanced Analytics and Attribution",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Connecting Marketing Spend",
+      "url": "https://www.ephoenixsolutions.com/services/marketing-analytics"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is attribution modeling?",
+      "answer": "Tracking how channels contribute to conversions."
+    },
+    {
+      "question": "Do you support server-side tracking?",
+      "answer": "Yes. For privacy and accuracy."
+    },
+    {
+      "question": "What is MMM?",
+      "answer": "Modeling impact of offline channels."
+    },
+    {
+      "question": "Can you measure ROI?",
+      "answer": "Yes. End-to-end tracking."
+    },
+    {
+      "question": "Do you build dashboards?",
+      "answer": "Yes, we design unified Data Visualization dashboards that aggregate cross-channel metrics into a single source of truth for your leadership team."
+    },
+    {
+      "question": "How do you handle 'Dark Social' and untracked conversions?",
+      "answer": "We use Probabilistic Modeling and attribution surveys to capture value from word-of-mouth and private community referrals that traditional tracking misses."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Connecting Marketing Spend to Revenue with Advanced Analytics and Attribution",
+      "intro": [
+        "In 2026, marketing success is defined by absolute accountability and data-backed proof. ePhoenix replaces guesswork and vanity metrics with sophisticated measurement systems that bridge the gap between ad spend and actual revenue. Their approach eliminates blind spots, ensuring every growth milestone is incremental and intentional rather than accidental."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The Half-Blind Marketer",
+      "intro": [
+        "Most companies operate with partial visibility. Budget allocation based on incomplete information is the most expensive mistake in marketing.",
+        "We build a Single Source of Truth - a unified measurement engine that captures, models, and visualizes the entire growth system."
+      ],
+      "items": [
+        {
+          "title": "The Full Buyer Journey",
+          "text": [
+            "They don't see the full buyer journey - what happens between first touchpoint and closed deal."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Non-Click Touchpoints",
+          "text": [
+            "The impact of non-click touchpoints - brand campaigns, podcast mentions, and LinkedIn posts that influence decisions but leave no click trail."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "True Incremental Lift",
+          "text": [
+            "The true incremental lift of campaigns - did the ad cause the conversion, or would it have happened organically?"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Long-Term Customer Value",
+          "text": [
+            "The long-term value of acquired customers - the cheapest lead is not always the most profitable customer."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "The 2026 Shift: Privacy-Centric Attribution",
+      "intro": [
+        "Third-party cookies are unreliable. Browser restrictions block tracking scripts. Measurement must evolve - privacy and performance are not opposites. They can be engineered together.",
+        "Not every touchpoint is trackable through a pixel. LinkedIn conversations, podcast mentions, community referrals, and offline meetings influence decisions - traditional attribution ignores them."
+      ],
+      "items": [
+        {
+          "title": "Server-Side Tracking",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Conversion APIs (CAPI)",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "First-Party Data Frameworks",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Secure Event Pipelines",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Untraceable Channels",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Our Hybrid Model",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Restores data accuracy",
+          "Reduces signal loss",
+          "Improves attribution reliability",
+          "Aligns with modern data protection standards"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "Our Analytics & Attribution Capabilities",
+      "intro": [],
+      "items": [
+        {
+          "title": "Multi-Touch Attribution (MTA)",
+          "text": [
+            "From multi-touch attribution to AI-powered anomaly detection - we cover the full measurement spectrum with engineering precision.",
+            "B2B journeys rarely follow a straight line. Prospects interact across paid search, paid social, organic, email, direct, and events. We map these touchpoints and assign proportional value - not just the last click. This reveals the channels that assist conversions, not just close them.",
+            "Paid search & paid social mapping",
+            "Organic & email touchpoint value",
+            "Assist conversion attribution",
+            "Journey path visualization",
+            "Cross-device identity stitching",
+            "Time-decay & data-driven models"
+          ],
+          "image": null,
+          "href": "/services/advanced-analytics"
+        }
+      ],
+      "lists": [
+        [
+          "Paid search & paid social mapping",
+          "Organic & email touchpoint value",
+          "Assist conversion attribution",
+          "Journey path visualization",
+          "Cross-device identity stitching",
+          "Time-decay & data-driven models"
+        ]
+      ],
+      "images": [],
+      "ctas": [
+        {
+          "label": "Predictive Customer LTV",
+          "href": "/services/advanced-analytics"
+        }
+      ],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "The ePhoenix Measurement Engine",
+      "intro": [
+        "A structured 4-step process that builds a privacy-compliant, board-ready measurement system connecting marketing spend directly to revenue outcomes."
+      ],
+      "items": [
+        {
+          "title": "Data Audit",
+          "text": [
+            "We identify every leak in your current measurement setup to establish a clean foundation before building anything new.",
+            "Broken tracking tag detection",
+            "Duplicate conversion audit",
+            "UTM structure validation",
+            "Ghost event identification",
+            "Inconsistent naming conventions"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Infrastructure Setup",
+          "text": [
+            "We build a robust, server-side tracking foundation using structured event schemas and cloud-based data pipelines. Measurement must be built like infrastructure - not patched together.",
+            "Server-side tag management",
+            "Structured event schema design",
+            "Data lake architecture",
+            "API-level integrations"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Custom Attribution Modeling",
+          "text": [
+            "We design attribution models aligned to your specific business type, sales cycle, and funnel complexity. Your attribution strategy should reflect sales reality - not a default platform setting.",
+            "Linear models for balanced journeys",
+            "Time-decay for short sales cycles",
+            "Data-driven models for complex funnels"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Real-Time Dashboards",
+          "text": [
+            "We design executive dashboards that transform data into decision power - displaying true ROAS, channel CAC, LTV trends, and budget efficiency in real time.",
+            "True ROAS visibility",
+            "Channel-level CAC tracking",
+            "Assisted conversion reporting",
+            "LTV trends",
+            "Budget efficiency"
+          ],
+          "image": null,
+          "href": "/services/data-visualization"
+        }
+      ],
+      "lists": [
+        [
+          "Broken tracking tag detection",
+          "Duplicate conversion audit",
+          "UTM structure validation",
+          "Ghost event identification",
+          "Inconsistent naming conventions"
+        ],
+        [
+          "Server-side tag management",
+          "Structured event schema design",
+          "Data lake architecture",
+          "API-level integrations"
+        ],
+        [
+          "Linear models for balanced journeys",
+          "Time-decay for short sales cycles",
+          "Data-driven models for complex funnels"
+        ],
+        [
+          "True ROAS visibility",
+          "Channel-level CAC tracking",
+          "Assisted conversion reporting",
+          "LTV trends",
+          "Budget efficiency"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Incrementality Testing: Proving True Lift",
+          "text": [
+            "Last-click models create illusions. Just because someone clicked an ad before converting doesn't mean the ad caused the conversion.",
+            "Holdout experiments",
+            "Geo-based testing",
+            "Controlled budget scaling",
+            "Causal inference models",
+            "This measures lift - the actual impact of marketing on revenue. Spend becomes defensible."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-Powered Insight Detection",
+          "text": [
+            "Modern measurement must be proactive. We deploy anomaly detection systems that monitor your metrics continuously.",
+            "Alert when conversion rates drop",
+            "Identify sudden CAC spikes",
+            "Detect broken tracking signals",
+            "Flag unusual performance patterns",
+            "Instead of waiting for end-of-month reports, you respond in real time."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Holdout experiments",
+          "Geo-based testing",
+          "Controlled budget scaling",
+          "Causal inference models"
+        ],
+        [
+          "Alert when conversion rates drop",
+          "Identify sudden CAC spikes",
+          "Detect broken tracking signals",
+          "Flag unusual performance patterns"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "Measurement is only as strong as the . foundation beneath it ."
+      ],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "If you cannot confidently answer \"Which channel truly drives profit?\" - your measurement system needs redesign."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "CMOs & Marketing Directors",
+          "text": [
+            "You need clear evidence of marketing ROI to justify budget allocations to a skeptical board. Vanity metrics don't cut it anymore - you need revenue attribution."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SaaS & E-commerce Founders",
+          "text": [
+            "You're scaling acquisition and need to understand which channels produce the highest long-term value. LTV/CAC optimization requires measurement precision, not guesswork."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Growth Engineers",
+          "text": [
+            "You require clean, structured data architecture to run high-velocity experiments. Dirty data produces misleading results that waste engineering cycles and budget."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Built by Marketing Scientists",
+          "text": [
+            "We don't rely solely on dashboard interfaces. We build the underlying data architecture with engineering discipline and compliance awareness."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Structured data modeling",
+          "secure data handling",
+          "Cloud-based event storage",
+          "Privacy-aligned integrations"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "Let's audit your current measurement setup and build a privacy-compliant, board-ready attribution system that connects marketing spend directly to revenue outcomes."
+      ],
+      "items": [
+        {
+          "title": "From Spend to Strategy",
+          "text": [
+            "When measurement is precise, marketing stops being a cost center. It becomes a predictable growth engine."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Budget Efficiency",
+          "text": [
+            "Precise attribution reveals waste, enabling smarter reallocation to high-performing channels."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Faster Scaling",
+          "text": [
+            "Confident data means faster decisions. Stop deliberating and start scaling what's proven to work."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Wasted Spend",
+          "text": [
+            "Stop investing in channels that look good in last-click reports but contribute nothing to revenue."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Forecast Reliability",
+          "text": [
+            "Clean historical data models produce accurate revenue forecasts that hold up to board scrutiny."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our marketing analytics services"
+      ],
+      "items": [
+        {
+          "title": "What is attribution modeling?",
+          "text": [
+            "Tracking how channels contribute to conversions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you support server-side tracking?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What is MMM?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you measure ROI?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you build dashboards?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you handle 'Dark Social' and untracked conversions?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 10,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/services/advanced-analytics",
+      "/services/data-visualization"
+    ],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Connecting Marketing Spend",
+      "description": "In 2026, marketing success is defined by absolute accountability and data-backed proof. ePhoenix replaces guesswork and vanity metrics with sophisticated measurement systems that bridge the gap between ad spend and actual revenue. Their approach eliminates blind spots, ensuring every growth milestone is incremental and intentional rather than accidental.",
+      "url": "https://www.ephoenixsolutions.com/services/marketing-analytics",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Connecting Marketing Spend"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Connecting Marketing Spend",
+          "item": "https://www.ephoenixsolutions.com/services/marketing-analytics"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is attribution modeling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tracking how channels contribute to conversions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support server-side tracking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. For privacy and accuracy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is MMM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modeling impact of offline channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you measure ROI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. End-to-end tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you build dashboards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we design unified Data Visualization dashboards that aggregate cross-channel metrics into a single source of truth for your leadership team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle 'Dark Social' and untracked conversions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use Probabilistic Modeling and attribution surveys to capture value from word-of-mouth and private community referrals that traditional tracking misses."
+          }
+        }
+      ]
+    }
+  ]
+}

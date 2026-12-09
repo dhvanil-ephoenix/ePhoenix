@@ -1,0 +1,971 @@
+{
+  "path": "/services/seo-content-marketing",
+  "url": "https://www.ephoenixsolutions.com/services/seo-content-marketing",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "SEO Agency | Content Marketing Service | ePhoenix Solutions",
+    "description": "SEO Content Marketing Services by ePhoenix Solutions to help B2B tech companies build authority, earn AI engine visibility, and outrank competitors. Establish your brand as a trusted industry source.",
+    "canonical": "https://www.ephoenixsolutions.com/services/seo-content-marketing",
+    "robots": "index, follow",
+    "ogTitle": "SEO Agency | Content Marketing Service | ePhoenix Solutions",
+    "ogDescription": "SEO Content Marketing Services by ePhoenix Solutions to help B2B tech companies build authority, earn AI engine visibility, and outrank competitors. Establish your brand as a trusted industry source.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=SEO+Agency+%7C+Content+Marketing+Service+%7C+ePhoenix+Solutions&description=SEO+Content+Marketing+Services+by+ePhoenix+Solutions+to+help+B2B+tech+companies+build+authority%2C+earn+AI+engine+visibility%2C+and+outrank+competitors.+E&category=Services"
+  },
+  "h1": "SEO & Content Marketing Services Be the Answer in the Age of AI Search",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "SEO & Content",
+      "url": "https://www.ephoenixsolutions.com/services/seo-content-marketing"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does SEO take to show results?",
+      "answer": "While minor improvements can be seen sooner, it typically takes 3–6 months to see a measurable and sustainable impact on rankings and organic traffic."
+    },
+    {
+      "question": "Do you optimize for AI search (SGE)?",
+      "answer": "Yes. We implement Generative Engine Optimization (GEO) strategies to ensure your brand remains visible in AI-powered search results like Google SGE and Perplexity."
+    },
+    {
+      "question": "Do you create content?",
+      "answer": "Yes, we produce high-quality content that strictly follows Google’s EEAT guidelines (Experience, Expertise, Authoritativeness, and Trustworthiness)."
+    },
+    {
+      "question": "Do you handle technical SEO?",
+      "answer": "Yes. Our team optimizes Core Web Vitals, site architecture, schema markup, and indexing to ensure your site is technically flawless."
+    },
+    {
+      "question": "Is SEO better than ads?",
+      "answer": "While ads provide instant traffic, SEO builds long-term organic growth and trust, eventually lowering your customer acquisition costs significantly."
+    },
+    {
+      "question": "Do you optimize for Voice Search (AEO)?",
+      "answer": "Yes, we use conversational language and FAQ structuring to help your business become the top answer for Siri, Alexa, and Google Assistant."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "SEO & Content Marketing Services Be the Answer in the Age of AI Search",
+      "intro": [
+        "Authority Wins. Visibility Follows. Conversions Scale. Search doesn't look like it did five years ago. Users no longer scroll through ten blue links. They read AI-generated summaries. They ask complex questions. They expect expert answers instantly. If your brand is not being cited in AI search results, it is invisible. At ePhoenix, we build search authority - not just traffic. We help B2B tech companies become the trusted source AI engines reference, buyers respect, and competitors struggle to outrank. Because in the SGE era, ranking is not enough. You must be the answer."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The 'Generic Content' Trap",
+          "text": [
+            "The internet is flooded with AI-generated content. Thin blogs. Surface-level explanations. Rewritten summaries of existing articles. Search engines have evolved. Algorithms prioritize:"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Demonstrated Expertise",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Real-World Experience",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Technical Depth",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Clear Authorship Credibility",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The Shift to Zero-Click & Generative Search",
+          "text": [
+            "Modern search engines now summarize content directly in results. If your website isn't structured correctly, AI engines won't reference it. We optimize for:"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Our SEO & Content Capabilities",
+          "text": [
+            "Four high-impact disciplines that together make your brand the definitive voice in your market."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SGE & Generative Engine Optimization",
+          "text": [
+            "Clearly define semantic entities",
+            "Map relationships between topics",
+            "Structure information for AI readability",
+            "Use schema strategically",
+            "Answer complex queries comprehensively"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Technical SEO for Modern Tech Stacks",
+          "text": [
+            "Core Web Vitals",
+            "Server-side rendering performance",
+            "Crawl efficiency",
+            "Structured metadata",
+            "Indexing health"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "High-Authority Content Engines",
+          "text": [
+            "Technical whitepapers",
+            "Case studies grounded in measurable results",
+            "Long-form solution guides",
+            "Industry analysis pieces",
+            "Founder-led thought leadership"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Semantic Topic Clustering",
+          "text": [
+            "Establish pillar pages",
+            "Link strategically to subtopics",
+            "Signal subject depth to search engines",
+            "Create logical user journeys"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Clearly define semantic entities",
+          "Map relationships between topics",
+          "Structure information for AI readability",
+          "Use schema strategically",
+          "Answer complex queries comprehensively"
+        ],
+        [
+          "Core Web Vitals",
+          "Server-side rendering performance",
+          "Crawl efficiency",
+          "Structured metadata",
+          "Indexing health"
+        ],
+        [
+          "Technical whitepapers",
+          "Case studies grounded in measurable results",
+          "Long-form solution guides",
+          "Industry analysis pieces",
+          "Founder-led thought leadership"
+        ],
+        [
+          "Establish pillar pages",
+          "Link strategically to subtopics",
+          "Signal subject depth to search engines",
+          "Create logical user journeys"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The ePhoenix Growth-Loop Framework",
+          "text": [
+            "A methodical, revenue-connected approach to building sustainable search authority."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Opportunity Audit",
+          "text": [
+            "We focus where your competitors are weak. We analyze:",
+            "Competitor content gap analysis",
+            "Under-served search intent mapping",
+            "High-value buyer query research",
+            "AI search trend identification"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Competitor content gap analysis",
+          "Under-served search intent mapping",
+          "High-value buyer query research",
+          "AI search trend identification"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "Human-in-the-Loop Content (Standard)",
+      "intro": [
+        "AI is a powerful assistant. But it cannot replace real-world experience.",
+        "Time drained on:",
+        "Our self-governing squad:",
+        "“”"
+      ],
+      "items": [
+        {
+          "title": "Authenticity & Trust",
+          "text": [
+            "Every strategic narrative is shaped by human expertise",
+            "Human-led insight is what buyers actually trust",
+            "Your content stands apart reflecting lived experience",
+            "In a world of machine-generated content, human-led insight becomes a competitive moat. Your content stands apart because it reflects lived experience.",
+            "“In a world of machine-generated content, human-led insight becomes a competitive moat.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Modern development demands:",
+          "text": [
+            "Every strategic narrative is shaped by human expertise",
+            "Human-led insight is what buyers actually trust",
+            "Your content stands apart reflecting lived experience",
+            "In a world of machine-generated content, human-led insight becomes a competitive moat. Your content stands apart because it reflects lived experience.",
+            "“In a world of machine-generated content, human-led insight becomes a competitive moat.”"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-enabled infrastructure:",
+          "text": [
+            "Every strategic narrative is shaped by human expertise",
+            "Human-led insight is what buyers actually trust",
+            "Your content stands apart reflecting lived experience",
+            "In a world of machine-generated content, human-led insight becomes a competitive moat. Your content stands apart because it reflects lived experience.",
+            "“In a world of machine-generated content, human-led insight becomes a competitive moat.”"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Accelerate research",
+          "Identify patterns",
+          "Analyze competitor positioning"
+        ],
+        [
+          "Every strategic narrative is shaped by human expertise",
+          "Human-led insight is what buyers actually trust",
+          "Your content stands apart reflecting lived experience"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Is For",
+          "text": [
+            "Our SEO & Content Marketing services are built for technical brands with serious growth ambitions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SaaS Founders",
+          "text": [
+            "You want organic growth that reduces dependency on paid acquisition and builds a sustainable inbound engine."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "B2B Marketing Directors",
+          "text": [
+            "You aim to establish category leadership in competitive technology spaces with measurable pipeline impact."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Enterprise Tech Leaders",
+          "text": [
+            "You need to capture high-intent buyers searching for complex solutions like AI architecture or cloud modernization."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The Tech-Native Advantage",
+          "text": [
+            "We are not a traditional marketing agency. We are engineers and strategists who understand:"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Search Authority",
+          "text": [
+            "When done correctly, SEO becomes a self-sustaining lead engine. Authority Compounds. SEO is not a campaign."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "heading": "SEO & Content Marketing FAQs",
+      "intro": [
+        "Learn how our data-driven SEO and content strategies build sustainable organic growth and authority."
+      ],
+      "items": [
+        {
+          "title": "How long does SEO take to show results?",
+          "text": [
+            "While minor improvements can be seen sooner, it typically takes 3–6 months to see a measurable and sustainable impact on rankings and organic traffic."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you optimize for AI search (SGE)?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you create content?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you handle technical SEO?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Is SEO better than ads?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you optimize for Voice Search (AEO)?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 10,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "SEO & Content",
+      "description": "SEO Content Marketing Services by ePhoenix Solutions to help B2B tech companies build authority, earn AI engine visibility, and outrank competitors. Establish your brand as a trusted industry source.",
+      "url": "https://www.ephoenixsolutions.com/services/seo-content-marketing",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SEO & Content"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SEO & Content",
+          "item": "https://www.ephoenixsolutions.com/services/seo-content-marketing"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does SEO take to show results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While minor improvements can be seen sooner, it typically takes 3–6 months to see a measurable and sustainable impact on rankings and organic traffic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you optimize for AI search (SGE)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We implement Generative Engine Optimization (GEO) strategies to ensure your brand remains visible in AI-powered search results like Google SGE and Perplexity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you create content?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we produce high-quality content that strictly follows Google’s EEAT guidelines (Experience, Expertise, Authoritativeness, and Trustworthiness)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle technical SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our team optimizes Core Web Vitals, site architecture, schema markup, and indexing to ensure your site is technically flawless."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is SEO better than ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While ads provide instant traffic, SEO builds long-term organic growth and trust, eventually lowering your customer acquisition costs significantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you optimize for Voice Search (AEO)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we use conversational language and FAQ structuring to help your business become the top answer for Siri, Alexa, and Google Assistant."
+          }
+        }
+      ]
+    }
+  ]
+}

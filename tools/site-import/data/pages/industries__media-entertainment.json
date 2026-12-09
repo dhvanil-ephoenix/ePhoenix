@@ -1,0 +1,941 @@
+{
+  "path": "/industries/media-entertainment",
+  "url": "https://www.ephoenixsolutions.com/industries/media-entertainment",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Digital Solutions for Media & Entertainment | ePhoenix Solutions",
+    "description": "AI-Native Media & Entertainment Technology for Scalable, Secure & Seamless Digital Experiences",
+    "canonical": "https://www.ephoenixsolutions.com/industries/media-entertainment",
+    "robots": "index, follow",
+    "ogTitle": "Digital Solutions for Media & Entertainment | ePhoenix Solutions",
+    "ogDescription": "AI-Native Media & Entertainment Technology for Scalable, Secure & Seamless Digital Experiences",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Digital+Solutions+for+Media+%26+Entertainment+%7C+ePhoenix+Solutions&description=AI-Native+Media+%26+Entertainment+Technology+for+Scalable%2C+Secure+%26+Seamless+Digital+Experiences&category=Industries"
+  },
+  "h1": "AI-Native Media & Entertainment Tech for Connected Digital Experiences",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Industries",
+      "url": "https://www.ephoenixsolutions.com/industries"
+    },
+    {
+      "name": "AI-Native Media & Entertainment Tech",
+      "url": "https://www.ephoenixsolutions.com/industries/media-entertainment"
+    }
+  ],
+  "faqs": [],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "AI-Native Media & Entertainment Tech for Connected Digital Experiences",
+      "intro": [
+        "In 2026, media and entertainment companies must deliver hyper-personalized, real-time content across multiple platforms while managing massive data volumes, evolving monetization models, and increasing cybersecurity risks in a highly competitive digital landscape."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The Changing Landscape of Digital Media",
+      "intro": [
+        "In 2026, media organizations must provide highly relevant content experiences across diverse digital channels. At the same time, they must manage expanding content libraries, evolving revenue approaches, and increasing risks to digital assets in a competitive global environment.",
+        "Transforming Industry Dynamics",
+        "ePhoenix supports media organizations in addressing these industry dynamics through adaptable digital platforms, scalable content systems, and secure distribution environments."
+      ],
+      "items": [
+        {
+          "title": "Distributed Audience Behavior",
+          "text": [
+            "Audiences now consume content through multiple platforms including streaming applications, social environments, and broadcast networks, creating complexity in maintaining consistent engagement strategies."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Expanding Media Data Footprint",
+          "text": [
+            "Handling large-scale media assets, user interaction data, and analytics processes requires infrastructure that supports performance and accessibility at global scale."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/massive_data_volumes.webp",
+            "alt": "Expanding Media Data Footprint"
+          },
+          "href": null
+        },
+        {
+          "title": "Revenue Model Diversification",
+          "text": [
+            "Organizations are transitioning from traditional advertising reliance to subscription models, hybrid monetization approaches, and new digital transaction formats."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/analytics_solution.webp",
+            "alt": "Revenue Model Diversification"
+          },
+          "href": null
+        },
+        {
+          "title": "Protection of Creative Assets",
+          "text": [
+            "Safeguarding intellectual property while enabling smooth user access is essential to maintaining commercial value and audience trust."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Instant Content Delivery Expectations",
+          "text": [
+            "Live broadcasting, interactive content formats, and on-demand streaming require infrastructure capable of supporting low-latency distribution worldwide."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Device Ecosystem Diversity",
+          "text": [
+            "Ensuring consistent functionality and experience across smartphones, web platforms, connected televisions, gaming environments, and emerging immersive technologies introduces technical complexity."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/multi_platform_complexity.webp",
+            "alt": "Device Ecosystem Diversity"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/massive_data_volumes.webp",
+          "alt": "Expanding Media Data Footprint"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/analytics_solution.webp",
+          "alt": "Revenue Model Diversification"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/multi_platform_complexity.webp",
+          "alt": "Device Ecosystem Diversity"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Media & Entertainment Solutions We Deliver",
+      "intro": [
+        "Technology capabilities designed for streaming providers, broadcasters, digital publishers, and content innovators seeking to improve scalability, engagement, and content protection.",
+        "Ready to transform your media business?",
+        "Let's create the future of entertainment"
+      ],
+      "items": [
+        {
+          "title": "Intelligent Content Insights",
+          "text": [
+            "Apply machine learning techniques to interpret viewer patterns, refine content visibility strategies, and support engagement optimization through automated insights.",
+            "Enable more relevant content exposure through data-driven personalization."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/ai_driven_content_intelligence.webp",
+            "alt": "Intelligent Content Insights"
+          },
+          "href": null
+        },
+        {
+          "title": "Media Platform Engineering",
+          "text": [
+            "Develop streaming environments, content lifecycle systems, and distribution platforms structured to support high-volume audience access.",
+            "Maintain platform stability during large-scale audience activity."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/custom_media_streaming_saas_platforms.webp",
+            "alt": "Media Platform Engineering"
+          },
+          "href": null
+        },
+        {
+          "title": "Cross-Channel Experience Connectivity",
+          "text": [
+            "Create synchronized content experiences across mobile applications, web environments, connected devices, and social channels.",
+            "Support consistent audience engagement across diverse digital environments."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/omnichannel_experience_integration.webp",
+            "alt": "Cross-Channel Experience Connectivity"
+          },
+          "href": null
+        },
+        {
+          "title": "Content Protection & Security Infrastructure",
+          "text": [
+            "Implement protection mechanisms that preserve intellectual property value, regulate content access, and strengthen overall platform security posture.",
+            "Strengthen content protection through structured security implementation."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/cybersecurity_digital_rights_protection.webp",
+            "alt": "Content Protection & Security Infrastructure"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/ai_driven_content_intelligence.webp",
+          "alt": "Intelligent Content Insights"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/custom_media_streaming_saas_platforms.webp",
+          "alt": "Media Platform Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/omnichannel_experience_integration.webp",
+          "alt": "Cross-Channel Experience Connectivity"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/cybersecurity_digital_rights_protection.webp",
+          "alt": "Content Protection & Security Infrastructure"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "Industry Projects We Proudly Present",
+      "intro": [
+        "Explore the services that drive results for our clients."
+      ],
+      "items": [
+        {
+          "title": "Digital Video Training Platform",
+          "text": [
+            "Digital video training platform by ePhoenix Solutions improved engagement and enabled scalable content delivery for distributed teams. Connect with experts to build reliable solutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Workforce Development",
+          "text": [
+            "Digital video training platform by ePhoenix Solutions improved engagement and enabled scalable content delivery for distributed teams. Connect with experts to build reliable solutions."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_1.webp",
+          "alt": "Digital Video Training Platform"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "Have any Question?",
+      "intro": [
+        "Read our blog and try to see everything from every perspective. Our passion lies in making everything accessible and aesthetic for everyone."
+      ],
+      "items": [
+        {
+          "title": "What services does ePhoenix offer?",
+          "text": [
+            "ePhoenix offers a comprehensive range of software development services including custom software development, mobile app development, web application development, cloud solutions, AI integration, and digital transformation consulting. We work with businesses of all sizes to deliver innovative technology solutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How long does a typical project take?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What is your development process?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you provide post-launch support?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you ensure project quality?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What technologies do you work with?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/massive_data_volumes.webp",
+      "alt": "Expanding Media Data Footprint"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/analytics_solution.webp",
+      "alt": "Revenue Model Diversification"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/multi_platform_complexity.webp",
+      "alt": "Device Ecosystem Diversity"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/ai_driven_content_intelligence.webp",
+      "alt": "Intelligent Content Insights"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/custom_media_streaming_saas_platforms.webp",
+      "alt": "Media Platform Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/omnichannel_experience_integration.webp",
+      "alt": "Cross-Channel Experience Connectivity"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/cybersecurity_digital_rights_protection.webp",
+      "alt": "Content Protection & Security Infrastructure"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_1.webp",
+      "alt": "Digital Video Training Platform"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/case-studies/digital-video-training"
+    ],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "AI-Native Media & Entertainment Tech",
+      "description": "AI-Native Media & Entertainment Technology for Scalable, Secure & Seamless Digital Experiences",
+      "url": "https://www.ephoenixsolutions.com/industries/media-entertainment",
+      "serviceType": "Industry Solutions",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://www.ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI-Native Media & Entertainment Tech"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.ephoenixsolutions.com/industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI-Native Media & Entertainment Tech",
+          "item": "https://www.ephoenixsolutions.com/industries/media-entertainment"
+        }
+      ]
+    }
+  ]
+}

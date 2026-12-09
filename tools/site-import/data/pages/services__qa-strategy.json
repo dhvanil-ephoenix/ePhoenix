@@ -1,0 +1,1043 @@
+{
+  "path": "/services/qa-strategy",
+  "url": "https://www.ephoenixsolutions.com/services/qa-strategy",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "QA Testing Services | ePhoenix Solutions",
+    "description": "QA Testing Services by ePhoenix Solutions to design automation-first, compliance-ready testing with shift-left, AI-driven test generation. Engage ePhoenix Solutions to build reliable, high-quality systems.",
+    "canonical": "https://www.ephoenixsolutions.com/services/qa-strategy",
+    "robots": "index, follow",
+    "ogTitle": "QA Testing Services | ePhoenix Solutions",
+    "ogDescription": "QA Testing Services by ePhoenix Solutions to design automation-first, compliance-ready testing with shift-left, AI-driven test generation. Engage ePhoenix Solutions to build reliable, high-quality systems.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=QA+Testing+Services+%7C+ePhoenix+Solutions&description=QA+Testing+Services+by+ePhoenix+Solutions+to+design+automation-first%2C+compliance-ready+testing+with+shift-left%2C+AI-driven+test+generation.+Engage+ePho&category=Services"
+  },
+  "h1": "QA Testing Services That Ensure Stable, Secure, and Release-Ready Software",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "QA Testing Services That Ensure",
+      "url": "https://www.ephoenixsolutions.com/services/qa-strategy"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is QA strategy?",
+      "answer": "A structured approach to ensure consistent software quality."
+    },
+    {
+      "question": "Do you support automation?",
+      "answer": "Yes. We implement automation-first frameworks to increase testing coverage and speed."
+    },
+    {
+      "question": "Can you test AI systems?",
+      "answer": "Yes, we perform Adversarial Testing and logic validation to identify hallucinations and ensure model output accuracy and safety."
+    },
+    {
+      "question": "Do you ensure compliance?",
+      "answer": "Yes. Our process includes rigorous security and regulatory compliance testing."
+    },
+    {
+      "question": "How does QA improve speed?",
+      "answer": "By using Automated Regression and early bug detection, we reduce rework time and increase your deployment frequency significantly."
+    },
+    {
+      "question": "Do you offer 'Quality Engineering' beyond basic testing?",
+      "answer": "Yes, we integrate quality checks directly into your DevOps workflow to turn QA from a final step into a continuous process."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "QA Testing Services That Ensure Stable, Secure, and Release-Ready Software",
+      "intro": [
+        "In 2026, speed without quality is risk. Every regression, security flaw, or production bug costs more than just time - it costs trust. At ePhoenix, we design and implement automation-first, compliance-ready QA strategies that ensure your releases are stable, secure, and scalable. We don't just test software. We engineer quality into your development lifecycle."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The High Cost of \"Good Enough\"",
+      "intro": [],
+      "items": [
+        {
+          "title": "Shift-Left: Testing from Day One",
+          "text": [
+            "Many teams treat QA as a final checkpoint before release. The result is costly, slow, and risky. Industry data consistently shows bugs discovered in production cost up to 10x more to fix than those caught during development.",
+            "10x",
+            "Cost Multiplier",
+            "more expensive to fix production bugs vs. development bugs",
+            "Quality is not a cleanup activity. It is a business strategy.",
+            "Proactive QA",
+            "In 2026, effective QA starts before development begins. Testing early saves money. Testing continuously protects velocity.",
+            "We embed testing into",
+            "This proactive approach reduces"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI for Testing",
+          "text": [
+            "Modern QA Approach",
+            "We leverage AI to accelerate automation while reducing manual effort."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Testing for AI Systems",
+          "text": [
+            "New Discipline Required",
+            "AI-powered applications introduce new risks - we design specialized QA protocols to validate LLM accuracy, security boundaries, and output consistency.",
+            "New risks include",
+            "We validate",
+            "Testing AI requires a new discipline. We bring that expertise."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Our Strategic QA Pillars",
+          "text": [
+            "Four interlocking disciplines - each designed to eliminate quality gaps and accelerate delivery without sacrificing stability."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Automation-First Strategy",
+          "text": [
+            "Foundation, not an afterthought"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Autonomous Testing Systems",
+          "text": [
+            "Self-healing, resilient frameworks"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Performance & Load Engineering",
+          "text": [
+            "Systems that thrive under pressure"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security & Compliance Audits",
+          "text": [
+            "Quality inseparable from compliance",
+            "In healthcare, quality impacts patient safety. In fintech, quality protects financial integrity."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Specialized Testing Tiers",
+          "text": [
+            "Kotlin & Swift expertise",
+            "Strong plumbing = system reliability"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Mobile App QA",
+          "text": [
+            "Kotlin & Swift expertise"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "API & Microservices Testing",
+          "text": [
+            "Strong plumbing = system reliability"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "The ePhoenix QA Framework",
+          "text": [
+            "Our consulting model focuses on fixing the process - not just the symptoms. A structured four-step path from your current state to continuous quality."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "QA Maturity Assessment",
+          "text": [
+            "Establish the Baseline",
+            "Outcome",
+            "A clear, prioritised improvement roadmap."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Strategy Design",
+          "text": [
+            "Align QA with Business Goals",
+            "Outcome",
+            "QA strategy aligned with business objectives."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Implementation",
+          "text": [
+            "Structured and Measurable",
+            "Outcome",
+            "Fully operational quality engineering system."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Continuous Quality",
+          "text": [
+            "Always-on - not last-minute",
+            "Outcome",
+            "Stability guaranteed across every release."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Service Is For",
+          "text": [
+            "If you're looking for temporary testing support, this is not that service. If you want to build a resilient quality engine inside your organization - this is where we excel."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "CTOs & Product Owners",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Engineering Managers",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Compliance Officers",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Why ePhoenix",
+          "text": [
+            "Engineer-Led QA Model",
+            "We don't rely on generic checklists. We build automated systems that enforce quality at scale. Our background in high-compliance platforms like MDLink demonstrates our ability to deliver zero-failure systems where mistakes carry legal and operational consequences.",
+            "Quality is not a department. It is a discipline. And we treat it as such."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Precision Quality in a High-Velocity World",
+          "text": [
+            "Competitive Edge",
+            "In 2026, competitive advantage belongs to teams that ship fast - without breaking trust.",
+            "Quality protects reputation",
+            "Quality protects revenue",
+            "Quality protects compliance"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Book a QA Strategy Session",
+          "text": [
+            "Let's evaluate your current testing process and design a quality engineering strategy that ensures stable, secure, and accelerated releases."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "QA Strategy FAQs",
+      "intro": [
+        "Learn how our structured QA approach ensures reliability and accelerates your release cycles."
+      ],
+      "items": [
+        {
+          "title": "What is QA strategy?",
+          "text": [
+            "A structured approach to ensure consistent software quality."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you support automation?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you test AI systems?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you ensure compliance?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How does QA improve speed?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you offer 'Quality Engineering' beyond basic testing?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "QA Testing Services That Ensure",
+      "description": "QA Testing Services by ePhoenix Solutions to design automation-first, compliance-ready testing with shift-left, AI-driven test generation. Engage ePhoenix Solutions to build reliable, high-quality systems.",
+      "url": "https://www.ephoenixsolutions.com/services/qa-strategy",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "QA Testing Services That Ensure"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "QA Testing Services That Ensure",
+          "item": "https://www.ephoenixsolutions.com/services/qa-strategy"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is QA strategy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A structured approach to ensure consistent software quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support automation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We implement automation-first frameworks to increase testing coverage and speed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you test AI systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we perform Adversarial Testing and logic validation to identify hallucinations and ensure model output accuracy and safety."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you ensure compliance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our process includes rigorous security and regulatory compliance testing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does QA improve speed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By using Automated Regression and early bug detection, we reduce rework time and increase your deployment frequency significantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer 'Quality Engineering' beyond basic testing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we integrate quality checks directly into your DevOps workflow to turn QA from a final step into a continuous process."
+          }
+        }
+      ]
+    }
+  ]
+}

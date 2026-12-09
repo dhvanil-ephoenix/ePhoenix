@@ -1,0 +1,23 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../.oxlintrc.json"],
+  "ignorePatterns": [".next/**", "next-env.d.ts", "playwright-report/**", "test-results/**"],
+  "settings": {
+    "jsx-a11y": {
+      "components": {
+        "Image": "img",
+        "Link": "a"
+      }
+    }
+  },
+  "rules": {
+    "react/no-children-prop": "off",
+    "react/no-unknown-property": "off",
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn",
+    "no-shadow": "off",
+    "import/no-unassigned-import": "off",
+    "jsx-a11y/prefer-tag-over-role": "off",
+    "jsx-a11y/no-autofocus": ["error", { "ignoreNonDOM": true }]
+  }
+}

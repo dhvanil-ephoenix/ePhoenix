@@ -1,0 +1,303 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the contact section and its scroll scene. #contact is .hx-contact; svh gaps are clamped. */
+
+@layer sections {
+  .hx-contact {
+    position: relative;
+    display: grid;
+    gap: clamp(28px, 6svh, 48px);
+    padding: clamp(64px, 14svh, 112px) var(--space-1) clamp(46px, 10svh, 80px);
+    /*
+      ePhoenix: the drifting paper bit starts near the top and rises 90px with the scroll; the
+      section is its own sheet, so the bit stays on it instead of crossing onto the sheet above.
+    */
+    overflow-y: clip;
+  }
+  .hx-contact .contact__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: start; /* ePhoenix: the title starts level with the text beside it. */
+    gap: 24px 5vw;
+  }
+  .hx-contact .contact__lead {
+    max-width: 30rem;
+  }
+  .hx-contact .contact__line {
+    position: relative;
+    height: clamp(84px, 12vw, 180px);
+  }
+  .hx-contact .contact__arrow {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc(-1 * var(--space-1));
+    right: 0;
+  }
+  .hx-contact .contact__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 6vw;
+    align-items: start;
+  }
+  .hx-contact .contact__form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px;
+  }
+  .hx-contact .contact__form .m-field:nth-of-type(3) {
+    grid-column: 1 / -1;
+  }
+  .hx-contact .contact__form .m-btn {
+    justify-self: start;
+  }
+  .hx-contact .contact__status {
+    grid-column: 1 / -1;
+    min-height: 1.55em;
+  }
+  .hx-contact .contact__details {
+    display: grid;
+    gap: 16px;
+    font-style: normal;
+    align-content: start;
+  }
+  .hx-contact .contact__details .m-text {
+    color: var(--color-9);
+  }
+  .hx-contact .contact__bit {
+    position: absolute;
+    width: 64px;
+    height: 50px;
+    left: 50%;
+    top: 5svh;
+    pointer-events: none;
+  }
+  @media (max-width: 860px) {
+    .hx-contact .contact__head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-contact .contact__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: clamp(37px, 8svh, 64px);
+    }
+    .hx-contact .contact__details {
+      order: -1;
+    }
+    .hx-contact .contact__form {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-contact .contact__bit {
+      left: auto;
+      right: 6%;
+      top: 4svh;
+      width: 44px;
+      height: 34px;
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] {
+    --ease-power2-inout: linear(
+      0,
+      0.0001,
+      0.0005,
+      0.0017,
+      0.004,
+      0.0078,
+      0.0135,
+      0.0214,
+      0.032,
+      0.0456,
+      0.0625,
+      0.0832,
+      0.108,
+      0.1373,
+      0.1715,
+      0.2109,
+      0.256,
+      0.3071,
+      0.3645,
+      0.4287,
+      0.5,
+      0.5713,
+      0.6355,
+      0.6929,
+      0.744,
+      0.7891,
+      0.8285,
+      0.8627,
+      0.892,
+      0.9168,
+      0.9375,
+      0.9544,
+      0.968,
+      0.9786,
+      0.9865,
+      0.9922,
+      0.996,
+      0.9983,
+      0.9995,
+      0.9999,
+      1
+    );
+  }
+  [data-8b-live] .hx-contact .contact__line {
+    view-timeline: --contact-t1 block;
+    view-timeline-inset: 0;
+  }
+  [data-8b-live] .hx-contact .m-arrow__shaft {
+    animation-name: contact-span-m-arrow-part-scale;
+    animation-timeline: --contact-t1;
+    animation-range: cover 12vh cover 60vh;
+    animation-timing-function: var(--ease-power2-inout);
+    animation-fill-mode: both;
+    transform: none;
+    transform-origin: 0% 50%;
+  }
+  [data-8b-live] .hx-contact .m-arrow__upper,
+  [data-8b-live] .hx-contact .m-arrow__lower {
+    animation-timeline: --contact-t1;
+    animation-range: cover 12vh cover 60vh;
+    animation-fill-mode: both;
+    transform: none;
+  }
+  @keyframes contact-span-m-arrow-part-scale {
+    0% {
+      scale: 0.06 1;
+    }
+    100% {
+      scale: 1;
+    }
+  }
+  @keyframes contact-span-m-arrow-part-translate-d {
+    0% {
+      translate: -91.894% 0px;
+    }
+    8.3333% {
+      translate: -91.682% 0px;
+    }
+    13.3333% {
+      translate: -91.023% 0px;
+    }
+    18.3333% {
+      translate: -89.629% 0px;
+    }
+    21.6667% {
+      translate: -88.155% 0px;
+    }
+    25% {
+      translate: -86.151% 0px;
+    }
+    28.3333% {
+      translate: -83.534% 0px;
+    }
+    31.6667% {
+      translate: -80.222% 0px;
+    }
+    33.3333% {
+      translate: -78.28% 0px;
+    }
+    35% {
+      translate: -76.134% 0px;
+    }
+    36.6667% {
+      translate: -73.774% 0px;
+    }
+    38.3333% {
+      translate: -71.189% 0px;
+    }
+    40% {
+      translate: -68.369% 0px;
+    }
+    41.6667% {
+      translate: -65.304% 0px;
+    }
+    43.3333% {
+      translate: -61.984% 0px;
+    }
+    45% {
+      translate: -58.399% 0px;
+    }
+    46.6667% {
+      translate: -54.537% 0px;
+    }
+    48.3333% {
+      translate: -50.39% 0px;
+    }
+    51.6667% {
+      translate: -41.504% 0px;
+    }
+    53.3333% {
+      translate: -37.357% 0px;
+    }
+    55% {
+      translate: -33.495% 0px;
+    }
+    56.6667% {
+      translate: -29.91% 0px;
+    }
+    58.3333% {
+      translate: -26.59% 0px;
+    }
+    60% {
+      translate: -23.525% 0px;
+    }
+    61.6667% {
+      translate: -20.705% 0px;
+    }
+    63.3333% {
+      translate: -18.12% 0px;
+    }
+    65% {
+      translate: -15.76% 0px;
+    }
+    66.6667% {
+      translate: -13.614% 0px;
+    }
+    70% {
+      translate: -9.925% 0px;
+    }
+    73.3333% {
+      translate: -6.97% 0px;
+    }
+    76.6667% {
+      translate: -4.67% 0px;
+    }
+    80% {
+      translate: -2.941% 0px;
+    }
+    83.3333% {
+      translate: -1.702% 0px;
+    }
+    88.3333% {
+      translate: -0.584% 0px;
+    }
+    93.3333% {
+      translate: -0.109% 0px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes contact-span-m-arrow-part-translate-m {
+    0% {
+      translate: -89.996% 0px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @media (min-width: 861px) {
+    [data-8b-live] .hx-contact .m-arrow__upper,
+    [data-8b-live] .hx-contact .m-arrow__lower {
+      animation-name: contact-span-m-arrow-part-translate-d;
+      animation-timing-function: linear;
+    }
+  }
+  @media (max-width: 860px) {
+    [data-8b-live] .hx-contact .m-arrow__upper,
+    [data-8b-live] .hx-contact .m-arrow__lower {
+      animation-name: contact-span-m-arrow-part-translate-m;
+      animation-timing-function: var(--ease-power2-inout);
+    }
+  }
+}

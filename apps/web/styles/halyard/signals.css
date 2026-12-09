@@ -1,0 +1,181 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the signals section and its scroll scene. #signals is .hx-signals; svh gaps are clamped. */
+
+@layer sections {
+  .hx-signals {
+    padding: clamp(64px, 14svh, 112px) var(--space-1) clamp(55px, 12svh, 96px);
+  }
+  .hx-signals .signals__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: start; /* ePhoenix: the title starts level with the text beside it. */
+    gap: 24px 5vw;
+    margin-bottom: clamp(28px, 6svh, 48px);
+  }
+  .hx-signals .signals__stack {
+    color: var(--color-2);
+  }
+  .hx-signals .signals__intro {
+    grid-column: 2;
+    max-width: 30rem;
+    color: var(--color-9);
+  }
+  .hx-signals .signals__body {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 4vw;
+  }
+  .hx-signals .signals__stage {
+    position: sticky;
+    top: 12svh;
+    height: 76svh;
+    display: grid;
+    place-items: center;
+  }
+  .hx-signals .signals__dial,
+  .hx-signals .signals__arrow {
+    grid-area: 1 / 1;
+  }
+  .hx-signals .signals__arrow {
+    width: min(100%, 64svh, 600px);
+    aspect-ratio: 1.7;
+  }
+  .hx-signals .signals__dial {
+    position: relative;
+    width: min(100%, 64svh, 600px);
+    aspect-ratio: 1;
+    border: 1px solid color-mix(in srgb, var(--color-2) 22%, transparent);
+    border-radius: 50%;
+  }
+  .hx-signals .signals__dial::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -6%;
+    right: -6%;
+    height: 1px;
+    background: color-mix(in srgb, var(--color-2) 22%, transparent);
+  }
+  .hx-signals .signals__tick {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 50%;
+    height: 0;
+    transform-origin: 0 0;
+  }
+  .hx-signals .signals__tick::after {
+    content: '';
+    position: absolute;
+    right: -14px;
+    top: -1px;
+    width: 26px;
+    height: 2px;
+    background: var(--color-2);
+    transition:
+      background-color 0.4s ease,
+      transform 0.4s ease;
+  }
+  .hx-signals .signals__tick.is-active::after {
+    background: var(--color-3);
+    transform: scaleX(1.6);
+  }
+  .hx-signals .signals__list {
+    list-style: none;
+    padding: 0;
+  }
+  .hx-signals .signals__item {
+    position: relative;
+    display: grid;
+    align-content: center;
+    gap: 14px;
+    /* ePhoenix: the minimum height is the dial's scroll distance, so it applies only with motion
+       on (scenes layer below); without motion the list keeps its natural height. */
+    padding: clamp(28px, 6svh, 48px) 0;
+  }
+  .hx-signals .signals__item .m-rule {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .hx-signals .signals__meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .hx-signals .signals__glyph {
+    width: 52px;
+    height: 30px;
+    flex: none;
+    transform: rotate(calc(var(--signals-bearing) * -1deg));
+  }
+  .hx-signals .signals__name {
+    transition: color 0.4s ease;
+  }
+  .hx-signals .signals__copy {
+    max-width: 32rem;
+  }
+  @media (max-width: 760px) {
+    .hx-signals .signals__head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-signals .signals__intro {
+      grid-column: 1;
+    }
+    .hx-signals .signals__body {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+    }
+    .hx-signals .signals__stage {
+      top: 0;
+      z-index: 1;
+      height: 34svh;
+      margin: 0 calc(-1 * var(--space-1));
+      background: var(--color-1);
+    }
+    .hx-signals .signals__arrow {
+      width: min(58vw, 26svh * 1.7, 300px);
+    }
+    .hx-signals .signals__dial {
+      width: min(58vw, 26svh * 1.7, 300px);
+    }
+  }
+}
+
+/*
+  ePhoenix: the dial's scroll distance, only while the scene runs. Halyard gives each item 56svh;
+  about a quarter of the screen is enough for the dial to turn and keeps the services close.
+*/
+@layer scenes {
+  [data-8b-live] .hx-signals .signals__item {
+    min-height: clamp(180px, 24svh, 260px);
+  }
+  @media (max-width: 760px) {
+    [data-8b-live] .hx-signals .signals__item {
+      min-height: 22svh;
+    }
+  }
+}
+
+@layer scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] .hx-signals .signals__name {
+      color: var(--color-9);
+    }
+    [data-8b-live] .hx-signals .signals__item.is-active .signals__name {
+      color: var(--color-2);
+    }
+  }
+}
+/*
+  ePhoenix: the big arrow takes the bearing of the active item. Halyard writes six bearings into
+  keyframes on a view timeline; here the kit sets --signals-angle from the active item
+  (components/motion-kit.tsx), so the dial works for any number of items. The turn eases with the
+  same power2 in-out curve Halyard uses between bearings.
+*/
+@layer scenes {
+  [data-8b-live] .hx-signals .signals__arrow {
+    rotate: var(--signals-angle, 0deg);
+    transition: rotate 0.9s cubic-bezier(0.45, 0, 0.55, 1);
+  }
+}

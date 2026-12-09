@@ -1,0 +1,1047 @@
+{
+  "path": "/services/model-fine-tuning",
+  "url": "https://www.ephoenixsolutions.com/services/model-fine-tuning",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "LLM Finetuning Services | ePhoenix Solutions",
+    "description": "Model fine-tuning to build domain-trained language models using LoRA, PEFT, and RLHF alignment. Maintain full IP ownership. Engage ePhoenix Solutions to tailor models for your use cases.",
+    "canonical": "https://www.ephoenixsolutions.com/services/model-fine-tuning",
+    "robots": "index, follow",
+    "ogTitle": "LLM Finetuning Services | ePhoenix Solutions",
+    "ogDescription": "Model fine-tuning to build domain-trained language models using LoRA, PEFT, and RLHF alignment. Maintain full IP ownership. Engage ePhoenix Solutions to tailor models for your use cases.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=LLM+Finetuning+Services+%7C+ePhoenix+Solutions&description=Model+fine-tuning+to+build+domain-trained+language+models+using+LoRA%2C+PEFT%2C+and+RLHF+alignment.+Maintain+full+IP+ownership.+Engage+ePhoenix+Solutions+&category=Services"
+  },
+  "h1": "LLM Finetuning Services for Custom, High-Precision AI Models",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "LLM Finetuning Services",
+      "url": "https://www.ephoenixsolutions.com/services/model-fine-tuning"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why fine-tune a model instead of using general AI?",
+      "answer": "Fine-tuned models provide higher accuracy for specific domains."
+    },
+    {
+      "question": "Is our data secure?",
+      "answer": "Yes,We perform fine-tuning within VPC-isolated environments using PEFT (Parameter-Efficient Fine-Tuning) techniques."
+    },
+    {
+      "question": "Do we own the trained model?",
+      "answer": "Yes. All adapter layers and checkpoints are your exclusive intellectual property with full control over deployment and hosting."
+    },
+    {
+      "question": "Can you reduce hallucinations?",
+      "answer": "Yes. Fine-tuning conditions the model on your specific ground-truth datasets, significantly."
+    },
+    {
+      "question": "What industries benefit most?",
+      "answer": "Healthcare, legal, finance, and engineering."
+    },
+    {
+      "question": "How do you make fine-tuning affordable for smaller businesses??",
+      "answer": "We use LoRA and QLoRA to update minimal parameters, reducing compute costs by 90% while maintaining high accuracy."
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "LLM Finetuning Services for Custom, High-Precision AI Models",
+      "intro": [
+        "Generic AI gives you average intelligence. Fine-tuned models give you competitive advantage. At ePhoenix, we design and train custom language models on your domain - your terminology, your compliance standards, your workflows - creating AI that is precise, cost-efficient, and 100% your intellectual property."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "General vs. Fine-Tuned: The Performance Gap",
+      "intro": [
+        "A general model gives you average answers. It understands broad internet knowledge - but not your business.",
+        "“Instead of adapting your business to a model, we adapt the model to your business.”"
+      ],
+      "items": [
+        {
+          "title": "General Model",
+          "text": [
+            "Does not understand internal terminology",
+            "Ignores your compliance standards",
+            "Cannot replicate your brand tone",
+            "Unaware of proprietary workflows",
+            "Treats all regulated documents as equal"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Fine-Tuned Model",
+          "text": [
+            "Precision instead of approximation",
+            "Context instead of guesswork",
+            "Policy adherence instead of improvisation",
+            "Lower inference cost per task"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "The 2026 Shift: From Giants to Surgical SLMs",
+          "text": [
+            "Large frontier models are impressive but expensive. Small Language Models (SLMs) fine-tuned for your domain can deliver superior results at a fraction of the cost.",
+            "A properly tuned SLM can outperform a general model because it understands nuance. Efficiency is now a competitive advantage.",
+            "A properly tuned SLM can outperform a general model on narrow tasks because it understands nuance.",
+            "Efficiency is now a competitive advantage."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Does not understand internal terminology",
+          "Ignores your compliance standards",
+          "Cannot replicate your brand tone",
+          "Unaware of proprietary workflows",
+          "Treats all regulated documents as equal"
+        ],
+        [
+          "Precision instead of approximation",
+          "Context instead of guesswork",
+          "Policy adherence instead of improvisation",
+          "Lower inference cost per task"
+        ]
+      ],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Our Technical Capabilities",
+      "intro": [
+        "Deep ML engineering expertise combined with practical business alignment - four core disciplines that produce precision AI."
+      ],
+      "items": [
+        {
+          "title": "Parameter-Efficient Fine-Tuning (PEFT)",
+          "text": [
+            "Enterprise-grade results, without enterprise-level waste",
+            "We use LoRA, QLoRA, and Adapter layers to fine-tune models efficiently - without retraining billions of parameters from scratch."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Domain Adaptation",
+          "text": [
+            "Every industry has its own language",
+            "Legal contracts, medical compliance documents, engineering specifications - they require precision. We train models to interpret specialized terminology and follow structured documentation standards, dramatically reducing hallucination risk."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "RLHF & RLAIF Alignment",
+          "text": [
+            "Fine-tuning is not just about data. It's about behavior.",
+            "We apply Reinforcement Learning from Human Feedback (RLHF) and Reinforcement Learning from AI Feedback (RLAIF) to ensure your AI behaves consistently - not unpredictably."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Dataset Curation & Synthetic Data",
+          "text": [
+            "A weak dataset produces a weak model",
+            "Most internal datasets are messy. We clean, structure, and augment your data - converting raw documents into high-quality training pairs and generating synthetic data to fill gaps where needed.",
+            "If your training data is weak, your model will be weak. We ensure your dataset becomes a reliable foundation."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "The ePhoenix Deep-Train Process",
+      "intro": [
+        "A structured, measurable fine-tuning process - from raw data to benchmarked, deployment-ready model.",
+        "Data Audit & Cleansing",
+        "Base Model Selection",
+        "Iterative Training",
+        "Evaluation & Benchmarking"
+      ],
+      "items": [
+        {
+          "title": "Data Audit & Cleansing",
+          "text": [
+            "Quality data drives quality intelligence",
+            "We analyze your internal datasets and transform them into high-quality training formats - removing noise, structuring prompt-response pairs, and normalizing terminology."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Base Model Selection",
+          "text": [
+            "The right foundation changes everything",
+            "Choosing the right foundation model is strategic - not trend-driven. We evaluate task complexity, deployment constraints, cost targets, and hardware environment before selecting."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Iterative Training",
+          "text": [
+            "Training is iterative, not one-and-done",
+            "We run fine-tuning cycles with constant monitoring - watching for overfitting, catastrophic forgetting, bias shifts, and performance regression. We refine until benchmarks are met."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Evaluation & Benchmarking",
+          "text": [
+            "Validate ROI before deployment at scale",
+            "We measure the custom model against baseline general models, industry benchmarks, and internal performance metrics - proving accuracy, cost efficiency, and consistency improvements."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Security & IP Ownership",
+          "text": [
+            "In regulated industries, control matters. We operate inside isolated environments where your data and your model stay completely under your control.",
+            "Your Data. Your Model.",
+            "The trained weights and resulting intelligence remain 100% your intellectual property. No shared ownership. No hidden clauses. No public exposure."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Service Is Designed For",
+          "text": [
+            "If you're satisfied with generic AI performance, fine-tuning may not be necessary. If you need precision, cost control, and domain mastery - custom training is the solution."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "CTOs & Lead Data Scientists",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Product Leaders",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Legal & Compliance Officers",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Why ePhoenix",
+          "text": [
+            "Accuracy is mandatory",
+            "Data privacy is non-negotiable",
+            "Control is essential",
+            "We approach model training with the same rigor as enterprise software architecture."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Proprietary Intelligence Is a Competitive Advantage",
+          "text": [
+            "More accurate",
+            "More cost-efficient",
+            "More aligned",
+            "More defensible"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Start Your Custom Model Scoping",
+          "text": [
+            "Let's design a fine-tuned model tailored to your domain - built securely, trained precisely, and owned entirely by you."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        }
+      ],
+      "lists": [
+        [
+          "Accuracy is mandatory",
+          "Data privacy is non-negotiable",
+          "Control is essential",
+          "We approach model training with the same rigor as enterprise software architecture."
+        ],
+        [
+          "More accurate",
+          "More cost-efficient",
+          "More aligned",
+          "More defensible"
+        ]
+      ],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "Frequently Asked Questions",
+      "intro": [
+        "Find answers to common questions about our model fine-tuning services"
+      ],
+      "items": [
+        {
+          "title": "Why fine-tune a model instead of using general AI?",
+          "text": [
+            "Fine-tuned models provide higher accuracy for specific domains."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Is our data secure?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do we own the trained model?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you reduce hallucinations?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "What industries benefit most?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you make fine-tuning affordable for smaller businesses??",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "LLM Finetuning Services",
+      "description": "Model fine-tuning to build domain-trained language models using LoRA, PEFT, and RLHF alignment. Maintain full IP ownership. Engage ePhoenix Solutions to tailor models for your use cases.",
+      "url": "https://www.ephoenixsolutions.com/services/model-fine-tuning",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "LLM Finetuning Services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "LLM Finetuning Services",
+          "item": "https://www.ephoenixsolutions.com/services/model-fine-tuning"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why fine-tune a model instead of using general AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fine-tuned models provide higher accuracy for specific domains."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is our data secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes,We perform fine-tuning within VPC-isolated environments using PEFT (Parameter-Efficient Fine-Tuning) techniques."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we own the trained model?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All adapter layers and checkpoints are your exclusive intellectual property with full control over deployment and hosting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you reduce hallucinations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Fine-tuning conditions the model on your specific ground-truth datasets, significantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What industries benefit most?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Healthcare, legal, finance, and engineering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you make fine-tuning affordable for smaller businesses??",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use LoRA and QLoRA to update minimal parameters, reducing compute costs by 90% while maintaining high accuracy."
+          }
+        }
+      ]
+    }
+  ]
+}

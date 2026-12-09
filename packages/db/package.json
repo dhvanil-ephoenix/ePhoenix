@@ -1,0 +1,41 @@
+{
+  "name": "@ephoenix/db",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./env": "./src/env.ts",
+    "./public": "./src/public.ts",
+    "./server": "./src/server.ts",
+    "./browser": "./src/browser.ts",
+    "./queries": "./src/queries.ts"
+  },
+  "scripts": {
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "db:status": "supabase status",
+    "db:types": "supabase gen types typescript --local > src/database.types.ts",
+    "db:test": "supabase test db",
+    "lint": "oxlint -c ../../.oxlintrc.json .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:secrets": "node scripts/sync-secrets.mjs"
+  },
+  "dependencies": {
+    "@ephoenix/content": "workspace:*",
+    "@supabase/ssr": "catalog:",
+    "@supabase/supabase-js": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@ephoenix/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "supabase": "^3.1.0",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

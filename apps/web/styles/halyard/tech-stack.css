@@ -1,0 +1,140 @@
+/*
+  The tech stack (components/halyard/tech-stack.tsx): the shared tabs (parts.css), each tab its
+  group's icon or number, name and a small count; the open panel sets the group's number large in
+  outline over its name and summary on the left, and its tools as chips on the right. Under
+  data-8b-live the chips rise in one after another (--c) whenever a panel opens.
+*/
+@layer sections {
+  .hx-techstack {
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-techstack .techstack__tabs {
+    gap: clamp(28px, 4svh, 44px);
+  }
+  .hx-techstack .techstack__tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .hx-techstack .techstack__icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+  .hx-techstack .techstack__num {
+    color: var(--color-9);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.1em;
+  }
+  .hx-techstack .techstack__count {
+    min-width: 22px;
+    padding: 2px 7px;
+    border-radius: var(--radius-1);
+    background: color-mix(in srgb, var(--color-2) 8%, transparent);
+    color: var(--color-9);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+  .hx-techstack .tabs__tab[aria-selected='true'] .techstack__count {
+    background: var(--color-3);
+    color: #fff;
+  }
+
+  .hx-techstack .techstack__panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+    align-items: start;
+    gap: 28px 5vw;
+  }
+  .hx-techstack .techstack__copy {
+    display: grid;
+    gap: 14px;
+  }
+  .hx-techstack .techstack__big {
+    color: transparent;
+    font-family: var(--font-1);
+    font-size: clamp(64px, 9vw, 140px);
+    font-weight: 300;
+    line-height: 0.8;
+    -webkit-text-stroke: 1px color-mix(in srgb, var(--color-2) 28%, transparent);
+  }
+  .hx-techstack .techstack__title,
+  .hx-techstack .techstack__summary {
+    margin: 0;
+  }
+  .hx-techstack .techstack__summary {
+    max-width: 26rem;
+    color: var(--color-9);
+  }
+
+  .hx-techstack .techstack__chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-techstack .techstack__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent);
+    background: var(--color-10);
+    font-family: var(--font-2);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    transition:
+      border-color 0.3s ease,
+      translate 0.3s ease;
+  }
+  .hx-techstack .techstack__chip::before {
+    content: '';
+    flex: none;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-3);
+  }
+  @media (hover: hover) {
+    .hx-techstack .techstack__chip:hover {
+      border-color: var(--color-2);
+      translate: 0 -2px;
+    }
+  }
+
+  @media (max-width: 860px) {
+    .hx-techstack .techstack__panel {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-techstack .techstack__big {
+      font-size: 56px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-techstack .techstack__chip {
+      transition: none;
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] .hx-techstack .tabs__panel:not([hidden]) .techstack__chip {
+    animation: techstack-chip 0.55s cubic-bezier(0.2, 0.7, 0.1, 1) both;
+    animation-delay: calc(var(--c) * 35ms);
+  }
+  @keyframes techstack-chip {
+    from {
+      opacity: 0;
+      translate: 0 12px;
+    }
+  }
+}

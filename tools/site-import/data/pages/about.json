@@ -1,0 +1,995 @@
+{
+  "path": "/about",
+  "url": "https://www.ephoenixsolutions.com/about",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "About IT Support & Solutions | ePhoenix Solutions",
+    "description": "ePhoenix Solutions delivers innovative, reliable, and scalable IT solutions, including AI development, digital marketing, and cloud services to support business growth in the digital era.",
+    "canonical": "https://www.ephoenixsolutions.com/about",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "ogTitle": "About IT Support & Solutions | ePhoenix Solutions",
+    "ogDescription": "ePhoenix Solutions delivers innovative, reliable, and scalable IT solutions, including AI development, digital marketing, and cloud services to support business growth in the digital era.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=About+IT+Support+%26+Solutions+%7C+ePhoenix+Solutions&description=ePhoenix+Solutions+delivers+innovative%2C+reliable%2C+and+scalable+IT+solutions%2C+including+AI+development%2C+digital+marketing%2C+and+cloud+services+to+suppor&category=ePhoenix+Solutions"
+  },
+  "h1": "Crafting Digital Experiences That Inspire Growth",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "About Us",
+      "url": "https://www.ephoenixsolutions.com/about"
+    }
+  ],
+  "faqs": [],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Crafting Digital Experiences That Inspire Growth",
+      "intro": [
+        "At ePhoenix, we specialize in delivering innovative, reliable, and scalable IT solutions that help businesses thrive in the digital era. Our team is dedicated to transforming challenges into opportunities, ensuring technology becomes a powerful driver of your growth."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/showcase/showcase_banner.webp",
+          "alt": "Showcase Banner"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": null,
+      "intro": [
+        "At ePhoenix, we help businesses grow by crafting engaging user interfaces and seamless experiences. Our expert team delivers smart IT support, web development, and digital transformation to keep your technology running smarter.",
+        "With a passion for innovation and precision, we turn your ideas into powerful digital solutions that drive results. From solving complex IT challenges to crafting modern digital products, we make sure your business stays ahead in today's fast-moving digital world."
+      ],
+      "items": [
+        {
+          "title": "Reliable IT Support & Innovative Digital Solutions",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "0+",
+          "text": [
+            "Years of agency experience"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "0+",
+          "text": [
+            "Successfully projects done"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "0+",
+          "text": [
+            "AI solutions implemented"
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "0+",
+          "text": [
+            "Clients satisfied & retention"
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Our Core Values",
+          "text": [
+            "At ePhoenix, our work is guided by values that shape every project we take on. These principles drive innovation, strengthen trust, and ensure we deliver technology solutions that create real impact."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Innovation First",
+          "text": [
+            "We embrace creativity and forward-thinking solutions to keep our clients ahead in the digital world."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/icons/scalable-solutions.svg",
+            "alt": "Innovation First"
+          },
+          "href": null
+        },
+        {
+          "title": "Client-Centric Approach",
+          "text": [
+            "Every solution we build starts with your goals, ensuring meaningful results and lasting partnerships."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/icons/business-focused.svg",
+            "alt": "Client-Centric Approach"
+          },
+          "href": null
+        },
+        {
+          "title": "Reliability & Trust",
+          "text": [
+            "We deliver on our promises with consistent quality, transparency, and dependable IT support."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/icons/security-protocols.svg",
+            "alt": "Reliability & Trust"
+          },
+          "href": null
+        },
+        {
+          "title": "Excellence in Execution",
+          "text": [
+            "From design to delivery, we pay attention to detail to craft seamless digital experiences."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/icons/clean-code.svg",
+            "alt": "Excellence in Execution"
+          },
+          "href": null
+        },
+        {
+          "title": "Continuous Growth",
+          "text": [
+            "We evolve with technology, constantly upgrading our skills and solutions to serve you better."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/icons/development-expertise.svg",
+            "alt": "Continuous Growth"
+          },
+          "href": null
+        },
+        {
+          "title": "Integrity & Accountability",
+          "text": [
+            "We believe in honest communication and taking responsibility for every project we handle."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/services/icons/expert-team.svg",
+            "alt": "Integrity & Accountability"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/icons/scalable-solutions.svg",
+          "alt": "Innovation First"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/icons/business-focused.svg",
+          "alt": "Client-Centric Approach"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/icons/security-protocols.svg",
+          "alt": "Reliability & Trust"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/icons/clean-code.svg",
+          "alt": "Excellence in Execution"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/icons/development-expertise.svg",
+          "alt": "Continuous Growth"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/icons/expert-team.svg",
+          "alt": "Integrity & Accountability"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": "team",
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Meet the creative minds behind our success",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/team/member_1.webp",
+            "alt": "Hardik Ramoliya"
+          },
+          "href": "https://www.linkedin.com/in/rhardik/"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/team/member_1.webp",
+          "alt": "Hardik Ramoliya"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/team/member_2.webp",
+          "alt": "Pinal Ramoliya"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/team/member_3.webp",
+          "alt": "Bharat Bhimani"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/team/member_4.webp",
+          "alt": "Dhvanil Pansuriya"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Our Mission",
+          "text": [
+            "At ePhoenix, our mission is to empower businesses with innovative digital solutions. We craft seamless user experiences and provide reliable IT support tailored to your needs. By simplifying technology, we enable organizations to achieve growth and efficiency. Our focus is on creating long-term success in today's fast-changing digital world."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Empowering Businesses to Succeed in the Digital",
+          "text": [
+            "At ePhoenix, our mission is to empower businesses with innovative digital solutions. We craft seamless user experiences and provide reliable IT support tailored to your needs. By simplifying technology, we enable organizations to achieve growth and efficiency. Our focus is on creating long-term success in today's fast-changing digital world."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Our Vision",
+          "text": [
+            "Our vision is to be a trusted global partner in IT excellence. We transform ideas into scalable digital realities that fuel business growth. Through innovation and integrity, we deliver technology that creates impact. At ePhoenix, we aspire to build a smarter, more connected future."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Shaping the Future of Digital Innovation",
+          "text": [
+            "Our vision is to be a trusted global partner in IT excellence. We transform ideas into scalable digital realities that fuel business growth. Through innovation and integrity, we deliver technology that creates impact. At ePhoenix, we aspire to build a smarter, more connected future."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/about/mission_vision/mission.webp",
+          "alt": "Our Mission"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/about/mission_vision/vision.webp",
+          "alt": "Our Vision"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Types of Custom Software We Develop",
+          "text": [
+            "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s....."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Software Development",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "MVP Development Services",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Web Application Development",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Mobile Application Development",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Legacy System Modernization",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Custom Integration Solutions",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/showcase/showcase_banner.webp",
+      "alt": "Showcase Banner"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/icons/scalable-solutions.svg",
+      "alt": "Innovation First"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/icons/business-focused.svg",
+      "alt": "Client-Centric Approach"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/icons/security-protocols.svg",
+      "alt": "Reliability & Trust"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/icons/clean-code.svg",
+      "alt": "Excellence in Execution"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/icons/development-expertise.svg",
+      "alt": "Continuous Growth"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/icons/expert-team.svg",
+      "alt": "Integrity & Accountability"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/team/member_1.webp",
+      "alt": "Hardik Ramoliya"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/team/member_2.webp",
+      "alt": "Pinal Ramoliya"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/team/member_3.webp",
+      "alt": "Bharat Bhimani"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/team/member_4.webp",
+      "alt": "Dhvanil Pansuriya"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/about/mission_vision/mission.webp",
+      "alt": "Our Mission"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/about/mission_vision/vision.webp",
+      "alt": "Our Vision"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": [
+      "https://www.linkedin.com/in/bharat-bhimani-837348156/",
+      "https://www.linkedin.com/in/dhvanil-pansuriya",
+      "https://www.linkedin.com/in/pinal-kothiya-a6b61014a/",
+      "https://www.linkedin.com/in/rhardik/"
+    ]
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Us",
+          "item": "https://www.ephoenixsolutions.com/about"
+        }
+      ]
+    }
+  ]
+}

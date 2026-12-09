@@ -1,0 +1,1012 @@
+{
+  "path": "/services/data-visualization",
+  "url": "https://www.ephoenixsolutions.com/services/data-visualization",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Data Visualization Consulting Services",
+    "description": "In 2026, data visualization is about instant clarity under pressure, not just charts. We replace overwhelming dashboards with intelligent digital command centers that transform complex datasets into intuitive visual narratives. By eliminating information fog, ePhoenix empowers leaders to stop decoding and start acting with total confidence.",
+    "canonical": "https://www.ephoenixsolutions.com/services/data-visualization",
+    "robots": "index, follow",
+    "ogTitle": "Data Visualization Consulting Services",
+    "ogDescription": "In 2026, data visualization is about instant clarity under pressure, not just charts. We replace overwhelming dashboards with intelligent digital command centers that transform complex datasets into intuitive visual narratives. By eliminating information fog, ePhoenix empowers leaders to stop decoding and start acting with total confidence.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Data+Visualization+Consulting+Services&description=In+2026%2C+data+visualization+is+about+instant+clarity+under+pressure%2C+not+just+charts.+We+replace+overwhelming+dashboards+with+intelligent+digital+comm&category=Services"
+  },
+  "h1": "Data Visualization Consulting Services and Solutions for Real-Time Business Clarity",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Services",
+      "url": "https://www.ephoenixsolutions.com/services"
+    },
+    {
+      "name": "Data Visualization Consulting Services",
+      "url": "https://www.ephoenixsolutions.com/services/data-visualization"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you handle data pipelines?",
+      "answer": "Yes. We provide complete end-to-end data engineering, ensuring your data is properly cleaned, transformed, and moved from source to visualization."
+    },
+    {
+      "question": "Can you build dashboards?",
+      "answer": "Yes. We specialize in creating high-impact Power BI dashboards as well as custom visualization tools tailored to your unique business requirements."
+    },
+    {
+      "question": "Do you support real-time data?",
+      "answer": "Yes, we implement DirectQuery and streaming datasets to provide real-time visibility into your critical business KPIs and operations."
+    },
+    {
+      "question": "Is data secure?",
+      "answer": "Yes. We build compliance-ready systems that prioritize data governance, encryption, and secure access controls to keep your business intelligence safe."
+    },
+    {
+      "question": "Do you optimize costs?",
+      "answer": "Yes. We integrate FinOps and DataOps practices to ensure your data infrastructure is high-performing yet cost-efficient."
+    },
+    {
+      "question": "How do you handle 'Big Data' in Power BI?",
+      "answer": "We use Aggregations and Incremental Refresh to ensure lightning-fast performance even when analyzing billions of rows of data"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Data Visualization Consulting Services and Solutions for Real-Time Business Clarity",
+      "intro": [
+        "In 2026, data visualization is about instant clarity under pressure, not just charts. We replace overwhelming dashboards with intelligent digital command centers that transform complex datasets into intuitive visual narratives. By eliminating information fog, ePhoenix empowers leaders to stop decoding and start acting with total confidence."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "The Cognitive Overload Problem",
+      "intro": [
+        "Most organizations are data-rich but direction-poor. When every KPI competes for attention, insight gets buried under the noise of 40+ disconnected screens.",
+        "Because when you see clearly, you act confidently."
+      ],
+      "items": [
+        {
+          "title": "Dashboard Fatigue",
+          "text": [
+            "Visual clutter that obscures the big picture.",
+            "Complex toggles that make finding answers a chore.",
+            "Data silos that prevent a single version of truth."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Beyond Dashboards: Dynamic Storytelling",
+          "text": [
+            "An intelligent visualization tells a story. We design seamless experiences that move users through three strategic layers:",
+            "1. What happened?",
+            "High-level overview of current performance.",
+            "2. Why did it happen?",
+            "Deep-dive into the granular drivers and correlations.",
+            "3. What should we do next?",
+            "Prescriptive insights to drive confident action."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Real-Time Visualization",
+          "text": [
+            "In sectors like FinTech, logistics, and AI monitoring, delay equals risk. We ensure your live data feels alive."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "heading": "Our Data Visualization Capabilities",
+      "intro": [
+        "Digital command centers that transform overwhelming datasets into intuitive visual narratives."
+      ],
+      "items": [
+        {
+          "title": "Custom Executive Command Centers",
+          "text": [
+            "Tailored executive dashboards aligned with leadership priorities - not generic templates."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Geospatial & Mapping Intelligence",
+          "text": [
+            "Interactive maps and flow visualizations so complex global operations become visually manageable."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "AI-Integrated Visual Interfaces",
+          "text": [
+            "Systems where users can interact through natural language. And the interface dynamically generates the appropriate visual response."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Interactive & Public Infographics",
+          "text": [
+            "High-impact interactive visuals translating complexity into compelling narratives for external audiences."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Augmented Reality",
+          "text": [
+            "As IoT expands, data moves beyond flat screens. Data becomes embedded into the physical world."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "heading": "The Human-Centric Design Process",
+      "intro": [
+        "Structure precedes styling. We design interfaces that guide decision-making naturally."
+      ],
+      "items": [
+        {
+          "title": "Information-First Audit",
+          "text": [
+            "Before designing visuals, we eliminate visual clutter."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Cognitive Journey Mapping",
+          "text": [
+            "We prototype the user's path through the interface."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Engineering & Integration",
+          "text": [
+            "Each solution integrates seamlessly with your data stack."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Inclusive Design",
+          "text": [
+            "Data clarity should not depend on device or ability."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Collaborative Spaces",
+          "text": [
+            "Modern organizations operate across regions and time zones."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Who This Service Is For",
+          "text": [
+            "If your current dashboards feel overwhelming or disconnected, it's time to rethink your visual architecture."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Immediate Clarity",
+          "text": [
+            "You need immediate clarity on complex performance trends."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Live Visibility",
+          "text": [
+            "You require live visibility into distributed assets and workflows."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Real-Time Insight",
+          "text": [
+            "You want real-time insight into attribution models and customer journeys."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Engineering Precision Meets Design Discipline",
+          "text": [
+            "Effective visualization requires both technical accuracy and aesthetic discipline. Our experience building high-precision digital platforms reinforces our commitment to clarity and correctness.",
+            "When critical decisions rely on visual data, precision is everything."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Eliminate the Fog. See the Signal.",
+          "text": [
+            "Data is powerful. But only when it's understood. In 2026, visualization is not decoration. It is strategic infrastructure."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Transform Your Data into Vision",
+          "text": [
+            "Let's design a visualization ecosystem that turns complexity into clarity - and empowers your team to act with precision, every single day."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "heading": "What Our Clients Say",
+      "intro": [
+        "Hear directly from the teams who shipped with ePhoenix."
+      ],
+      "items": [
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "Previous"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "heading": "Data Visualization & Analytics FAQs",
+      "intro": [
+        "Discover how we turn complex datasets into clear, actionable, and secure visual insights."
+      ],
+      "items": [
+        {
+          "title": "Do you handle data pipelines?",
+          "text": [
+            "Yes. We provide complete end-to-end data engineering, ensuring your data is properly cleaned, transformed, and moved from source to visualization."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Can you build dashboards?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you support real-time data?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Is data secure?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Do you optimize costs?",
+          "text": [],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "How do you handle 'Big Data' in Power BI?",
+          "text": [],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "heading": null,
+      "intro": [],
+      "items": [
+        {
+          "title": "Let's Work Together",
+          "text": [
+            "Great! We're excited to hear from you and let's start something special together. call us for any inquiry."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "arrow"
+          },
+          "href": null
+        },
+        {
+          "title": "What Our Clients Say",
+          "text": [
+            "Hear directly from the teams who shipped with ePhoenix."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+            "alt": "Previous"
+          },
+          "href": null
+        },
+        {
+          "title": "Jon Doolen",
+          "text": [
+            "Doolen needed a robust learning platform that could handle thousands of concurrent learners. ePhoenix delivered exactly that - on time, within budget, and beautifully made.",
+            "Founder & CEO of Doolen Strategic Partners"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Ché Bowen",
+          "text": [
+            "ePhoenix played a pivotal role in helping us transform our vision into a scalable digital healthcare platform. Their technical expertise and collaborative approach enabled us to deliver reliable telemedicine services when our communities needed them most.",
+            "Chief Executive Officer of MDLink"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Bhimani Exports",
+          "text": [
+            "ePhoenix did not just build software - they rebuilt our entire thinking around product development. What we thought would take 6 months, they delivered in 10 weeks with zero rework. The platform migration they executed later was just as seamless - zero downtime and perfect team onboarding.",
+            "Founder & CEO of Bhimani Exports"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Poisedon Overseas LLP",
+          "text": [
+            "Our shipment tracking and logistics dashboard is now real-time. Execution was brilliant - what used to take hours of manual coordination now happens automatically. Working with ePhoenix truly felt like having an in-house team that never went home; they were in our Slack and standups every day.",
+            "Founder & CEO of Poisedon Overseas LLP"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Element Engineering",
+          "text": [
+            "We had tried three other agencies before ePhoenix. The difference? They communicate like engineers, not salespeople. Every sprint had real outcomes.",
+            "Head of Engineering of Element Engineering"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "HRF Incubation Centre",
+          "text": [
+            "Our automation suite eliminated 80% of manual QA effort within the first deployment cycle. The team writes code that actually scales.",
+            "Technology Lead of HRF Incubation Centre"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "P.B. Tractors",
+          "text": [
+            "ePhoenix built a dealer management portal that transformed how our dealerships track parts, inventory and service orders. Accuracy went up by 60% in the first month.",
+            "CEO of P.B. Tractors Pvt. Ltd."
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "The Bullion Jewellers",
+          "text": [
+            "From association apps for member management to niche marketplace platforms and real-time bullion rate tracking, ePhoenix has nailed the speed, reliability, and UX for all our ventures. Our users trust these products for their daily business, and the results have been flawless.",
+            "Secretary General & Founder of The Bullion Jewellers"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+            "alt": "Quote"
+          },
+          "href": null
+        },
+        {
+          "title": "Location",
+          "text": [
+            "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015"
+          ],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+            "alt": "Location"
+          },
+          "href": null
+        },
+        {
+          "title": "Contact Number",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+            "alt": "Phone"
+          },
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "title": "Email",
+          "text": [],
+          "image": {
+            "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+            "alt": "Email"
+          },
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+          "alt": "arrow"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+          "alt": "Quote"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+          "alt": "Jon Doolen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+          "alt": "Ché Bowen"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+          "alt": "Bhimani Exports"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+          "alt": "Poisedon Overseas LLP"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+          "alt": "Element Engineering"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+          "alt": "HRF Incubation Centre"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+          "alt": "P.B. Tractors"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+          "alt": "The Bullion Jewellers"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+          "alt": "Location"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+          "alt": "Phone"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+          "alt": "Email"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "+91 99242 74295",
+          "href": "tel:+91 99242 74295"
+        },
+        {
+          "label": "+91 87350 57419",
+          "href": "tel:+91 87350 57419"
+        },
+        {
+          "label": "getstarted@ephoenixsolutions.com",
+          "href": "mailto:getstarted@ephoenixsolutions.com"
+        },
+        {
+          "label": "hr@ephoenixsolutions.com",
+          "href": "mailto:hr@ephoenixsolutions.com"
+        }
+      ],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+      "alt": "arrow"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+      "alt": "Quote"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+      "alt": "Jon Doolen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+      "alt": "Ché Bowen"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+      "alt": "Bhimani Exports"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+      "alt": "Poisedon Overseas LLP"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+      "alt": "Element Engineering"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+      "alt": "HRF Incubation Centre"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+      "alt": "P.B. Tractors"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+      "alt": "The Bullion Jewellers"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+      "alt": "Location"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+      "alt": "Phone"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+      "alt": "Email"
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Data Visualization Consulting Services",
+      "description": "In 2026, data visualization is about instant clarity under pressure, not just charts. We replace overwhelming dashboards with intelligent digital command centers that transform complex datasets into intuitive visual narratives. By eliminating information fog, ePhoenix empowers leaders to stop decoding and start acting with total confidence.",
+      "url": "https://www.ephoenixsolutions.com/services/data-visualization",
+      "serviceType": "Staff Augmentation",
+      "provider": {
+        "@type": "Organization",
+        "name": "ePhoenix Solutions",
+        "url": "https://ephoenixsolutions.com"
+      },
+      "areaServed": [
+        "Worldwide",
+        "United States",
+        "United Kingdom",
+        "India",
+        "UAE"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Visualization Consulting Services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.ephoenixsolutions.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Visualization Consulting Services",
+          "item": "https://www.ephoenixsolutions.com/services/data-visualization"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you handle data pipelines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We provide complete end-to-end data engineering, ensuring your data is properly cleaned, transformed, and moved from source to visualization."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build dashboards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We specialize in creating high-impact Power BI dashboards as well as custom visualization tools tailored to your unique business requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support real-time data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we implement DirectQuery and streaming datasets to provide real-time visibility into your critical business KPIs and operations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is data secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We build compliance-ready systems that prioritize data governance, encryption, and secure access controls to keep your business intelligence safe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you optimize costs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We integrate FinOps and DataOps practices to ensure your data infrastructure is high-performing yet cost-efficient."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle 'Big Data' in Power BI? ",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use Aggregations and Incremental Refresh to ensure lightning-fast performance even when analyzing billions of rows of data"
+          }
+        }
+      ]
+    }
+  ]
+}

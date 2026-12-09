@@ -1,0 +1,702 @@
+/*
+  Layout variants of the existing blocks (each block's Design → Layout; packages/content
+  design.ts BLOCK_LAYOUTS). The first layout of each block is its original look and has no rules
+  here. Built from the theme's own parts: the 1px rules, the display serif, torn shards, plates
+  (--color-10) and the round arrow buttons.
+*/
+
+@layer sections {
+  /* ── Cards: carousel ────────────────────────────────────────────────── */
+  .hx-index .index__carousel {
+    --carousel-per-view: var(--index-cols, 3);
+    --carousel-gap: clamp(20px, 3vw, 48px);
+  }
+  .hx-index .index__carousel .index__cell {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: 12px;
+    padding-top: 22px;
+  }
+  .hx-index .index__carousel .index__cell > .m-rule {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  @media (max-width: 960px) {
+    .hx-index .index__carousel {
+      --carousel-per-view: 2;
+    }
+  }
+  @media (max-width: 600px) {
+    .hx-index .index__carousel {
+      --carousel-per-view: 1.15;
+    }
+  }
+
+  /* ── Cards: expand (the text behind the title, opened with the arrow) ── */
+  .hx-index[data-layout='expand'] .index__grid {
+    row-gap: 0;
+  }
+  .hx-index[data-layout='expand'] .index__cell {
+    padding-top: 0;
+    align-content: start;
+  }
+  .hx-index[data-layout='expand'] .index__cell:not(:has(.index__disclose)) {
+    padding-block: 22px;
+    border-top: 1px solid color-mix(in srgb, var(--color-2) 22%, transparent);
+  }
+  .hx-index[data-layout='expand'] .index__disclose:last-child {
+    border-bottom: 0;
+  }
+  .hx-index[data-layout='expand'] .index__summary {
+    display: grid;
+    gap: 8px;
+  }
+  .hx-index[data-layout='expand'] .index__more {
+    margin-top: 12px;
+  }
+
+  /* ── Cards: bento (the first cell large, cells on plates) ───────────── */
+  .hx-index[data-layout='bento'] .index__grid {
+    grid-auto-flow: row dense;
+    gap: 12px;
+  }
+  .hx-index[data-layout='bento'] .index__cell {
+    position: relative;
+    overflow: hidden;
+    align-content: end;
+    min-height: clamp(180px, 22vw, 260px);
+    padding: clamp(20px, 2.2vw, 32px);
+    background: var(--color-10);
+  }
+  .hx-index[data-layout='bento'] .index__cell > .m-rule {
+    display: none;
+  }
+  .hx-index[data-layout='bento'] .index__cell:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  .hx-index[data-layout='bento'] .index__cell:first-child .index__title {
+    font-size: clamp(24px, 2.2vw, 34px);
+  }
+  /* A cell with a photo: the photo fills it, the copy on a dark veil at its foot. */
+  .hx-index[data-layout='bento'] .index__cell[data-photo] {
+    color: #f0f0f0;
+    background: var(--color-5);
+  }
+  .hx-index[data-layout='bento'] .index__cell[data-photo] .index__photo {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    height: 100%;
+    margin: 0;
+    aspect-ratio: auto;
+  }
+  .hx-index[data-layout='bento'] .index__cell[data-photo]::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(to top, rgb(11 28 46 / 0.88), rgb(11 28 46 / 0.15) 70%);
+  }
+  .hx-index[data-layout='bento'] .index__cell[data-photo] > :not(.index__photo) {
+    position: relative;
+    z-index: 1;
+  }
+  .hx-index[data-layout='bento'] .index__cell[data-photo] :is(.index__num, .index__text) {
+    color: rgb(240 240 240 / 0.78);
+  }
+  @media (max-width: 600px) {
+    .hx-index[data-layout='bento'] .index__cell:first-child {
+      grid-column: auto;
+      grid-row: auto;
+    }
+  }
+
+  /* ── Process: columns ───────────────────────────────────────────────── */
+  .hx-steps[data-layout='columns'] .steps__list {
+    display: grid;
+    grid-template-columns: repeat(var(--steps-cols, 4), minmax(0, 1fr));
+    gap: 0 clamp(20px, 3vw, 44px);
+  }
+  .hx-steps[data-layout='columns'] .steps__row {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-content: start;
+    gap: 14px 16px;
+  }
+  .hx-steps[data-layout='columns'] .steps__glyph {
+    width: clamp(40px, 4vw, 64px);
+    align-self: center;
+  }
+  .hx-steps[data-layout='columns'] .steps__copy {
+    grid-column: 1 / -1;
+  }
+  @media (max-width: 960px) {
+    .hx-steps[data-layout='columns'] .steps__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 600px) {
+    .hx-steps[data-layout='columns'] .steps__list {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-steps[data-layout='columns'] .steps__glyph {
+      display: block;
+    }
+  }
+
+  /* ── Text and media: the image to the sheet's edge ──────────────────── */
+  @media (min-width: 761px) {
+    .hx-block[data-layout='bleed'] .notes__body--right {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+    .hx-block[data-layout='bleed'] .notes__body--right .notes__photo {
+      align-self: stretch;
+      min-height: 100%;
+      margin: -28px calc(-1 * var(--space-1)) -28px 0;
+      aspect-ratio: auto;
+    }
+  }
+
+  /* ── Testimonials: one quote at a time ──────────────────────────────── */
+  .hx-quotes {
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-quotes .quotes__slide {
+    display: grid;
+    gap: 28px;
+    margin: 0;
+    max-width: 56rem;
+  }
+  .hx-quotes .quotes__line {
+    margin: 0;
+    font-family: var(--font-1);
+    font-size: clamp(18px, 1.9vw, 28px);
+    font-weight: 320;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    text-wrap: pretty;
+  }
+  .quotes__by {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .quotes__by > span {
+    display: grid;
+    gap: 4px;
+  }
+  .quotes__face {
+    flex: none;
+    width: 64px;
+    height: 64px;
+  }
+  .quotes__face .voices__initials {
+    font-size: 20px;
+  }
+  .quotes__role {
+    color: var(--color-9);
+  }
+
+  /* ── Case studies and listings: carousels of cards ──────────────────── */
+  .hx-cases {
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-cases .cases__carousel,
+  .hx-list .rows__carousel {
+    --carousel-per-view: 3;
+    --carousel-gap: clamp(20px, 2.4vw, 36px);
+  }
+  .hx-cases .cases__card,
+  .hx-list .rows__card {
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    gap: 12px;
+    height: 100%;
+  }
+  .hx-cases .cases__photo,
+  .hx-list .rows__cardphoto {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 6px;
+  }
+  .hx-cases :is(.cases__when, .cases__copy),
+  .hx-list .rows__card :is(.rows__meta, .rows__text) {
+    color: var(--color-9);
+  }
+  .hx-cases .cases__copy {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+  }
+  .hx-cases .cases__card > .m-btn-2 {
+    margin-top: auto;
+  }
+  .hx-list .rows__card .rows__link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .hx-list .rows__cardglyph {
+    display: inline-block;
+    width: 30px;
+    height: 14px;
+    margin-left: 10px;
+    vertical-align: 0.08em;
+  }
+  @media (hover: hover) {
+    .hx-list .rows__card .rows__link:hover {
+      color: var(--color-7);
+    }
+  }
+  @media (max-width: 960px) {
+    .hx-cases .cases__carousel,
+    .hx-list .rows__carousel {
+      --carousel-per-view: 2;
+    }
+  }
+  @media (max-width: 600px) {
+    .hx-cases .cases__carousel,
+    .hx-list .rows__carousel {
+      --carousel-per-view: 1.15;
+    }
+  }
+
+  /* ── Logo wall: captioned plates ────────────────────────────────────── */
+  .hx-clientgrid[data-captioned] .clientgrid__plate {
+    aspect-ratio: 3 / 2;
+    align-content: center;
+    gap: 12px;
+    border: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent);
+  }
+  .hx-clientgrid[data-captioned] .clientgrid__plate a {
+    height: auto;
+    gap: 12px;
+  }
+  .hx-clientgrid .clientgrid__name {
+    color: var(--color-9);
+    text-align: center;
+  }
+
+  /* ── Call to action: band, media and aside ──────────────────────────── */
+  .hx-cta {
+    display: grid;
+    gap: 20px clamp(24px, 4vw, 64px);
+    align-items: center;
+    padding: clamp(32px, 6svh, 56px) var(--space-1);
+  }
+  .hx-cta .cta__title {
+    margin: 0;
+    max-width: var(--title-measure);
+    font-family: var(--font-1);
+    font-size: var(--text-feature);
+    font-weight: 320;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    font-variation-settings: 'opsz' 60;
+    text-wrap: balance;
+  }
+  .hx-cta .cta__copy {
+    display: grid;
+    gap: 12px;
+  }
+  .hx-cta .cta__text {
+    max-width: 38rem;
+    color: var(--color-9);
+  }
+  .hx-cta .cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .hx-cta[data-layout='band'] {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .hx-cta[data-layout='media'] {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-rows: auto auto;
+    padding-block: clamp(40px, 8svh, 72px);
+  }
+  .hx-cta[data-layout='media'] .cta__photo {
+    grid-row: span 2;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .hx-cta[data-layout='media'] .cta__copy {
+    align-self: end;
+  }
+  .hx-cta[data-layout='media'] .cta__actions {
+    align-self: start;
+  }
+  .hx-cta[data-layout='media']:not([data-image]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* The aside tile: a navy card (the dark tone's palette swap) beside the section. */
+  .hx-cta[data-layout='aside'] {
+    --color-1: var(--color-5);
+    --color-2: #f0f0f0;
+    --color-9: rgb(240 240 240 / 0.72);
+    --color-7: var(--color-4);
+    align-items: start;
+    background: var(--color-5);
+    color: var(--color-2);
+  }
+  .hx-cta[data-layout='aside'] .cta__title {
+    font-size: clamp(20px, 1.6vw, 24px);
+  }
+  .hx-cta[data-layout='aside'] .cta__photo {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  @media (max-width: 760px) {
+    .hx-cta[data-layout='band'],
+    .hx-cta[data-layout='media'] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-cta[data-layout='media'] .cta__photo {
+      grid-row: auto;
+    }
+  }
+
+  /* ── A section and the call to action beside it ─────────────────────── */
+  .hx-pair {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+    align-items: stretch;
+  }
+  /* The tile stays in view beside a tall section. */
+  .hx-pair > :last-child {
+    position: sticky;
+    top: calc(var(--nav-bar) + 20px);
+    align-self: start;
+    margin: var(--sec-top) var(--space-1) var(--sec-bottom) 0;
+  }
+  .hx-pair > .hx-cta,
+  .hx-pair > .hx-block > .hx-cta {
+    padding: clamp(24px, 2.6vw, 36px);
+  }
+  /* Step columns beside a tile: two to a row. */
+  .hx-pair .hx-steps[data-layout='columns'] .steps__list {
+    grid-template-columns: repeat(min(var(--steps-cols, 4), 2), minmax(0, 1fr));
+  }
+  @media (max-width: 960px) {
+    .hx-pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-pair > :last-child {
+      position: static;
+      margin: 0 var(--space-1) var(--sec-bottom);
+    }
+  }
+
+  /*
+    ── Insights: articles two by two (collection_grid, cards) ──────────
+    Plates with the cover in its own colours over the tags, the title, the excerpt and a byline;
+    the title link stretches over the whole plate. One column on phones.
+  */
+  .hx-postcards .postcards__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 28px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-postcards .postcards__card {
+    position: relative;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    background: var(--color-10);
+    transition: translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .hx-postcards .postcards__cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .hx-postcards .postcards__body {
+    display: grid;
+    align-content: start;
+    gap: 12px;
+    padding: clamp(20px, 2.4vw, 32px);
+  }
+  .hx-postcards .postcards__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-postcards .postcards__tags li {
+    padding: 0.35em 0.8em 0.3em;
+    border: 1px solid color-mix(in srgb, var(--color-2) 22%, transparent);
+    border-radius: var(--radius-1);
+    color: var(--color-9);
+  }
+  .hx-postcards .postcards__link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .hx-postcards .postcards__link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .hx-postcards .postcards__link:focus-visible {
+    outline: none;
+  }
+  .hx-postcards .postcards__card:has(.postcards__link:focus-visible) {
+    outline: 2px solid var(--color-7);
+    outline-offset: 3px;
+  }
+  .hx-postcards .postcards__glyph {
+    display: inline-block;
+    width: 30px;
+    height: 14px;
+    margin-left: 10px;
+    vertical-align: 0.08em;
+  }
+  .hx-postcards .postcards__excerpt {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    color: var(--color-9);
+  }
+  .hx-postcards .postcards__by {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 6px 0 0;
+    color: var(--color-9);
+  }
+  .hx-postcards .postcards__by > span {
+    display: grid;
+    gap: 2px;
+  }
+  .hx-postcards .postcards__author {
+    color: var(--color-2);
+  }
+  .hx-postcards .postcards__face {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  .hx-postcards .postcards__face .m-shard__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hx-postcards .postcards__all {
+    margin: clamp(24px, 4svh, 40px) 0 0;
+  }
+  @media (hover: hover) {
+    .hx-postcards .postcards__card:hover {
+      translate: 0 -4px;
+    }
+    .hx-postcards .postcards__card:hover .postcards__title {
+      color: var(--color-7);
+    }
+  }
+  @media (max-width: 760px) {
+    .hx-postcards .postcards__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-postcards .postcards__card {
+      transition: none;
+    }
+  }
+
+  /*
+    ── Gallery: industries or services as tall cards (collection_grid, gallery) ──
+    Tall cards side by side in the carousel, hairlines between them: the icon (or number) on a
+    tinted square at the top, the name and a line at the bottom. On hover or keyboard focus the
+    photo fades in under a dark wash and the copy turns light; touch screens always show the
+    photo, dimmed. The name's link stretches over the card.
+  */
+  .hx-gallery .gallery__carousel {
+    --carousel-per-view: 4.3;
+    --carousel-gap: 0px;
+  }
+  .hx-gallery .gallery__card {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 24px;
+    height: 100%;
+    min-height: clamp(340px, 46svh, 460px);
+    padding: clamp(20px, 2vw, 28px);
+    border-left: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent);
+    overflow: hidden;
+    color: var(--color-2);
+  }
+  .hx-gallery .carousel__slide:last-child .gallery__card {
+    border-right: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent);
+  }
+  .hx-gallery .gallery__photo {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.45s ease;
+  }
+  .hx-gallery .gallery__photo::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(to top, rgb(8 14 30 / 0.88), rgb(8 14 30 / 0.35) 70%);
+  }
+  .hx-gallery .gallery__mark {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    background: color-mix(in srgb, var(--color-7) 12%, transparent);
+  }
+  .hx-gallery .gallery__icon {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+  }
+  .hx-gallery .gallery__num {
+    color: var(--color-7);
+    font-weight: 600;
+  }
+  .hx-gallery .gallery__copy {
+    display: grid;
+    align-content: end;
+    gap: 10px;
+  }
+  .hx-gallery .gallery__name {
+    margin: 0;
+  }
+  .hx-gallery .gallery__link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .hx-gallery .gallery__link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+  }
+  .hx-gallery .gallery__link:focus-visible {
+    outline: none;
+  }
+  .hx-gallery .gallery__card:has(.gallery__link:focus-visible) {
+    outline: 2px solid var(--color-7);
+    outline-offset: -2px;
+  }
+  .hx-gallery .gallery__text {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    color: var(--color-9);
+  }
+  .hx-gallery .gallery__cue {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    opacity: 0;
+    translate: 0 6px;
+    transition:
+      opacity 0.35s ease,
+      translate 0.35s ease;
+  }
+  .hx-gallery .gallery__arrow {
+    width: 26px;
+    height: 12px;
+  }
+  /* Open: the photo, the light copy and the cue. */
+  .hx-gallery .gallery__card[data-photo]:is(:hover, :focus-within) {
+    color: #fff;
+  }
+  .hx-gallery .gallery__card[data-photo]:is(:hover, :focus-within) .gallery__photo {
+    opacity: 1;
+  }
+  .hx-gallery .gallery__card[data-photo]:is(:hover, :focus-within) .gallery__text {
+    color: rgb(255 255 255 / 0.82);
+  }
+  .hx-gallery .gallery__card:is(:hover, :focus-within) .gallery__cue {
+    opacity: 1;
+    translate: 0 0;
+  }
+  .hx-gallery .gallery__card[data-photo]:is(:hover, :focus-within) .gallery__mark {
+    background: rgb(255 255 255 / 0.9);
+  }
+  /* Touch screens cannot hover: the photo is always there, dimmed, with the cue. */
+  @media (hover: none) {
+    .hx-gallery .gallery__card[data-photo] {
+      color: #fff;
+    }
+    .hx-gallery .gallery__card[data-photo] .gallery__photo {
+      opacity: 1;
+    }
+    .hx-gallery .gallery__card[data-photo] .gallery__text {
+      color: rgb(255 255 255 / 0.82);
+    }
+    .hx-gallery .gallery__card[data-photo] .gallery__mark {
+      background: rgb(255 255 255 / 0.9);
+    }
+    .hx-gallery .gallery__cue {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
+  @media (max-width: 1100px) {
+    .hx-gallery .gallery__carousel {
+      --carousel-per-view: 3.2;
+    }
+  }
+  @media (max-width: 760px) {
+    .hx-gallery .gallery__carousel {
+      --carousel-per-view: 1.4;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-gallery :is(.gallery__photo, .gallery__cue) {
+      transition: none;
+    }
+  }
+
+  /* ── Lead form: a client's quote beside it ──────────────────────────── */
+  .hx-contact .contact__side {
+    display: grid;
+    gap: clamp(28px, 5svh, 48px);
+    align-content: start;
+  }
+  .hx-contact .contact__quote {
+    display: grid;
+    gap: 20px;
+    margin: 0;
+    padding: clamp(22px, 2.6vw, 36px);
+    background: var(--color-10);
+  }
+  .hx-contact .contact__quote blockquote {
+    margin: 0;
+  }
+  /* Two or more quotes take turns: one plate at a time, the controls under it. */
+  .hx-contact .contact__quotes {
+    --carousel-per-view: 1;
+    --carousel-gap: 16px;
+    min-width: 0;
+  }
+  .hx-contact .contact__quotes .contact__quote {
+    height: 100%;
+    align-content: space-between;
+  }
+}

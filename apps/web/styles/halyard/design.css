@@ -1,0 +1,77 @@
+/*
+  Section design options an editor chooses (packages/content design.ts; components/blocks/design.ts,
+  sheets.ts). Null keeps a section as designed, with no wrapper, so these rules only apply when an
+  option is set. They sit in the last layer, so they win over a scene's own spacing.
+
+    tone     light / tint: the two sheet tones; dark: a navy sheet with light type
+    spacing  compact / normal / roomy: the space above and below the section
+    head     split: heading left, intro right (the shared section head); stacked: one column
+    navLabel the section's anchor (#id) for the page's jump-nav
+*/
+
+@layer choices {
+  /* ── Anchors: land below the fixed bar ──────────────────────────────── */
+  .hx-block[id] {
+    scroll-margin-top: var(--nav-clear);
+  }
+
+  /* ── Spacing ────────────────────────────────────────────────────────── */
+  .hx-block[data-spacing='compact'] {
+    --head-gap: clamp(20px, 4svh, 32px);
+  }
+  .hx-block[data-spacing='compact'] > section {
+    padding-block: clamp(28px, 5svh, 48px) clamp(24px, 4svh, 40px);
+  }
+  .hx-block[data-spacing='normal'] > section {
+    padding-block: var(--sec-top) var(--sec-bottom);
+  }
+  .hx-block[data-spacing='roomy'] > section {
+    padding-block: clamp(74px, 16svh, 120px) clamp(64px, 14svh, 112px);
+  }
+  /* Notes and quotes in a row still join when either is wrapped. */
+  :is(.hx-block:has(> .hx-notes), .hx-notes) + .hx-block > .hx-notes,
+  .hx-block:has(> .hx-notes) + .hx-notes,
+  :is(.hx-block:has(> .hx-quote), .hx-quote) + .hx-block > .hx-quote,
+  .hx-block:has(> .hx-quote) + .hx-quote {
+    padding-top: 0;
+  }
+
+  /* ── Heading layout ─────────────────────────────────────────────────── */
+  .hx-block[data-head='stacked'] .hx-head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .hx-block[data-head='stacked'] .hx-head__lead {
+    max-width: 46rem;
+  }
+
+  /* ── Dark tone: a navy sheet; the palette's ink roles turn light ────── */
+  /*
+    Halyard's scenes colour their text, rules and buttons from palette roles (tokens.css), so the
+    dark sheet swaps those roles rather than restyling each scene: ink (2) becomes the light grey,
+    the ground (1) navy, secondary text (9) a soft light, plates (10) a lifted navy, and the deep
+    blue used for hovers and pills (7) the sky blue, which reads on navy.
+  */
+  .hx-sheet[data-tone='dark'] {
+    --sheet-bg: var(--color-5);
+    --color-1: var(--color-5);
+    --color-2: #f0f0f0;
+    --color-9: rgb(240 240 240 / 0.72);
+    --color-10: color-mix(in srgb, #fff 7%, var(--color-5));
+    --color-7: var(--color-4);
+    --shadow-1: 0 40px 70px -40px rgb(0 0 0 / 0.6);
+    color: var(--color-2);
+  }
+  .hx-sheet[data-tone='dark'] a:not(.m-btn, .m-btn-2) {
+    text-decoration-color: rgb(240 240 240 / 0.45);
+  }
+  /* Logos are multiplied onto their plates: on navy the plates stay paper. */
+  .hx-sheet[data-tone='dark'] :is(.clientgrid__plate, .clients__track) {
+    --color-10: #f8f9fa;
+    color: #1b1d21;
+  }
+  .hx-sheet[data-tone='dark'] ::selection {
+    background: var(--color-4);
+    color: var(--color-5);
+  }
+}

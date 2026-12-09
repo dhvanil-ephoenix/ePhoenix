@@ -1,0 +1,31 @@
+{
+  "name": "@ephoenix/content",
+  "version": "0.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./fields": "./src/fields.ts",
+    "./registry": "./src/registry.ts",
+    "./blocks": "./src/blocks.ts",
+    "./richtext": "./src/richtext.ts",
+    "./live-preview": "./src/live-preview.ts",
+    "./guide": "./src/guide/index.ts"
+  },
+  "scripts": {
+    "lint": "oxlint -c ../../.oxlintrc.json .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@ephoenix/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  }
+}

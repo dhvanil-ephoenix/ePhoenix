@@ -1,0 +1,324 @@
+{
+  "path": "/case-studies",
+  "url": "https://www.ephoenixsolutions.com/case-studies",
+  "fetchedAt": "2026-11-11T07:21:52.050Z",
+  "meta": {
+    "title": "Digital Marketing Case Studies | ePhoenix Solutions",
+    "description": "Review real-world case studies demonstrating how ePhoenix Solutions delivers AI development, digital marketing, and cloud solutions that drive measurable business outcomes and growth.",
+    "canonical": "https://www.ephoenixsolutions.com/case-studies",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "ogTitle": "Digital Marketing Case Studies | ePhoenix Solutions",
+    "ogDescription": "Explore our portfolio of successful projects and client success stories.",
+    "ogImage": "https://www.ephoenixsolutions.com/api/og/service?title=Our+Case+Studies&description=Portfolio+of+Success+Stories+-+Discover+how+we%27ve+helped+businesses+achieve+their+goals&category=Case+Study"
+  },
+  "h1": "Proven Cloud, AI & Digital Transformation Case Studies",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.ephoenixsolutions.com"
+    },
+    {
+      "name": "Case Studies",
+      "url": "https://www.ephoenixsolutions.com/case-studies"
+    }
+  ],
+  "faqs": [],
+  "sections": [
+    {
+      "index": 0,
+      "id": null,
+      "heading": "Proven Cloud, AI & Digital Transformation Case Studies",
+      "intro": [
+        "Explore our portfolio of successful projects and discover how we've helped businesses achieve their goals."
+      ],
+      "items": [],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+          "alt": "Top Left Decoration"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+          "alt": "Bottom Right Decoration"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "heading": "Our Work Speaks for Itself",
+      "intro": [
+        "Explore the services that drive results for our clients."
+      ],
+      "items": [
+        {
+          "title": "Connected Digital Therapy Platform",
+          "text": [
+            "Connected digital therapy platform by ePhoenix Solutions enables secure, scalable patient engagement and care delivery. Connect with experts to develop reliable healthcare systems."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Digital Therapeutics",
+          "text": [
+            "Connected digital therapy platform by ePhoenix Solutions enables secure, scalable patient engagement and care delivery. Connect with experts to develop reliable healthcare systems."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Digital Video Training Platform",
+          "text": [
+            "Digital video training platform by ePhoenix Solutions improved engagement and enabled scalable content delivery for distributed teams. Connect with experts to build reliable solutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Workforce Development",
+          "text": [
+            "Digital video training platform by ePhoenix Solutions improved engagement and enabled scalable content delivery for distributed teams. Connect with experts to build reliable solutions."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Law Firm SEO & Organic Lead Generation",
+          "text": [
+            "Law firm SEO case study by ePhoenix Solutions delivering 750K+ impressions, 6,000+ clicks, and 30–40 qualified leads per month. Connect with experts to achieve similar results."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "SEO Services",
+          "text": [
+            "Law firm SEO case study by ePhoenix Solutions delivering 750K+ impressions, 6,000+ clicks, and 30–40 qualified leads per month. Connect with experts to achieve similar results."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "MDLink - Bringing Affordable",
+          "text": [
+            "Telemedicine platform by ePhoenix Solutions achieved 70% faster scheduling, 50% adoption growth, and 99.9% uptime. Connect with experts to build scalable healthcare systems."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Digital Healthcare to the Caribbean",
+          "text": [
+            "Telemedicine platform by ePhoenix Solutions achieved 70% faster scheduling, 50% adoption growth, and 99.9% uptime. Connect with experts to build scalable healthcare systems."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Mortgage Lead Generation",
+          "text": [
+            "Mortgage lead generation case study by ePhoenix Solutions delivering 438 qualified leads at under $10 CPL with a 20.43% conversion rate. Connect with experts to achieve similar results."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Performance Marketing",
+          "text": [
+            "Mortgage lead generation case study by ePhoenix Solutions delivering 438 qualified leads at under $10 CPL with a 20.43% conversion rate. Connect with experts to achieve similar results."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "P&B Tractors - ERP",
+          "text": [
+            "Digital transformation case study by ePhoenix Solutions featuring a high-performance B2B catalog and bespoke ERP admin panel for P&B Tractors."
+          ],
+          "image": null,
+          "href": null
+        },
+        {
+          "title": "Digital Transformation",
+          "text": [
+            "Digital transformation case study by ePhoenix Solutions featuring a high-performance B2B catalog and bespoke ERP admin panel for P&B Tractors."
+          ],
+          "image": null,
+          "href": null
+        }
+      ],
+      "lists": [],
+      "images": [
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/connected_digital_therapy_platform/mockup_3.webp",
+          "alt": "Connected Digital Therapy Platform"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_1.webp",
+          "alt": "Digital Video Training Platform"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/law_firm_seo/screenshot-1.webp",
+          "alt": "Law Firm SEO & Organic Lead Generation"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/screenshot_1.webp",
+          "alt": "MDLink - Bringing Affordable"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/mortgage_lead_gen/screenshot_1.webp",
+          "alt": "Mortgage Lead Generation"
+        },
+        {
+          "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_1.webp",
+          "alt": "P&B Tractors - ERP"
+        }
+      ],
+      "ctas": [],
+      "stats": []
+    }
+  ],
+  "images": [
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+      "alt": "Top Left Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+      "alt": "Bottom Right Decoration"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/connected_digital_therapy_platform/mockup_3.webp",
+      "alt": "Connected Digital Therapy Platform"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_1.webp",
+      "alt": "Digital Video Training Platform"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/law_firm_seo/screenshot-1.webp",
+      "alt": "Law Firm SEO & Organic Lead Generation"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/screenshot_1.webp",
+      "alt": "MDLink - Bringing Affordable"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/mortgage_lead_gen/screenshot_1.webp",
+      "alt": "Mortgage Lead Generation"
+    },
+    {
+      "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_1.webp",
+      "alt": "P&B Tractors - ERP"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors"
+    ],
+    "external": []
+  },
+  "article": [],
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "logo": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "description": "Digital innovation and AI-powered development solutions provider specializing in MVP development, web and mobile applications, cloud solutions, and AI engineering services.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99242-74295",
+        "email": "getstarted@ephoenixsolutions.com",
+        "contactType": "Customer Service",
+        "areaServed": [
+          "IN",
+          "US",
+          "GB",
+          "AE"
+        ],
+        "availableLanguage": [
+          "English"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/ephoenix-technologies",
+        "https://twitter.com/ephoenix",
+        "https://facebook.com/ephoenix",
+        "https://instagram.com/ephoenixtechnologies"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "ePhoenix Solutions",
+      "url": "https://www.ephoenixsolutions.com",
+      "description": "Transform your business with AI-powered development, cloud solutions, and digital innovation",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ephoenixsolutions.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "ePhoenix Solutions",
+      "description": "Digital innovation and AI-powered development solutions",
+      "image": [
+        "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp"
+      ],
+      "@id": "https://www.ephoenixsolutions.com",
+      "url": "https://www.ephoenixsolutions.com",
+      "telephone": "+91-99242-74295",
+      "email": "getstarted@ephoenixsolutions.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-704, Titanium Heights, Corporate Rd, opp. Vodafone House, Prahlad Nagar, Ahmedabad, Gujarat 380015",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "postalCode": "380015",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ephoenixsolutions.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://www.ephoenixsolutions.com/case-studies"
+        }
+      ]
+    }
+  ]
+}

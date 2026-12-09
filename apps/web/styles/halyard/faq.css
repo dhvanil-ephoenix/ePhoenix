@@ -1,0 +1,95 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the faq section. #faq is .hx-faq; svh gaps are clamped. */
+
+@layer sections {
+  .hx-faq {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: 5vw;
+    padding: clamp(74px, 16svh, 120px) var(--space-1) clamp(74px, 16svh, 120px);
+  }
+  .hx-faq .faq__head {
+    align-self: start;
+    display: grid;
+    gap: 30px;
+  }
+  .hx-faq .faq__list {
+    display: grid;
+  }
+  .hx-faq .faq__item {
+    position: relative;
+  }
+  .hx-faq .faq__item .m-rule {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .hx-faq .faq__q {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 26px 0;
+    cursor: pointer;
+    list-style: none;
+  }
+  .hx-faq .faq__q::-webkit-details-marker {
+    display: none;
+  }
+  .hx-faq .faq__icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--color-2);
+    border-radius: var(--radius-1);
+  }
+  .hx-faq .faq__icon svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    transform: rotate(90deg);
+    transition: transform 0.5s cubic-bezier(0.7, 0, 0.2, 1);
+  }
+  .hx-faq details[open] .faq__icon svg {
+    transform: rotate(-90deg);
+  }
+  /* ePhoenix: the hover turn is for a closed question; an open one keeps pointing up (close). */
+  @media (hover: hover) {
+    .hx-faq details:not([open]) > .faq__q:hover .faq__icon svg {
+      transform: rotate(0deg);
+    }
+  }
+  .hx-faq .faq__a {
+    max-width: 40rem;
+    padding: 0 0 30px;
+  }
+  .hx-faq .faq__bit {
+    position: absolute;
+    pointer-events: none;
+  }
+  .hx-faq .faq__bit:nth-of-type(1) {
+    width: 92px;
+    height: 72px;
+    left: 9%;
+    bottom: 18%;
+  }
+  .hx-faq .faq__bit:nth-of-type(2) {
+    width: 54px;
+    height: 44px;
+    left: 24%;
+    bottom: 34%;
+  }
+  @media (max-width: 860px) {
+    .hx-faq {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-faq .faq__bit {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,463 @@
+/*
+  The photo-panels hero (components/halyard/hero-panels.tsx, panels-row.tsx): the first screen as
+  a row of photo panels on the page's light ground. The open panel takes the free width and shows its
+  photo, headline, line and button over a navy shade, with a line that fills as its time runs;
+  the closed ones are narrow photo strips, dimmed, their label read sideways over a round +. On
+  narrow screens the strips are bars stacked above and below the open panel. The light text keeps
+  at least 4.5:1 on the shade.
+*/
+@layer sections {
+  /*
+    ePhoenix: the panels sit on the page's light ground, as the sheets below do, under the header
+    in its dark ink. They start right under the header's bar (--nav-bar, nav.css), so the space
+    above the bar's logo and links matches the space below them. The text stays light: all of it
+    is on the panels' photos.
+  */
+  .hx-panels {
+    --panels-strip: clamp(72px, 7vw, 104px);
+    --panels-bar: 56px;
+    /* Room over an open panel's words for its label: the row's height adds it to theirs. */
+    --panels-head: 28px;
+    --panels-gap: 6px;
+    /* How a panel opens and closes, and everything that travels with its edges. */
+    --panels-move: 0.75s cubic-bezier(0.2, 0.7, 0.1, 1);
+    position: relative;
+    padding: var(--nav-bar) 10px 10px;
+    background: var(--color-1);
+    color: var(--color-1);
+  }
+  /* The screen under the bar, and never less than the tallest panel's words need. */
+  .hx-panels .panels {
+    position: relative;
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    height: max(
+      560px,
+      calc(100svh - var(--nav-bar) - 10px),
+      calc(var(--panels-fit, 0px) + var(--panels-head))
+    );
+  }
+  /*
+    No panel is ever resized or moved, so the panels taking turns is never a layout shift (Core
+    Web Vitals): every panel covers the whole row, and what shows of it is a window cut out with
+    clip-path, which slides as one panel opens and the other closes. What sits on a panel (photo,
+    label, words, buttons) follows its window with transforms. The row is the container its
+    sizes are measured against (cqw, cqh).
+  */
+  .hx-panels .panels__row {
+    position: relative;
+    min-height: 0;
+    container-type: size;
+  }
+  /*
+    Every panel, open or closed, has the sheets' cut corners (pages.css .hx-sheet): no rounding,
+    each corner cut on a diagonal. The cut is in pixels, so it keeps its size while a panel
+    widens or narrows.
+
+    The window, from the open panel (--panels-active, on the row's root) and this panel's place
+    (--panel-index): the strips before the open one at the start, the open one taking the free
+    width, the strips after it at the end. The panels' order in the row never changes.
+  */
+  .hx-panels .panels__panel {
+    --panel-cut: 22px;
+    /* 1 or 0: this panel comes after the open one, comes before it, is the open one. */
+    --panel-after: clamp(0, var(--panel-index, 0) - var(--panels-active, 0), 1);
+    --panel-before: clamp(0, var(--panels-active, 0) - var(--panel-index, 0), 1);
+    --panel-open: calc(1 - var(--panel-after) - var(--panel-before));
+    /* How much more room the open panel has than a strip. */
+    --panel-grow: calc(
+      100cqw - var(--panels-count, 1) * var(--panels-strip) - (var(--panels-count, 1) - 1) *
+        var(--panels-gap)
+    );
+    /* The window's edges: x0, x1 across, y0, y1 down. */
+    --panel-x0: calc(
+      var(--panel-index, 0) * (var(--panels-strip) + var(--panels-gap)) + var(--panel-after) *
+        var(--panel-grow)
+    );
+    --panel-x1: calc(var(--panel-x0) + var(--panels-strip) + var(--panel-open) * var(--panel-grow));
+    --panel-y0: 0px;
+    --panel-y1: 100cqh;
+    /* The photo and its shade: the open panel's size, kept centred in the window. */
+    --panel-photo-w: calc(var(--panels-strip) + var(--panel-grow));
+    --panel-photo-h: 100cqh;
+    --panel-photo-at: translate(
+      calc((var(--panel-x0) + var(--panel-x1) - var(--panel-photo-w)) / 2),
+      0px
+    );
+    position: absolute;
+    inset: 0;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--color-5);
+    clip-path: polygon(
+      calc(var(--panel-x0) + var(--panel-cut)) var(--panel-y0),
+      calc(var(--panel-x1) - var(--panel-cut)) var(--panel-y0),
+      var(--panel-x1) calc(var(--panel-y0) + var(--panel-cut)),
+      var(--panel-x1) calc(var(--panel-y1) - var(--panel-cut)),
+      calc(var(--panel-x1) - var(--panel-cut)) var(--panel-y1),
+      calc(var(--panel-x0) + var(--panel-cut)) var(--panel-y1),
+      var(--panel-x0) calc(var(--panel-y1) - var(--panel-cut)),
+      var(--panel-x0) calc(var(--panel-y0) + var(--panel-cut))
+    );
+    transition: clip-path var(--panels-move);
+  }
+
+  /* The photo, its paper grain and the shade over it. */
+  .hx-panels .panels__photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -2;
+    width: var(--panel-photo-w);
+    height: var(--panel-photo-h);
+    transform: var(--panel-photo-at);
+    transition: transform var(--panels-move);
+  }
+  .hx-panels .panels__img {
+    object-fit: cover;
+    object-position: var(--panel-focal, 50% 50%);
+  }
+  .hx-panels .panels__photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--color-4);
+    opacity: 0.3;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14 0 0 0 -8.6'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)'/%3E%3C/svg%3E")
+      0 0 / 260px 260px repeat;
+    pointer-events: none;
+  }
+  .hx-panels .panels__shade {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: var(--panel-photo-w);
+    height: var(--panel-photo-h);
+    background: rgb(11 28 46 / 0.62);
+    transform: var(--panel-photo-at);
+    transition:
+      transform var(--panels-move),
+      background-color 0.5s ease;
+  }
+  .hx-panels .panels__panel[data-open] .panels__shade {
+    background:
+      linear-gradient(0deg, rgb(11 28 46 / 0.92) 0, rgb(11 28 46 / 0.6) 42%, rgb(11 28 46 / 0) 72%),
+      linear-gradient(90deg, rgb(11 28 46 / 0.55) 0, rgb(11 28 46 / 0) 60%);
+  }
+
+  /*
+    The strip's button: a strip's size at the window's start (the whole closed panel), its label
+    read sideways over a round +. It keeps that size and place when its panel opens, and fades.
+  */
+  .hx-panels .panels__toggle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: var(--panels-strip);
+    height: 100%;
+    transform: translate(var(--panel-x0), var(--panel-y0));
+    transition: transform var(--panels-move);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  .hx-panels .panels__toggle:focus-visible {
+    outline: 2px solid var(--color-4);
+    outline-offset: -4px;
+  }
+  .hx-panels :is(.panels__label, .panels__eyebrow) {
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .hx-panels .panels__label {
+    writing-mode: vertical-rl;
+    rotate: 180deg;
+  }
+  .hx-panels :is(.panels__label, .panels__plus) {
+    transition: opacity 0.3s ease 0.2s;
+  }
+  .hx-panels .panels__plus {
+    position: relative;
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgb(240 240 240 / 0.6);
+    border-radius: 50%;
+    transition:
+      opacity 0.3s ease 0.2s,
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+  .hx-panels .panels__plus::before,
+  .hx-panels .panels__plus::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 1.5px;
+    background: currentColor;
+    translate: -50% -50%;
+  }
+  .hx-panels .panels__plus::after {
+    rotate: 90deg;
+  }
+  @media (hover: hover) {
+    .hx-panels .panels__panel:not([data-open]):hover .panels__plus {
+      background: var(--color-1);
+      color: var(--color-5);
+    }
+    .hx-panels .panels__panel:not([data-open]):hover .panels__shade {
+      background: rgb(11 28 46 / 0.45);
+    }
+  }
+  /*
+    Open: the strip's label and + fade, and the label shows over the photo's top left as the
+    panel's eyebrow (a copy for the eye, panels-row.tsx), so nothing changes size or place.
+  */
+  .hx-panels .panels__panel[data-open] .panels__toggle {
+    cursor: default;
+  }
+  .hx-panels .panels__panel[data-open] :is(.panels__label, .panels__plus) {
+    opacity: 0;
+    transition-delay: 0s;
+  }
+  .hx-panels .panels__eyebrow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    padding: clamp(24px, 3.4vw, 48px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translate(var(--panel-x0), var(--panel-y0));
+    transition:
+      transform var(--panels-move),
+      opacity 0.2s ease,
+      visibility 0s linear 0.2s;
+  }
+  .hx-panels .panels__panel[data-open] .panels__eyebrow {
+    opacity: 1;
+    visibility: visible;
+    transition:
+      transform var(--panels-move),
+      opacity 0.5s ease 0.35s,
+      visibility 0s linear 0s;
+  }
+
+  /*
+    The open panel's words, at a set width so they do not reflow while the panel widens, at the
+    window's bottom left; they come in once it has, and go at once when it closes.
+  */
+  .hx-panels .panels__content {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transform: translate(var(--panel-x0), calc(var(--panel-y1) - 100cqh));
+    z-index: 2;
+    display: grid;
+    gap: clamp(14px, 2.6svh, 24px);
+    width: min(60rem, 62vw);
+    padding: clamp(24px, 3.4vw, 48px);
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 16px;
+    transition:
+      transform var(--panels-move),
+      opacity 0.2s ease,
+      translate 0.2s ease,
+      visibility 0s linear 0.2s;
+  }
+  .hx-panels .panels__panel[data-open] .panels__content {
+    opacity: 1;
+    visibility: visible;
+    translate: 0 0;
+    transition:
+      transform var(--panels-move),
+      opacity 0.5s ease 0.35s,
+      translate 0.6s cubic-bezier(0.2, 0.7, 0.1, 1) 0.35s,
+      visibility 0s linear 0s;
+  }
+  /* Every panel's title in the serif, as the first panel's headline is. */
+  .hx-panels .panels__title {
+    max-width: var(--title-measure);
+    margin: 0;
+    font-family: var(--font-1);
+    font-size: clamp(32px, min(4.2vw, 7.6svh), 62px);
+    font-weight: 300;
+    line-height: 1.04;
+  }
+  .hx-panels .panels__lead {
+    max-width: 34rem;
+    margin: 0;
+    color: rgb(240 240 240 / 0.88);
+  }
+  .hx-panels .panels__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  /* Light buttons on the photo, as on the photo hero. */
+  .hx-panels .m-btn {
+    border-color: var(--color-1);
+    background: var(--color-1);
+    color: var(--color-2);
+  }
+  .hx-panels .m-btn-2 {
+    border-color: rgb(240 240 240 / 0.75);
+    color: var(--color-1);
+  }
+
+  /* The open panel's time: a line that fills, holding while the row holds. */
+  .hx-panels .panels__progress {
+    position: relative;
+    display: block;
+    width: min(100%, 22rem);
+    height: 2px;
+    margin-top: 6px;
+    overflow: hidden;
+    background: rgb(240 240 240 / 0.25);
+  }
+  .hx-panels .panels__progress::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--color-4);
+    transform-origin: left;
+    scale: 0 1;
+    animation: panels-fill var(--panels-ms, 7s) linear forwards;
+    animation-play-state: paused;
+  }
+  .hx-panels .panels[data-running] .panels__progress::after {
+    animation-play-state: running;
+  }
+  /* A closed or held panel keeps the line's room, unseen. */
+  .hx-panels .panels__progress[data-idle] {
+    visibility: hidden;
+  }
+  .hx-panels .panels__progress[data-idle]::after {
+    animation: none;
+  }
+
+  /* The pause button, in the open panel's bottom corner (panels-row.tsx). */
+  .hx-panels .panels__pause {
+    --pause-size: 42px;
+    --pause-inset: clamp(16px, 2.4vw, 32px);
+    position: absolute;
+    top: auto;
+    right: auto;
+    bottom: var(--pause-inset);
+    left: 0;
+    z-index: 3;
+    width: var(--pause-size);
+    height: var(--pause-size);
+    transform: translate(
+      calc(var(--panel-x1) - var(--pause-size) - var(--pause-inset)),
+      calc(var(--panel-y1) - 100cqh)
+    );
+    border-color: rgb(240 240 240 / 0.6);
+    border-radius: 50%;
+    background: rgb(11 28 46 / 0.45);
+    color: var(--color-1);
+  }
+  .hx-panels .panels__pause svg path {
+    fill: currentColor;
+  }
+
+  /* Narrow screens: bars stacked above and below the open panel. */
+  @media (max-width: 960px) {
+    .hx-panels {
+      padding: var(--nav-bar) 6px 6px;
+    }
+    /* The open panel's words, its label and every closed bar fit, whichever panel is open. */
+    .hx-panels .panels {
+      height: max(
+        600px,
+        calc(100svh - var(--nav-bar) - 6px),
+        calc(
+          var(--panels-fit, 0px) + var(--panels-head) + (var(--panels-count, 1) - 1) *
+            (var(--panels-bar) + 6px)
+        )
+      );
+    }
+    /* The same windows, down the row: bars before the open panel, the open one, bars after. */
+    .hx-panels .panels__panel {
+      --panel-cut: 14px;
+      --panel-grow: calc(
+        100cqh - var(--panels-count, 1) * var(--panels-bar) - (var(--panels-count, 1) - 1) *
+          var(--panels-gap)
+      );
+      --panel-x0: 0px;
+      --panel-x1: 100cqw;
+      --panel-y0: calc(
+        var(--panel-index, 0) * (var(--panels-bar) + var(--panels-gap)) + var(--panel-after) *
+          var(--panel-grow)
+      );
+      --panel-y1: calc(var(--panel-y0) + var(--panels-bar) + var(--panel-open) * var(--panel-grow));
+      --panel-photo-w: 100cqw;
+      --panel-photo-h: calc(var(--panels-bar) + var(--panel-grow));
+      --panel-photo-at: translate(
+        0px,
+        calc((var(--panel-y0) + var(--panel-y1) - var(--panel-photo-h)) / 2)
+      );
+    }
+    .hx-panels .panels__toggle {
+      flex-direction: row;
+      width: 100%;
+      height: var(--panels-bar);
+      padding: 0 16px 0 20px;
+    }
+    .hx-panels .panels__label {
+      writing-mode: horizontal-tb;
+      rotate: none;
+    }
+    .hx-panels .panels__eyebrow {
+      padding: 20px;
+    }
+    .hx-panels .panels__content {
+      right: 0;
+      width: auto;
+      padding: 20px;
+    }
+    /* The pause button: level with the open panel's label, at its other end. */
+    .hx-panels .panels__pause {
+      --pause-size: 38px;
+      top: 9px;
+      bottom: auto;
+      transform: translate(calc(var(--panel-x1) - var(--pause-size) - 12px), var(--panel-y0));
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hx-panels
+      :is(
+        .panels__panel,
+        .panels__photo,
+        .panels__shade,
+        .panels__toggle,
+        .panels__label,
+        .panels__plus,
+        .panels__eyebrow,
+        .panels__content
+      ) {
+      transition: none;
+    }
+  }
+}
+
+@keyframes panels-fill {
+  to {
+    scale: 1 1;
+  }
+}

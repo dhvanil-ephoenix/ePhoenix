@@ -1,0 +1,2506 @@
+[
+  {
+    "src": "https://www.ephoenixsolutions.com/images/about/mission_vision/mission.webp",
+    "file": "images/about/mission_vision/mission.webp",
+    "bytes": 95448,
+    "width": 2816,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "6b7241dc5aefef5028a57ea79b40b6141da3b31484e2c56a2ff477e8400b8aa5",
+    "alt": "Our Mission",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/about/mission_vision/vision.webp",
+    "file": "images/about/mission_vision/vision.webp",
+    "bytes": 98270,
+    "width": 2816,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "697cc8b8035466f384567ec8b45487ab7215ff478df6c9da3e6528d513c12d59",
+    "alt": "Our Vision",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/1.webp",
+    "file": "images/blog/1.webp",
+    "bytes": 5421898,
+    "width": 5530,
+    "height": 3687,
+    "mime": "image/webp",
+    "sha256": "2b9f2855834fdc15cc2618884b44d592f2a2ff99ac2b01859c5ce3a6978c1592",
+    "alt": "Why Traditional Automation (RPA) Is No Longer Enough",
+    "usedOn": [
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/2-1.webp",
+    "file": "images/blog/2-1.webp",
+    "bytes": 148076,
+    "width": 1500,
+    "height": 844,
+    "mime": "image/webp",
+    "sha256": "a6fac22a3c11bd44aa4cd73a0d4710941b9290a416cf1aebeb7ee94cbb1850e3",
+    "alt": "The Obsolescence of Traditional Healthcare Tech",
+    "usedOn": [
+      "/blog/generative-ai-for-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/2-2.webp",
+    "file": "images/blog/2-2.webp",
+    "bytes": 125714,
+    "width": 1500,
+    "height": 844,
+    "mime": "image/webp",
+    "sha256": "aa82f57e7f7f324b4a4a15127d13e9aa7a7023dced58e691b3bc8cb9be259d02",
+    "alt": "Elevating the Clinical Environment Through AI",
+    "usedOn": [
+      "/blog/generative-ai-for-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/2-3.webp",
+    "file": "images/blog/2-3.webp",
+    "bytes": 169020,
+    "width": 1500,
+    "height": 1000,
+    "mime": "image/webp",
+    "sha256": "3eb34bacfed7662e3a83d20a8ccbbec40ac38e400d740ee787e80549a9429705",
+    "alt": "Practical Application: Artificial Intelligence at the Clinic",
+    "usedOn": [
+      "/blog/generative-ai-for-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/2.webp",
+    "file": "images/blog/2.webp",
+    "bytes": 253916,
+    "width": 2426,
+    "height": 1728,
+    "mime": "image/webp",
+    "sha256": "95afb542697a61c84c5c7bffd4899767b59ed57d714515dcb8103aec48033675",
+    "alt": "How AI Agents Improve Operational Efficiency",
+    "usedOn": [
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/3-1.webp",
+    "file": "images/blog/3-1.webp",
+    "bytes": 180354,
+    "width": 1792,
+    "height": 1024,
+    "mime": "image/webp",
+    "sha256": "27f05bb4a44522c69004246740baeff788768a9519a2421767fa1629037fcf12",
+    "alt": "Agentic AI vs Traditional Automation: What B2B Leaders Need to Know in 2026",
+    "usedOn": [
+      "/blog",
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/3-2.webp",
+    "file": "images/blog/3-2.webp",
+    "bytes": 74022,
+    "width": 1024,
+    "height": 683,
+    "mime": "image/webp",
+    "sha256": "60d1d71a14d3404d1fa6fc47803b601ca4a0085918719f15b283e99ea8f284e6",
+    "alt": "What Makes the Smart Helper Work?",
+    "usedOn": [
+      "/blog/agentic-ai-vs-traditional-automation"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/3-3.webp",
+    "file": "images/blog/3-3.webp",
+    "bytes": 486414,
+    "width": 2248,
+    "height": 1500,
+    "mime": "image/webp",
+    "sha256": "60d378de089995d7360624e24e471897a9dea76a8ef0997f5001170281bde60d",
+    "alt": "Removing Bottlenecks Between Teams",
+    "usedOn": [
+      "/blog/agentic-ai-vs-traditional-automation"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/3.webp",
+    "file": "images/blog/3.webp",
+    "bytes": 4013386,
+    "width": 4822,
+    "height": 3215,
+    "mime": "image/webp",
+    "sha256": "468e4b2fe629603869c4dc384c9ad7eb0ef5e202d9c26b6e2b203b7910aa428f",
+    "alt": "Real-World Scenario: AI in Business Operations",
+    "usedOn": [
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/4.webp",
+    "file": "images/blog/4.webp",
+    "bytes": 5473716,
+    "width": 5551,
+    "height": 3701,
+    "mime": "image/webp",
+    "sha256": "1acd452b1da49c02d070b00132be1a1812df706ddc4de733b37b318c193323f5",
+    "alt": "The Risk of Not Adopting AI in B2B Operations",
+    "usedOn": [
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/main-2.webp",
+    "file": "images/blog/main-2.webp",
+    "bytes": 158252,
+    "width": 1500,
+    "height": 1000,
+    "mime": "image/webp",
+    "sha256": "7598711ccf94e4e52083b03a6359b0bad085d188687de8552d71387f5adf7f23",
+    "alt": "Generative AI for Healthcare: From Diagnosis Support to Patient Engagement",
+    "usedOn": [
+      "/blog"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/blog/main.webp",
+    "file": "images/blog/main.webp",
+    "bytes": 514500,
+    "width": 5000,
+    "height": 3333,
+    "mime": "image/webp",
+    "sha256": "adcb94c8fc92c948106def8a60c8eb1e8b4c674b451bc14f76bfca6eb2d8d85b",
+    "alt": "How AI Agents Are Transforming B2B Operations Beyond Manual Workflows",
+    "usedOn": [
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/connected_digital_therapy_platform/mockup_1.webp",
+    "file": "images/case_studies/connected_digital_therapy_platform/mockup_1.webp",
+    "bytes": 23684,
+    "width": 1200,
+    "height": 900,
+    "mime": "image/webp",
+    "sha256": "f876c66c28b8370a2f11d77b9902ce1d978f18e86ab8e50b30a05cd066ca9890",
+    "alt": "Gallery Screenshot 4",
+    "usedOn": [
+      "/case-studies/connected-digital-therapy"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/connected_digital_therapy_platform/mockup_2.webp",
+    "file": "images/case_studies/connected_digital_therapy_platform/mockup_2.webp",
+    "bytes": 1045244,
+    "width": 2800,
+    "height": 2100,
+    "mime": "image/webp",
+    "sha256": "a96be875e824d89c281db8d068ce7eb7aea640281538b0783df68d4d6b371958",
+    "alt": "Gallery Screenshot 2",
+    "usedOn": [
+      "/case-studies/connected-digital-therapy"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/connected_digital_therapy_platform/mockup_3.webp",
+    "file": "images/case_studies/connected_digital_therapy_platform/mockup_3.webp",
+    "bytes": 85688,
+    "width": 1600,
+    "height": 1200,
+    "mime": "image/webp",
+    "sha256": "3609fcaf9799264aca1f439866f13127a5f51be9c941139ee668f207d219da76",
+    "alt": "Connected Digital Therapy Platform",
+    "usedOn": [
+      "/",
+      "/case-studies",
+      "/case-studies/connected-digital-therapy",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/security-industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/connected_digital_therapy_platform/mockup_4.webp",
+    "file": "images/case_studies/connected_digital_therapy_platform/mockup_4.webp",
+    "bytes": 98148,
+    "width": 1600,
+    "height": 1200,
+    "mime": "image/webp",
+    "sha256": "45860a03de1264508f9171c1a8a2634d8747726ec0dc3815a11fb329b1b81f2d",
+    "alt": "Gallery Screenshot 3",
+    "usedOn": [
+      "/case-studies/connected-digital-therapy"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/logo.webp",
+    "file": "images/case_studies/digital_video_training/logo.webp",
+    "bytes": 22660,
+    "width": 876,
+    "height": 222,
+    "mime": "image/webp",
+    "sha256": "c0a74f08a88c64d2b71866dce0c4fb10da9463f53339b6053d2b0e0f783ff63d",
+    "alt": "Client Logo",
+    "usedOn": [
+      "/case-studies/digital-video-training"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_1.webp",
+    "file": "images/case_studies/digital_video_training/screenshot_1.webp",
+    "bytes": 253670,
+    "width": 1919,
+    "height": 992,
+    "mime": "image/webp",
+    "sha256": "fd53fc20c9c6593c71c017e2dc6321cf9df7088b1c59b87b3697cfb9ddc35dea",
+    "alt": "Digital Video Training Platform",
+    "usedOn": [
+      "/",
+      "/case-studies",
+      "/case-studies/digital-video-training",
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_2.webp",
+    "file": "images/case_studies/digital_video_training/screenshot_2.webp",
+    "bytes": 46204,
+    "width": 1919,
+    "height": 990,
+    "mime": "image/webp",
+    "sha256": "cd396042229c02b90ed62286c52da34f93b929e6937e6398ce111d2e807c48b5",
+    "alt": "Gallery Screenshot 4",
+    "usedOn": [
+      "/case-studies/digital-video-training"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_3.webp",
+    "file": "images/case_studies/digital_video_training/screenshot_3.webp",
+    "bytes": 38356,
+    "width": 1919,
+    "height": 991,
+    "mime": "image/webp",
+    "sha256": "fb3c5807337ff26614ed193711ad4831a839885e6a5718847f4d0762e6f86b14",
+    "alt": "Gallery Screenshot 2",
+    "usedOn": [
+      "/case-studies/digital-video-training"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/digital_video_training/screenshot_4.webp",
+    "file": "images/case_studies/digital_video_training/screenshot_4.webp",
+    "bytes": 166184,
+    "width": 1905,
+    "height": 990,
+    "mime": "image/webp",
+    "sha256": "37c0b8ef768506c93a6c6a35000838cfd53cd1590c8ccca6ec38decf244e42d8",
+    "alt": "Gallery Screenshot 1",
+    "usedOn": [
+      "/case-studies/digital-video-training"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/law_firm_seo/screenshot-1.webp",
+    "file": "images/case_studies/law_firm_seo/screenshot-1.webp",
+    "bytes": 37226,
+    "width": 1076,
+    "height": 684,
+    "mime": "image/webp",
+    "sha256": "9d72c2dbeaf3c99d1d5f42099edcb985c06f470d654f11f54daca4647291741f",
+    "alt": "Law Firm SEO & Organic Lead Generation",
+    "usedOn": [
+      "/",
+      "/case-studies",
+      "/case-studies/law-firm-seo",
+      "/industries/retail-ecommerce"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/logo.webp",
+    "file": "images/case_studies/mdlink/logo.webp",
+    "bytes": 2896,
+    "width": 309,
+    "height": 87,
+    "mime": "image/webp",
+    "sha256": "69be6b33246bfcaeafcbd5471e90b5c5b07ae8589cfc1c53e2ee1ea7a329dee3",
+    "alt": "Client Logo",
+    "usedOn": [
+      "/case-studies/mdlink-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/screenshot_1.webp",
+    "file": "images/case_studies/mdlink/screenshot_1.webp",
+    "bytes": 98070,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "743cb7851fe1a06959661933041c69c9c98291c84301b1804a44ee7f4edc5b28",
+    "alt": "MDLink - Bringing Affordable",
+    "usedOn": [
+      "/",
+      "/blog/generative-ai-for-healthcare",
+      "/case-studies",
+      "/case-studies/mdlink-healthcare",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/security-industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/screenshot_2.webp",
+    "file": "images/case_studies/mdlink/screenshot_2.webp",
+    "bytes": 98654,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "0b1aa86c1b3c1fcbf68c919b56fd2bf3dbe70507ef07276dac5d9f610870f501",
+    "alt": "Gallery Screenshot 2",
+    "usedOn": [
+      "/case-studies/mdlink-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/screenshot_3.webp",
+    "file": "images/case_studies/mdlink/screenshot_3.webp",
+    "bytes": 83278,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "229b529283823449f0400d5a9ebb9671c8bc980e1059e41609101082db74769b",
+    "alt": "Gallery Screenshot 3",
+    "usedOn": [
+      "/case-studies/mdlink-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/mdlink/screenshot_4.webp",
+    "file": "images/case_studies/mdlink/screenshot_4.webp",
+    "bytes": 99560,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "596b4a9ab35d218e071faddec9214a4ec1b9493b0000b5caaa6c893a915f8e72",
+    "alt": "Gallery Screenshot 4",
+    "usedOn": [
+      "/case-studies/mdlink-healthcare"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/mortgage_lead_gen/screenshot_1.webp",
+    "file": "images/case_studies/mortgage_lead_gen/screenshot_1.webp",
+    "bytes": 34402,
+    "width": 1426,
+    "height": 787,
+    "mime": "image/webp",
+    "sha256": "544dac0527bfdf7cf08dcbf74caaa1bf6dd5f7600f33d4ee5320b59a865eb0bf",
+    "alt": "Mortgage Lead Generation",
+    "usedOn": [
+      "/",
+      "/case-studies",
+      "/case-studies/mortgage-lead-generation",
+      "/industries/retail-ecommerce"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_1.webp",
+    "file": "images/case_studies/pb_tractors/Screenshot_1.webp",
+    "bytes": 113824,
+    "width": 1920,
+    "height": 947,
+    "mime": "image/webp",
+    "sha256": "a813259f8454202cdc5332252d8a43cd0331aa97c8653293617e4812803cb46d",
+    "alt": "P&B Tractors - ERP",
+    "usedOn": [
+      "/",
+      "/case-studies",
+      "/case-studies/pb-tractors"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_2.webp",
+    "file": "images/case_studies/pb_tractors/Screenshot_2.webp",
+    "bytes": 114104,
+    "width": 1920,
+    "height": 953,
+    "mime": "image/webp",
+    "sha256": "dd4cb9e9e7c5b5ea64fc7418fe44f0b48f6a5b4e5d27a26256c69f5a533fe1ae",
+    "alt": "Gallery Screenshot 2",
+    "usedOn": [
+      "/case-studies/pb-tractors"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_3.webp",
+    "file": "images/case_studies/pb_tractors/Screenshot_3.webp",
+    "bytes": 67930,
+    "width": 1920,
+    "height": 947,
+    "mime": "image/webp",
+    "sha256": "3509202dff3a4a22b57d9d69f7535b5bbd2a70915b6dcaff38f7c8a2b1c83585",
+    "alt": "Gallery Screenshot 3",
+    "usedOn": [
+      "/case-studies/pb-tractors"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_4.webp",
+    "file": "images/case_studies/pb_tractors/Screenshot_4.webp",
+    "bytes": 69304,
+    "width": 1920,
+    "height": 942,
+    "mime": "image/webp",
+    "sha256": "f817773f539d01600333330ae6b6ade8acc008e9260e12275184c9d373151f9a",
+    "alt": "Gallery Screenshot 4",
+    "usedOn": [
+      "/case-studies/pb-tractors"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/case_studies/pb_tractors/Screenshot_5.webp",
+    "file": "images/case_studies/pb_tractors/Screenshot_5.webp",
+    "bytes": 89622,
+    "width": 1920,
+    "height": 943,
+    "mime": "image/webp",
+    "sha256": "e9383864dbcd4e9f2f6cf46c329377331b633e80988cf52d52c6d39e517e0ddf",
+    "alt": "Gallery Screenshot 5",
+    "usedOn": [
+      "/case-studies/pb-tractors"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/bhimani_exports.webp",
+    "file": "images/clients/our_clients/bhimani_exports.webp",
+    "bytes": 6454,
+    "width": 380,
+    "height": 87,
+    "mime": "image/webp",
+    "sha256": "835509901628105c565f0cde3038f65d727436b1b60fbce636cd4be950099b30",
+    "alt": "Bhimani Exports",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/booleanspot.webp",
+    "file": "images/clients/our_clients/booleanspot.webp",
+    "bytes": 4600,
+    "width": 240,
+    "height": 240,
+    "mime": "image/webp",
+    "sha256": "e496775aa6d136d714a926b1b3a6f7648717cbfb19d1af036e48224f43d4dce5",
+    "alt": "India Bullion & Jewellery",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/bsmart.webp",
+    "file": "images/clients/our_clients/bsmart.webp",
+    "bytes": 12750,
+    "width": 500,
+    "height": 151,
+    "mime": "image/webp",
+    "sha256": "d291b94bf1b658cb2d5f99eb33ce5aae46028713738f04a6707ce49242f0040f",
+    "alt": "B-Smart",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/doolen_strategy_partners.webp",
+    "file": "images/clients/our_clients/doolen_strategy_partners.webp",
+    "bytes": 22660,
+    "width": 876,
+    "height": 222,
+    "mime": "image/webp",
+    "sha256": "c0a74f08a88c64d2b71866dce0c4fb10da9463f53339b6053d2b0e0f783ff63d",
+    "alt": "Doolen Strategic Partners",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/element_engineering.webp",
+    "file": "images/clients/our_clients/element_engineering.webp",
+    "bytes": 7964,
+    "width": 500,
+    "height": 500,
+    "mime": "image/webp",
+    "sha256": "ed10b6cc320c2fd6e7c443126c905fd8d433e341d662e99c099587ceb96123f3",
+    "alt": "Element Engineering",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/frami.webp",
+    "file": "images/clients/our_clients/frami.webp",
+    "bytes": 3454,
+    "width": 444,
+    "height": 219,
+    "mime": "image/webp",
+    "sha256": "ea2514d11ae9cde5b5bcb83588fc4253188970384f4dc59fcb75787170de2643",
+    "alt": "Frami",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre_logo.webp",
+    "file": "images/clients/our_clients/hrf_incubation_centre_logo.webp",
+    "bytes": 12566,
+    "width": 127,
+    "height": 127,
+    "mime": "image/webp",
+    "sha256": "e827b9c09e97425c0c6941b6bcd6b7b590ef8523a27a86cc3dc4c41eb592db92",
+    "alt": "HRF Incubation Centre",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/hrf_incubation_centre.webp",
+    "file": "images/clients/our_clients/hrf_incubation_centre.webp",
+    "bytes": 38556,
+    "width": 580,
+    "height": 290,
+    "mime": "image/webp",
+    "sha256": "05e5a62f746d48e815dcc57522c273e2f1d25ccbc8604405b4aada5de398be88",
+    "alt": "HRF Incubation Centre",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani_b_logo.webp",
+    "file": "images/clients/our_clients/i_bhimani_b_logo.webp",
+    "bytes": 3548,
+    "width": 87,
+    "height": 87,
+    "mime": "image/webp",
+    "sha256": "4fa82da43bd8bde34726ee1d72898c324f11764564d1ae5857a8571c96e56dee",
+    "alt": "Bhimani Exports",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/i_bhimani.webp",
+    "file": "images/clients/our_clients/i_bhimani.webp",
+    "bytes": 8826,
+    "width": 1784,
+    "height": 415,
+    "mime": "image/webp",
+    "sha256": "dc8b06adecd7f98db297d0792e0d81eff05d5a4011fa18a9ad98e216dfe47177",
+    "alt": "iBhimani",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link_icon.webp",
+    "file": "images/clients/our_clients/md_link_icon.webp",
+    "bytes": 1126,
+    "width": 87,
+    "height": 87,
+    "mime": "image/webp",
+    "sha256": "077844ff9335b296a31eb52a1ed91469c12a8b340c26401da1f6aeb4e55bcfdb",
+    "alt": "Ché Bowen",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/md_link.webp",
+    "file": "images/clients/our_clients/md_link.webp",
+    "bytes": 2896,
+    "width": 309,
+    "height": 87,
+    "mime": "image/webp",
+    "sha256": "2b68cc37e9ffbe51ea98ff210cc72fbbb7c1dd3f899231ca85e1ad9cf5b960ac",
+    "alt": "MDLink",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/metal_market_india_daily_rate.webp",
+    "file": "images/clients/our_clients/metal_market_india_daily_rate.webp",
+    "bytes": 9464,
+    "width": 480,
+    "height": 480,
+    "mime": "image/webp",
+    "sha256": "64aacba15f3b096f991367a3b97071940b3f7db906e03c967979d6ca7b7635f8",
+    "alt": "Metal Market INDIA Daily Rate",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/motive.webp",
+    "file": "images/clients/our_clients/motive.webp",
+    "bytes": 8154,
+    "width": 1000,
+    "height": 174,
+    "mime": "image/webp",
+    "sha256": "c65aca2bb0f8505c0e2d489358ef1b9604082143db2a8e106e1cf62bbb77e1c8",
+    "alt": "Motive",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/new_way_tourism.webp",
+    "file": "images/clients/our_clients/new_way_tourism.webp",
+    "bytes": 16402,
+    "width": 296,
+    "height": 137,
+    "mime": "image/webp",
+    "sha256": "b9b05060196492918ee97561a678a9c3689cc067f1925f20f3d80d076d142666",
+    "alt": "New Way Tourism",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+    "file": "images/clients/our_clients/p_b_tractors_pvt_b_logo.webp",
+    "bytes": 10612,
+    "width": 361,
+    "height": 361,
+    "mime": "image/webp",
+    "sha256": "b102b3f8ca6f255f648c74de17d75c8f9c3b5d58d4e8b45645d8349957deb652",
+    "alt": "P.B. Tractors",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/p_b_tractors_pvt_ltd.webp",
+    "file": "images/clients/our_clients/p_b_tractors_pvt_ltd.webp",
+    "bytes": 8038,
+    "width": 128,
+    "height": 74,
+    "mime": "image/webp",
+    "sha256": "642c6ec27d8a1fdb723b6dd9332ec93172b768a9424690b91b5bb43d6adbd8f6",
+    "alt": "P.B. Tractors Pvt. Ltd.",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/pky.webp",
+    "file": "images/clients/our_clients/pky.webp",
+    "bytes": 12660,
+    "width": 230,
+    "height": 178,
+    "mime": "image/webp",
+    "sha256": "c56ecb005b1543cb096c24345914fb1690ba0f4a1ef4a388ca0377b46f0e9482",
+    "alt": "Pavitra Kailash Yatra",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_logo.webp",
+    "file": "images/clients/our_clients/poisedon_logo.webp",
+    "bytes": 7714,
+    "width": 392,
+    "height": 106,
+    "mime": "image/webp",
+    "sha256": "c64ca37a036710fa19b83db12d7de79f9d626ed4a55c792f61abfde6e59d44c9",
+    "alt": "Poisedon Overseas LLP",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/poisedon_p_logo.webp",
+    "file": "images/clients/our_clients/poisedon_p_logo.webp",
+    "bytes": 4114,
+    "width": 192,
+    "height": 192,
+    "mime": "image/webp",
+    "sha256": "ddefc5a77d1aa6d6f417a8e084f6f80dc187edd707b9029f49e13de60a8c8b26",
+    "alt": "Poisedon Overseas LLP",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/shiva_enterprise.webp",
+    "file": "images/clients/our_clients/shiva_enterprise.webp",
+    "bytes": 5108,
+    "width": 240,
+    "height": 101,
+    "mime": "image/webp",
+    "sha256": "15a9cedc16aff761ae93f3b5ecf15c8b1901f6cdec081925eb3b18d156bd706d",
+    "alt": "Shiva Enterprise",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/the_bullion_jewellers_association.webp",
+    "file": "images/clients/our_clients/the_bullion_jewellers_association.webp",
+    "bytes": 13558,
+    "width": 240,
+    "height": 240,
+    "mime": "image/webp",
+    "sha256": "fbfb919f110376a8c72a19ab11239c8b94089d5f5807694fcd9f3176ff3c453e",
+    "alt": "The Bullion Jewellers",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/clients/our_clients/ukani_industries.webp",
+    "file": "images/clients/our_clients/ukani_industries.webp",
+    "bytes": 10030,
+    "width": 856,
+    "height": 319,
+    "mime": "image/webp",
+    "sha256": "2eb0af59d8ac1b112e95d93cfaf2c32a2676cfce8fb4d5f30fdac3bb31ab2240",
+    "alt": "Ukani Industries",
+    "usedOn": [
+      "/",
+      "/clients"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/home/hero_1.webp",
+    "file": "images/home/hero_1.webp",
+    "bytes": 74450,
+    "width": 1280,
+    "height": 720,
+    "mime": "image/webp",
+    "sha256": "37b32dcc5d7f22a1d1708b20f64a181cbf61461673b76839419fb0216fc4a351",
+    "alt": "Digital Innovation - ePhoenix Solutions",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/home/hero_2.webp",
+    "file": "images/home/hero_2.webp",
+    "bytes": 45398,
+    "width": 1199,
+    "height": 685,
+    "mime": "image/webp",
+    "sha256": "b4bd7d69f17d99d4c63da53ea22f0c95e115af1d51e80d49d32cfd9f6f7d6644",
+    "alt": "Digital Transformation - ePhoenix",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/home/hero_3.webp",
+    "file": "images/home/hero_3.webp",
+    "bytes": 616032,
+    "width": 7952,
+    "height": 5304,
+    "mime": "image/webp",
+    "sha256": "5a13227f66a2405c1dc9085cedcd0762c151c6f0c089a50b5b44d3b12ceab85d",
+    "alt": "Our Expertise - ePhoenix",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/home/hero_4.webp",
+    "file": "images/home/hero_4.webp",
+    "bytes": 226496,
+    "width": 6000,
+    "height": 4000,
+    "mime": "image/webp",
+    "sha256": "882cae297404925fce9e4a3cdb7a67858440c7b6a3bddba713bd169443e55f0d",
+    "alt": "Portfolio - ePhoenix Solutions",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/home/hero_5.webp",
+    "file": "images/home/hero_5.webp",
+    "bytes": 117734,
+    "width": 5184,
+    "height": 3456,
+    "mime": "image/webp",
+    "sha256": "94b83d325ebe4b8a7fcb2075ebaf66b22c4ecb77d692a92ac8531a8ea94526aa",
+    "alt": "Industries We Serve - ePhoenix",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/arrow-icon.svg",
+    "file": "images/icon/arrow-icon.svg",
+    "bytes": 319,
+    "width": 53,
+    "height": 52,
+    "mime": "image/svg+xml",
+    "sha256": "5a17c7284928a39b3d657ad199edcdad3f59e2e7a50b435ae05904585abac453",
+    "alt": "arrow",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services",
+      "/services/advanced-analytics",
+      "/services/ai-data-consulting",
+      "/services/application-support",
+      "/services/autonomous-ai-agents",
+      "/services/aws-engineering",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/cloud-consulting",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/genai-consulting",
+      "/services/generative-ai-development",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/ml-engineering",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/performance-testing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/security-testing",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/uat-governance",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/arrow-top-right.svg",
+    "file": "images/icon/arrow-top-right.svg",
+    "bytes": 428,
+    "width": 34,
+    "height": 34,
+    "mime": "image/svg+xml",
+    "sha256": "4f15007481770c265c411665005d749f73a2231b68eff78532dd714f3f8b0943",
+    "alt": "Arrow",
+    "usedOn": [
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/email-icon.svg",
+    "file": "images/icon/email-icon.svg",
+    "bytes": 950,
+    "width": 29,
+    "height": 25,
+    "mime": "image/svg+xml",
+    "sha256": "b51296d8c909576350d8167bdeed6c9762c40f540c05c55a9982610e2ded47ce",
+    "alt": "Email",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/location-icon.svg",
+    "file": "images/icon/location-icon.svg",
+    "bytes": 887,
+    "width": 26,
+    "height": 30,
+    "mime": "image/svg+xml",
+    "sha256": "50d7e5337644c977dcd9cc64b03ab632e59da08f51afaad7f0766bf341fda44a",
+    "alt": "Location",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/phone-icon.svg",
+    "file": "images/icon/phone-icon.svg",
+    "bytes": 2113,
+    "width": 34,
+    "height": 34,
+    "mime": "image/svg+xml",
+    "sha256": "8e831383e96d8228e1da6e676905467a7800bec39c35178910a2dd5c40c637cf",
+    "alt": "Phone",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/primary-leaf.svg",
+    "file": "images/icon/primary-leaf.svg",
+    "bytes": 567,
+    "width": 40,
+    "height": 42,
+    "mime": "image/svg+xml",
+    "sha256": "36429650f3abdc800d00f33c7f7f9d012539dba8e6aea770e547e8f12759f976",
+    "alt": "icon",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/quote-left.svg",
+    "file": "images/icon/quote-left.svg",
+    "bytes": 1217,
+    "width": 27,
+    "height": 22,
+    "mime": "image/svg+xml",
+    "sha256": "499ea26634d991c644447d863fd5179a150055c2410a343549996813fd9888ce",
+    "alt": "Quote",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/quote-right.svg",
+    "file": "images/icon/quote-right.svg",
+    "bytes": 1221,
+    "width": 27,
+    "height": 22,
+    "mime": "image/svg+xml",
+    "sha256": "74fdb70c48b18ff06e23311a6a5b3e4fe1b39563c242c0b6220b6eb1af702e4f",
+    "alt": "Quote",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/icon/star-icon.svg",
+    "file": "images/icon/star-icon.svg",
+    "bytes": 449,
+    "width": 86,
+    "height": 86,
+    "mime": "image/svg+xml",
+    "sha256": "452501e773b2b907699a867ed3b154de42a8af1f72e6912f67f83f87c590491f",
+    "alt": "star icon",
+    "usedOn": [
+      "/"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking.webp",
+    "file": "images/industries/finance_banking.webp",
+    "bytes": 57176,
+    "width": 1000,
+    "height": 600,
+    "mime": "image/webp",
+    "sha256": "272828b29d12f43058128fb685b83a35abe8e07f0f17abf5107104d1271cf47f",
+    "alt": "Finance & Banking",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking/ai_automation.webp",
+    "file": "images/industries/finance_banking/ai_automation.webp",
+    "bytes": 54482,
+    "width": 800,
+    "height": 420,
+    "mime": "image/webp",
+    "sha256": "876eae3f32a8ef7e17e134331eff4d215d20c9a336ea636971650db50dabeb22",
+    "alt": "Intelligent Financial Process Automation",
+    "usedOn": [
+      "/industries/finance-banking"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking/cloud_infrastructure.webp",
+    "file": "images/industries/finance_banking/cloud_infrastructure.webp",
+    "bytes": 31930,
+    "width": 1200,
+    "height": 675,
+    "mime": "image/webp",
+    "sha256": "159c9ff380a46dc62b0b89f1628f135bc86c756cfd6543cd0849c68144590e46",
+    "alt": "Modern Banking Cloud Infrastructure",
+    "usedOn": [
+      "/industries/finance-banking"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking/digital_risk.webp",
+    "file": "images/industries/finance_banking/digital_risk.webp",
+    "bytes": 100280,
+    "width": 2560,
+    "height": 1363,
+    "mime": "image/webp",
+    "sha256": "9a113dbac9592f134a86e6f025f7fb055a37923d488fa5c9c09cc9f5254577f9",
+    "alt": "Digital Risk Expansion Visualization",
+    "usedOn": [
+      "/industries/finance-banking"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking/financial_security.webp",
+    "file": "images/industries/finance_banking/financial_security.webp",
+    "bytes": 63904,
+    "width": 1000,
+    "height": 666,
+    "mime": "image/webp",
+    "sha256": "29e15b5602cb25bf7d50537960ad936992915229f3170dbe015ed420e6eec19b",
+    "alt": "Financial Security Engineering",
+    "usedOn": [
+      "/industries/finance-banking"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking/saas_platform.webp",
+    "file": "images/industries/finance_banking/saas_platform.webp",
+    "bytes": 89544,
+    "width": 1400,
+    "height": 933,
+    "mime": "image/webp",
+    "sha256": "c895893683d4b8736612a4cd5ee5db3423b28c7d8bf97476742e5f368a34b539",
+    "alt": "Digital Banking & FinTech Platform Engineering",
+    "usedOn": [
+      "/industries/finance-banking"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/finance_banking/system_integration.webp",
+    "file": "images/industries/finance_banking/system_integration.webp",
+    "bytes": 52396,
+    "width": 1280,
+    "height": 544,
+    "mime": "image/webp",
+    "sha256": "cf955f70ec083b195968c88a3f2bde72c8110c95f6eb804ba966ee4889406d57",
+    "alt": "Core Financial System Evolution",
+    "usedOn": [
+      "/industries/finance-banking"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/healthcare.webp",
+    "file": "images/industries/healthcare.webp",
+    "bytes": 64168,
+    "width": 1024,
+    "height": 536,
+    "mime": "image/webp",
+    "sha256": "c1b993ee64079d03339a05b18e3192572802caa69faa804112c3826d65308a21",
+    "alt": "Healthcare",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/manufacturing.webp",
+    "file": "images/industries/manufacturing.webp",
+    "bytes": 41886,
+    "width": 1000,
+    "height": 375,
+    "mime": "image/webp",
+    "sha256": "866ec7eb164d66885b70cdf641619751c4e747a4a2a77fe13e824500bdb5c6a3",
+    "alt": "Manufacturing",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment.webp",
+    "file": "images/industries/media_entertainment.webp",
+    "bytes": 97848,
+    "width": 1000,
+    "height": 800,
+    "mime": "image/webp",
+    "sha256": "5d20151efce74d99c52287ea26a2608d1c70ea5e275dea3ec7262b5d10a58730",
+    "alt": "Media & Entertainment",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/ai_driven_content_intelligence.webp",
+    "file": "images/industries/media_entertainment/ai_driven_content_intelligence.webp",
+    "bytes": 40460,
+    "width": 1024,
+    "height": 576,
+    "mime": "image/webp",
+    "sha256": "cc3c51889d1b74327c1b329828fd2cbc1848b7de23e4f1f3400daf4f37853978",
+    "alt": "Intelligent Content Insights",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/analytics_solution.webp",
+    "file": "images/industries/media_entertainment/analytics_solution.webp",
+    "bytes": 48842,
+    "width": 640,
+    "height": 640,
+    "mime": "image/webp",
+    "sha256": "08a2aa76061463c0f0eb6f57b4c7436298eebb5f34327360877495cecfde46f9",
+    "alt": "Revenue Model Diversification",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/custom_media_streaming_saas_platforms.webp",
+    "file": "images/industries/media_entertainment/custom_media_streaming_saas_platforms.webp",
+    "bytes": 95092,
+    "width": 1021,
+    "height": 681,
+    "mime": "image/webp",
+    "sha256": "9cc30b13c648524b4192c23071d2362508a6b547de396b07f932432bc1908a39",
+    "alt": "Media Platform Engineering",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/cybersecurity_digital_rights_protection.webp",
+    "file": "images/industries/media_entertainment/cybersecurity_digital_rights_protection.webp",
+    "bytes": 40182,
+    "width": 870,
+    "height": 489,
+    "mime": "image/webp",
+    "sha256": "f281e8a1ab32e5bf775362eca278e7adb0e9961ef37615509df55b7583f8f77d",
+    "alt": "Content Protection & Security Infrastructure",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/massive_data_volumes.webp",
+    "file": "images/industries/media_entertainment/massive_data_volumes.webp",
+    "bytes": 97104,
+    "width": 1280,
+    "height": 746,
+    "mime": "image/webp",
+    "sha256": "7ed5df5f88ca31dc00d64e97d0929e643489e099d51fc2ccd8a9fc80b8ce59e0",
+    "alt": "Expanding Media Data Footprint",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/multi_platform_complexity.webp",
+    "file": "images/industries/media_entertainment/multi_platform_complexity.webp",
+    "bytes": 46176,
+    "width": 808,
+    "height": 520,
+    "mime": "image/webp",
+    "sha256": "166c601ea23e0d4b96d37c1fd6fe7bc56cc6b1cf04e9c35fd1fbe167a96320d1",
+    "alt": "Device Ecosystem Diversity",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/media_entertainment/omnichannel_experience_integration.webp",
+    "file": "images/industries/media_entertainment/omnichannel_experience_integration.webp",
+    "bytes": 49900,
+    "width": 820,
+    "height": 455,
+    "mime": "image/webp",
+    "sha256": "392586df7d762d2d1aba0a350444917b6b178525eca1cd0c64a197de6256038e",
+    "alt": "Cross-Channel Experience Connectivity",
+    "usedOn": [
+      "/industries/media-entertainment"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/retail_ecommerce.webp",
+    "file": "images/industries/retail_ecommerce.webp",
+    "bytes": 25592,
+    "width": 612,
+    "height": 408,
+    "mime": "image/webp",
+    "sha256": "33894a363aae50b3fbe3683c0423f1002267d313842f4ea7b78944db22db6893",
+    "alt": "Retail & E-Commerce",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/security_industries.webp",
+    "file": "images/industries/security_industries.webp",
+    "bytes": 90696,
+    "width": 2062,
+    "height": 1200,
+    "mime": "image/webp",
+    "sha256": "436fa8c653ffef9470d97c0635c9663a5d2eaed14be038ca692d9d0e012383b0",
+    "alt": "Security Industries",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/security_industries/security_organizations.webp",
+    "file": "images/industries/security_industries/security_organizations.webp",
+    "bytes": 97936,
+    "width": 1920,
+    "height": 1280,
+    "mime": "image/webp",
+    "sha256": "9b340bb1d4b12d4de5b6dc3f481f907394f91288ed22c4982e6e3cdec7d06851",
+    "alt": "Security Organizations",
+    "usedOn": [
+      "/industries/security-industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/industries/transportation_logistics.webp",
+    "file": "images/industries/transportation_logistics.webp",
+    "bytes": 95390,
+    "width": 2000,
+    "height": 804,
+    "mime": "image/webp",
+    "sha256": "0efed0da3b507cc9034c06e4068150a9d24492e75d51c35c606ea319f35d66a3",
+    "alt": "Transportation & Logistics",
+    "usedOn": [
+      "/industries"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/logo/logo_ephoenix.webp",
+    "file": "images/logo/logo_ephoenix.webp",
+    "bytes": 8378,
+    "width": 905,
+    "height": 141,
+    "mime": "image/webp",
+    "sha256": "72b22f31e9ca5d6b32b2739a91d5715a1a6816339fa6215cae2b3dd1f22de200",
+    "alt": "ePhoenix Solutions",
+    "usedOn": [
+      "(global:footer)",
+      "(global:logo)"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/logo/logo_x.webp",
+    "file": "images/logo/logo_x.webp",
+    "bytes": 111752,
+    "width": 1944,
+    "height": 1426,
+    "mime": "image/webp",
+    "sha256": "bed4a3c38d6ee002aad5a149b59ba7b11461ffc74068b973a036ee5a0663e817",
+    "alt": "ePhoenix Logo",
+    "usedOn": [
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/banner/bottom_right.webp",
+    "file": "images/services/banner/bottom_right.webp",
+    "bytes": 41980,
+    "width": 1212,
+    "height": 758,
+    "mime": "image/webp",
+    "sha256": "2d472f68fc29a2ef504e30dcb9e6f53b87c8190d01eb85b50950fcc5d5e2f81a",
+    "alt": "Bottom Right Decoration",
+    "usedOn": [
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/industries",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services",
+      "/services/advanced-analytics",
+      "/services/ai-data-consulting",
+      "/services/application-support",
+      "/services/autonomous-ai-agents",
+      "/services/aws-engineering",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/cloud-consulting",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/genai-consulting",
+      "/services/generative-ai-development",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/ml-engineering",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/performance-testing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/security-testing",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/uat-governance",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/banner/top_left.webp",
+    "file": "images/services/banner/top_left.webp",
+    "bytes": 41650,
+    "width": 1212,
+    "height": 758,
+    "mime": "image/webp",
+    "sha256": "620e66fbab52431ea6250c53fd9faf4b2e25ba55a92284f46eb14c7eca0821d5",
+    "alt": "Top Left Decoration",
+    "usedOn": [
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/industries",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services",
+      "/services/advanced-analytics",
+      "/services/ai-data-consulting",
+      "/services/application-support",
+      "/services/autonomous-ai-agents",
+      "/services/aws-engineering",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/cloud-consulting",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/genai-consulting",
+      "/services/generative-ai-development",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/ml-engineering",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/performance-testing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/security-testing",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/uat-governance",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/agentic.webp",
+    "file": "images/services/build/agentic.webp",
+    "bytes": 72564,
+    "width": 1400,
+    "height": 788,
+    "mime": "image/webp",
+    "sha256": "d4b15bb93b95fc3fe5282709c2aa134febd0f7ffd67bfc523d006ec52d44f703",
+    "alt": "Agentic Workflows",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/data_engineering1.webp",
+    "file": "images/services/build/data_engineering1.webp",
+    "bytes": 44058,
+    "width": 1020,
+    "height": 600,
+    "mime": "image/webp",
+    "sha256": "034770607beb92c2b3f5c0d4172eb50265a58c5d57ff28588b9f5e98d2f09dc3",
+    "alt": "Data Engineering visual 1",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/data_engineering2.webp",
+    "file": "images/services/build/data_engineering2.webp",
+    "bytes": 77884,
+    "width": 1200,
+    "height": 800,
+    "mime": "image/webp",
+    "sha256": "2036388e3bbcb3a7ad4acfe018eead9943aadf81fdf39ed8afff36a7300b673d",
+    "alt": "Data Engineering visual 2",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/step1_1.webp",
+    "file": "images/services/build/step1_1.webp",
+    "bytes": 44134,
+    "width": 1400,
+    "height": 788,
+    "mime": "image/webp",
+    "sha256": "3db8dfb6d0427871e23866d17d6eda9d150a365182325014d076285052aac122",
+    "alt": "Architecture & Model Selection visual 1",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/step3_1.webp",
+    "file": "images/services/build/step3_1.webp",
+    "bytes": 94118,
+    "width": 3840,
+    "height": 2160,
+    "mime": "image/webp",
+    "sha256": "6c467e6d4718888100b4fef3af1676e02e6b69c46ce31d95078e26d91bbab076",
+    "alt": "DevSecOps & MLOps visual 1",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/step3_2.webp",
+    "file": "images/services/build/step3_2.webp",
+    "bytes": 21440,
+    "width": 516,
+    "height": 322,
+    "mime": "image/webp",
+    "sha256": "9612daf97c1307350c079998d70bb0df2d86b65a81658dae8d194e6a1aa8ec7d",
+    "alt": "DevSecOps & MLOps visual 2",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/step4_1.webp",
+    "file": "images/services/build/step4_1.webp",
+    "bytes": 21944,
+    "width": 480,
+    "height": 320,
+    "mime": "image/webp",
+    "sha256": "12c6af396c519ab76fc55955bb35e0d4eee821f0c5f96fd19ee8308ae5c4c56a",
+    "alt": "Seamless Integration visual 1",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/build/step4_2.webp",
+    "file": "images/services/build/step4_2.webp",
+    "bytes": 84810,
+    "width": 1920,
+    "height": 1080,
+    "mime": "image/webp",
+    "sha256": "5a290eaf2cd68b83ee779253b7f69a61a9948dafffe96723cfa4d8c795797148",
+    "alt": "Seamless Integration visual 2",
+    "usedOn": [
+      "/services/generative-ai-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/icons/business-focused.svg",
+    "file": "images/services/icons/business-focused.svg",
+    "bytes": 8972,
+    "width": 32,
+    "height": 32,
+    "mime": "image/svg+xml",
+    "sha256": "5e25ec611786367ae6fe97ebe2b853f33ec863a668a99a43365a3520acb0a1a3",
+    "alt": "Client-Centric Approach",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/icons/clean-code.svg",
+    "file": "images/services/icons/clean-code.svg",
+    "bytes": 6073,
+    "width": 32,
+    "height": 32,
+    "mime": "image/svg+xml",
+    "sha256": "397ed67a376ef41b83e4972c2ca33c25d31003f42a8f06aa2cf4d2ca36de8fe6",
+    "alt": "Excellence in Execution",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/icons/development-expertise.svg",
+    "file": "images/services/icons/development-expertise.svg",
+    "bytes": 3616,
+    "width": 32,
+    "height": 32,
+    "mime": "image/svg+xml",
+    "sha256": "46c6677cb1765cf071a3faa6a9c2f97961bb1dd8888412138893c3188b11f8ff",
+    "alt": "Continuous Growth",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/icons/expert-team.svg",
+    "file": "images/services/icons/expert-team.svg",
+    "bytes": 4532,
+    "width": 28,
+    "height": 28,
+    "mime": "image/svg+xml",
+    "sha256": "6bf9278ebd349b8f82427fe97cd750ad3e834845f0927025044133ba29e9f46e",
+    "alt": "Integrity & Accountability",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/icons/scalable-solutions.svg",
+    "file": "images/services/icons/scalable-solutions.svg",
+    "bytes": 5172,
+    "width": 28,
+    "height": 28,
+    "mime": "image/svg+xml",
+    "sha256": "c217e35905283a71813aa527ab17a15b537c84eefc3518079f82f8f6372271dc",
+    "alt": "Innovation First",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/icons/security-protocols.svg",
+    "file": "images/services/icons/security-protocols.svg",
+    "bytes": 1541,
+    "width": 29,
+    "height": 32,
+    "mime": "image/svg+xml",
+    "sha256": "cad4655cbc339a96659c1eba72b215b290edba134eb441424b94d3c30644f49d",
+    "alt": "Reliability & Trust",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/marketing_automation/automation_engine.webp",
+    "file": "images/services/marketing_automation/automation_engine.webp",
+    "bytes": 100044,
+    "width": 640,
+    "height": 640,
+    "mime": "image/webp",
+    "sha256": "d9cf3dac7d21ce6a265022ca2f71072ef5baf390d0c849d7144f1261e437c4fe",
+    "alt": "Automation Engine",
+    "usedOn": [
+      "/services/marketing-automation"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/marketing_automation/crm_ecosystem.webp",
+    "file": "images/services/marketing_automation/crm_ecosystem.webp",
+    "bytes": 79660,
+    "width": 640,
+    "height": 640,
+    "mime": "image/webp",
+    "sha256": "4e1f4b0872ccc1d1d34d9df2e9efdf8ebc3d7fcae243d9c363c334c84f075e84",
+    "alt": "Leaky Funnel Concept",
+    "usedOn": [
+      "/services/marketing-automation"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/mobile_app/retail.webp",
+    "file": "images/services/mobile_app/retail.webp",
+    "bytes": 101546,
+    "width": 2816,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "0cd31057b7ac98616e8407d158be2ffb91618e3ae221532a9cadf0a465b1b32c",
+    "alt": "E-Commerce & Retail Apps",
+    "usedOn": [
+      "/services/mobile-application-development"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/exploitation.webp",
+    "file": "images/services/security_testing/process/exploitation.webp",
+    "bytes": 98252,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "1a9a025cb8fbc573fd7557705e89e8f1b96f458fcaf249a570870562d20169c9",
+    "alt": "Ethical Exploitation",
+    "usedOn": [
+      "/services/security-testing"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/impact_analysis.webp",
+    "file": "images/services/security_testing/process/impact_analysis.webp",
+    "bytes": 101496,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "703807cf480299661f6ee7fb6f90c9f318a5b4d96d463c7a7523246c3ec5f5c6",
+    "alt": "Impact Analysis",
+    "usedOn": [
+      "/services/security-testing"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/reconnaissance.webp",
+    "file": "images/services/security_testing/process/reconnaissance.webp",
+    "bytes": 92290,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "ca28cadaaf839caad50086a5472cd5e1ec3a0546277b8e2595892c4e0ad6aeec",
+    "alt": "Reconnaissance & Attack Surface Mapping",
+    "usedOn": [
+      "/services/security-testing"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/services/security_testing/process/remediation.webp",
+    "file": "images/services/security_testing/process/remediation.webp",
+    "bytes": 98858,
+    "width": 2752,
+    "height": 1536,
+    "mime": "image/webp",
+    "sha256": "d073edf1c59610e94adde2a28d62a272dbab54e94bf259f69ca652de50ee27e6",
+    "alt": "Remediation Roadmap",
+    "usedOn": [
+      "/services/security-testing"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/showcase/showcase_banner.webp",
+    "file": "images/showcase/showcase_banner.webp",
+    "bytes": 53438,
+    "width": 1604,
+    "height": 900,
+    "mime": "image/webp",
+    "sha256": "421f758f8a350d4949f984d47a26111fdda9193291b81803fb918e5aecb0898f",
+    "alt": "Showcase Banner",
+    "usedOn": [
+      "/",
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/team/member_1.webp",
+    "file": "images/team/member_1.webp",
+    "bytes": 15732,
+    "width": 510,
+    "height": 510,
+    "mime": "image/webp",
+    "sha256": "0757ef17992dda6effa5b2de2d62175a2f6f802ed197e398e96df4107280f9f7",
+    "alt": "Hardik Ramoliya",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/team/member_2.webp",
+    "file": "images/team/member_2.webp",
+    "bytes": 16566,
+    "width": 510,
+    "height": 510,
+    "mime": "image/webp",
+    "sha256": "609b63649957499f83f55e0fb9949f95b09ea8881f9728544d393e90cd87ea85",
+    "alt": "Pinal Ramoliya",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/team/member_3.webp",
+    "file": "images/team/member_3.webp",
+    "bytes": 21322,
+    "width": 516,
+    "height": 516,
+    "mime": "image/webp",
+    "sha256": "0a60b6cb788fa7b76cead7aaa177a447ed7656b041d78f564061407631ee21f5",
+    "alt": "Bharat Bhimani",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/team/member_4.webp",
+    "file": "images/team/member_4.webp",
+    "bytes": 18610,
+    "width": 509,
+    "height": 509,
+    "mime": "image/webp",
+    "sha256": "e713260c0d9ea4d042ecb9bf3a4fccd9a66f22a05995b67a06d3b64ddf6df30c",
+    "alt": "Dhvanil Pansuriya",
+    "usedOn": [
+      "/about"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/testimonial/jon_doolen.webp",
+    "file": "images/testimonial/jon_doolen.webp",
+    "bytes": 100132,
+    "width": 1920,
+    "height": 1920,
+    "mime": "image/webp",
+    "sha256": "9957054f8e5df8b8bd5840ea6067f9201040b3b4e5e67d460f372cf0fe6bbf87",
+    "alt": "Jon Doolen",
+    "usedOn": [
+      "/",
+      "/about",
+      "/blog",
+      "/blog/agentic-ai-vs-traditional-automation",
+      "/blog/generative-ai-for-healthcare",
+      "/blog/how-ai-agents-are-transforming-b2b-operations",
+      "/case-studies/connected-digital-therapy",
+      "/case-studies/digital-video-training",
+      "/case-studies/law-firm-seo",
+      "/case-studies/mdlink-healthcare",
+      "/case-studies/mortgage-lead-generation",
+      "/case-studies/pb-tractors",
+      "/clients",
+      "/contact",
+      "/industries/finance-banking",
+      "/industries/healthcare",
+      "/industries/manufacturing",
+      "/industries/media-entertainment",
+      "/industries/retail-ecommerce",
+      "/industries/security-industries",
+      "/industries/transportation-logistics",
+      "/privacy-policy",
+      "/services/advanced-analytics",
+      "/services/application-support",
+      "/services/chatgpt-integration",
+      "/services/cloud-ai-engineering",
+      "/services/custom-integration-solutions",
+      "/services/data-visualization",
+      "/services/dataops",
+      "/services/dedicated-development-teams",
+      "/services/ecommerce-seo",
+      "/services/functional-testing",
+      "/services/hire-ai-developers",
+      "/services/hire-dedicated-developers",
+      "/services/hire-remote-developers",
+      "/services/iot-app-development",
+      "/services/legacy-system-modernization",
+      "/services/marketing-analytics",
+      "/services/marketing-automation",
+      "/services/mobile-application-development",
+      "/services/model-fine-tuning",
+      "/services/mvp-development-services",
+      "/services/performance-marketing",
+      "/services/power-bi-solutions",
+      "/services/qa-strategy",
+      "/services/seo-content-marketing",
+      "/services/staff-augmentation",
+      "/services/test-automation",
+      "/services/ui-ux-design",
+      "/services/web-application-development",
+      "/terms-of-use"
+    ]
+  },
+  {
+    "src": "https://www.ephoenixsolutions.com/images/testimonial/placeholder_image.webp",
+    "file": "images/testimonial/placeholder_image.webp",
+    "bytes": 4778,
+    "width": 740,
+    "height": 740,
+    "mime": "image/webp",
+    "sha256": "a8d83fac2f54bc0174d469d7324ee21559062dde0c6326af3a3ab762853ceb17",
+    "alt": "Connected Therapy Partner",
+    "usedOn": [
+      "/case-studies/connected-digital-therapy"
+    ]
+  }
+]

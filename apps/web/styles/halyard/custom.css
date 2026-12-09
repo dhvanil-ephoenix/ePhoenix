@@ -1,0 +1,588 @@
+/*
+  Custom sections (components/custom): sections an editor builds in the admin from rows, columns
+  and elements. Every choice arrives as a data attribute and maps onto the theme here (type
+  scale, colours, spacing, cut corners, the paper arrow), so a custom section always looks like
+  the rest of the site.
+*/
+
+@layer sections {
+  .hx-custom {
+    --custom-pad: clamp(48px, 9svh, 96px);
+    --custom-gap: clamp(20px, 2.6vw, 40px);
+    position: relative;
+    isolation: isolate;
+    padding: var(--custom-pad) var(--space-1);
+    color: var(--color-2);
+  }
+  .hx-custom[data-spacing='tight'] {
+    --custom-pad: clamp(28px, 5svh, 52px);
+  }
+  .hx-custom[data-spacing='loose'] {
+    --custom-pad: clamp(72px, 14svh, 150px);
+  }
+  .hx-custom[data-width='full'] {
+    padding-inline: 0;
+  }
+
+  .hx-custom .custom__inner {
+    display: grid;
+    gap: calc(var(--custom-gap) * 1.6);
+    width: 100%;
+    margin-inline: auto;
+  }
+  .hx-custom[data-width='narrow'] .custom__inner {
+    max-width: 46rem;
+  }
+  .hx-custom[data-width='normal'] .custom__inner {
+    max-width: 82rem;
+  }
+
+  /* ── Rows: a set layout of columns ─────────────────────────────────── */
+  .hx-custom .custom__row {
+    --row-gap: var(--custom-gap);
+    display: grid;
+    gap: var(--row-gap);
+    align-items: start;
+  }
+  .hx-custom .custom__row[data-gap='tight'] {
+    --row-gap: calc(var(--custom-gap) * 0.5);
+  }
+  .hx-custom .custom__row[data-gap='loose'] {
+    --row-gap: calc(var(--custom-gap) * 1.8);
+  }
+  .hx-custom .custom__row[data-valign='center'] {
+    align-items: center;
+  }
+  .hx-custom .custom__row[data-valign='end'] {
+    align-items: end;
+  }
+  .hx-custom .custom__row[data-layout='1'] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hx-custom .custom__row[data-layout='1-1'] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hx-custom .custom__row[data-layout='2-1'] {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+  .hx-custom .custom__row[data-layout='1-2'] {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .hx-custom .custom__row[data-layout='1-1-1'] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .hx-custom .custom__row[data-layout='1-2-1'] {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+  }
+  .hx-custom .custom__row[data-layout='1-1-1-1'] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .hx-custom .custom__col {
+    display: grid;
+    align-content: start;
+    gap: 22px;
+    min-width: 0;
+  }
+  .hx-custom .custom__col:empty {
+    display: none;
+  }
+
+  /*
+    Elements: each is a grid whose content keeps its own width and sits at the element's
+    alignment (or the section's, when the element has none).
+  */
+  .hx-custom .custom__el {
+    --el-align: start;
+    display: grid;
+    justify-items: var(--el-align);
+    min-width: 0;
+    text-align: var(--el-align);
+  }
+  .hx-custom[data-align='center'] .custom__el {
+    --el-align: center;
+  }
+  .hx-custom .custom__el[data-align='start'] {
+    --el-align: start;
+  }
+  .hx-custom .custom__el[data-align='center'] {
+    --el-align: center;
+  }
+  .hx-custom .custom__el[data-align='end'] {
+    --el-align: end;
+  }
+  /* Wide content fills its column whatever the alignment. */
+  .hx-custom
+    .custom__el:is(
+      [data-type='image'],
+      [data-type='video'],
+      [data-type='embed'],
+      [data-type='cards'],
+      [data-type='divider'],
+      [data-type='text']
+    ) {
+    justify-items: stretch;
+  }
+
+  /* ── Elements ──────────────────────────────────────────────────────── */
+  .hx-custom .custom__heading {
+    margin: 0;
+    max-width: var(--title-measure);
+    color: var(--color-2);
+  }
+  .hx-custom .custom__heading[data-heading-size='small'] {
+    max-width: none;
+  }
+  .hx-custom .custom__heading[data-colour='blue'] {
+    color: var(--color-3);
+  }
+  .hx-custom .custom__heading[data-colour='deep'] {
+    color: var(--color-7);
+  }
+  .hx-custom .custom__heading[data-colour='muted'] {
+    color: var(--color-9);
+  }
+  .hx-custom .custom__eyebrow {
+    margin: 0;
+    color: var(--color-9);
+  }
+  .hx-custom .custom__text {
+    justify-self: var(--el-align);
+    max-width: 42rem;
+  }
+
+  .hx-custom .custom__image {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+  }
+  .hx-custom .custom__image[data-ratio]:not([data-ratio='auto']) .custom__shard {
+    aspect-ratio: var(--custom-ratio);
+  }
+  .hx-custom .custom__image[data-ratio]:not([data-ratio='auto']) .m-shard__img {
+    height: 100%;
+  }
+  .hx-custom .custom__image .m-shard__img {
+    object-position: var(--custom-fx, 50%) var(--custom-fy, 50%);
+  }
+  .hx-custom .custom__image-link {
+    display: block;
+  }
+  .hx-custom .custom__image-link:focus-visible {
+    outline: 2px solid var(--color-3);
+    outline-offset: 4px;
+  }
+  .hx-custom .custom__caption {
+    color: var(--color-9);
+  }
+  .m-shard[data-cut='none'] {
+    clip-path: none;
+  }
+
+  .hx-custom .custom__list {
+    display: grid;
+    gap: 0.55em;
+    margin: 0;
+    padding-left: 1.3em;
+  }
+  .hx-custom .custom__list[data-style='bullet'] {
+    list-style: square;
+  }
+  .hx-custom .custom__list[data-style='number'] {
+    list-style: decimal;
+  }
+  .hx-custom .custom__list[data-style='check'] {
+    padding-left: 0;
+    list-style: none;
+  }
+  .hx-custom .custom__list[data-style='check'] li {
+    position: relative;
+    padding-left: 1.6em;
+  }
+  .hx-custom .custom__list[data-style='check'] li::before {
+    content: '';
+    position: absolute;
+    left: 0.15em;
+    top: 0.42em;
+    width: 0.55em;
+    height: 0.3em;
+    border-left: 2px solid var(--color-3);
+    border-bottom: 2px solid var(--color-3);
+    rotate: -45deg;
+  }
+  .hx-custom .custom__list li::marker {
+    color: var(--color-7);
+  }
+
+  .hx-custom .custom__stat {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+  }
+  .hx-custom .custom__stat-value {
+    font-family: var(--font-1);
+    font-size: clamp(38px, 4.6vw, 68px);
+    font-weight: 300;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    font-variation-settings: 'opsz' 60;
+    color: var(--color-7);
+  }
+  .hx-custom .custom__stat-label {
+    color: var(--color-9);
+  }
+
+  .hx-custom .custom__quote {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding-left: 20px;
+    border-left: 2px solid var(--color-3);
+  }
+  .hx-custom .custom__quote blockquote {
+    margin: 0;
+    font-family: var(--font-1);
+    font-size: var(--text-title);
+    font-weight: 320;
+    line-height: 1.2;
+  }
+  .hx-custom .custom__quote p {
+    margin: 0;
+  }
+  .hx-custom .custom__quote figcaption {
+    color: var(--color-9);
+  }
+
+  .hx-custom .custom__frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: var(--color-5);
+  }
+  .hx-custom .custom__frame[data-kind='embed'] {
+    aspect-ratio: auto;
+    height: 420px;
+    background: transparent;
+  }
+  .hx-custom .custom__frame[data-height='short'] {
+    height: 280px;
+  }
+  .hx-custom .custom__frame[data-height='tall'] {
+    height: 680px;
+  }
+  .hx-custom .custom__frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  /* The paper arrow: right, or down (rotated in a sized box, like the page heads). */
+  .hx-custom .custom__arrow {
+    --arrow-length: clamp(140px, 18vw, 260px);
+    position: relative;
+  }
+  .hx-custom .custom__arrow[data-length='short'] {
+    --arrow-length: clamp(90px, 10vw, 150px);
+  }
+  .hx-custom .custom__arrow[data-length='long'] {
+    --arrow-length: clamp(220px, 30vw, 440px);
+  }
+  .hx-custom .custom__arrow[data-direction='right'] .custom__arrow-art {
+    width: var(--arrow-length);
+    height: clamp(36px, 4vw, 60px);
+  }
+  .hx-custom .custom__arrow[data-direction='down'] {
+    width: clamp(40px, 4.4vw, 64px);
+    height: var(--arrow-length);
+    container-type: size;
+  }
+  .hx-custom .custom__arrow[data-direction='down'] .custom__arrow-art {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 100cqh;
+    height: min(100cqw, 34cqh);
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  .hx-custom .custom__rule {
+    width: 100%;
+    height: 1px;
+    margin: 0;
+    border: 0;
+    background: color-mix(in srgb, var(--color-2) 30%, transparent);
+  }
+  .hx-custom .custom__spacer {
+    height: 24px;
+  }
+  .hx-custom .custom__spacer[data-size='s'] {
+    height: 8px;
+  }
+  .hx-custom .custom__spacer[data-size='l'] {
+    height: 56px;
+  }
+  .hx-custom .custom__spacer[data-size='xl'] {
+    height: 104px;
+  }
+
+  .hx-custom .custom__cards {
+    display: grid;
+    grid-template-columns: repeat(var(--cards, 3), minmax(0, 1fr));
+    gap: var(--custom-gap);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-custom .custom__cards[data-columns='2'] {
+    --cards: 2;
+  }
+  .hx-custom .custom__cards[data-columns='4'] {
+    --cards: 4;
+  }
+  .hx-custom .custom__card {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: 12px;
+  }
+  .hx-custom .custom__card-photo {
+    aspect-ratio: 4 / 3;
+  }
+  .hx-custom .custom__card-photo .m-shard__img {
+    height: 100%;
+  }
+  .hx-custom .custom__card-title {
+    margin: 0;
+  }
+  .hx-custom .custom__card-text {
+    margin: 0;
+    color: var(--color-9);
+  }
+  .hx-custom .custom__card-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  /* The whole card is the link (its title link's hit area covers it). */
+  .hx-custom .custom__card-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .hx-custom .custom__card:has(.custom__card-link:is(:hover, :focus-visible)) .custom__card-title {
+    color: var(--color-7);
+  }
+  .hx-custom .custom__card:has(.custom__card-link:focus-visible) {
+    outline: 2px solid var(--color-3);
+    outline-offset: 6px;
+  }
+  .hx-custom .custom__card-link:focus-visible {
+    outline: none;
+  }
+
+  /* ── Navy and photo sheets: light type and light buttons ───────────── */
+  .hx-sheet:is([data-tone='navy'], [data-tone='photo']) {
+    --sheet-bg: var(--color-5);
+  }
+  .hx-custom[data-dark] {
+    overflow: hidden;
+    color: var(--color-1);
+  }
+  .hx-custom[data-dark] :is(.custom__heading, .custom__stat-value) {
+    color: var(--color-1);
+  }
+  .hx-custom[data-dark] .custom__heading[data-colour='blue'] {
+    color: var(--color-4);
+  }
+  .hx-custom[data-dark]
+    :is(
+      .custom__eyebrow,
+      .custom__caption,
+      .custom__stat-label,
+      .custom__card-text,
+      .custom__quote figcaption
+    ),
+  .hx-custom[data-dark] .custom__heading[data-colour='muted'] {
+    color: rgb(240 240 240 / 0.72);
+  }
+  .hx-custom[data-dark] .custom__rule {
+    background: rgb(240 240 240 / 0.3);
+  }
+  .hx-custom[data-dark] .m-btn {
+    border-color: var(--color-1);
+    background: var(--color-1);
+    color: var(--color-2);
+  }
+  .hx-custom[data-dark] .m-btn-2 {
+    border-color: rgb(240 240 240 / 0.75);
+    color: var(--color-1);
+  }
+  .hx-custom[data-dark] .hx-prose {
+    color: var(--color-1);
+  }
+  .hx-custom .custom__backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+  .hx-custom .custom__backdrop-img {
+    object-fit: cover;
+  }
+  .hx-custom .custom__backdrop-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgb(11 28 46 / 0.9), rgb(11 28 46 / 0.55));
+  }
+
+  /* In the admin's draft preview: the parts outline on hover and when picked (edit-bridge.tsx). */
+  [data-edit-bridge] .hx-custom [data-edit-id]:not(.hx-custom) {
+    cursor: pointer;
+  }
+  [data-edit-bridge]
+    .hx-custom
+    [data-edit-id]:not(.hx-custom):hover:not(:has([data-edit-id]:hover)) {
+    outline: 1px dashed var(--color-3);
+    outline-offset: 4px;
+  }
+  [data-edit-bridge] .hx-custom [data-edit-active] {
+    outline: 2px solid var(--color-3);
+    outline-offset: 4px;
+  }
+  /* Pick mode (the preview tab's "Pick"): any section outlines on hover; a click opens it. */
+  [data-edit-bridge][data-preview-pick] main [data-8b-section] {
+    cursor: pointer;
+  }
+  [data-edit-bridge][data-preview-pick]
+    main:not(:has([data-edit-section]))
+    [data-8b-section]:hover:not(:has([data-8b-section]:hover)) {
+    outline: 2px dashed var(--color-3);
+    outline-offset: -2px;
+  }
+  /*
+    The live preview marks every section (data-edit-section, data-edit-label): in pick mode the
+    one under the pointer is outlined dashed and named; the visual editor's selection
+    (data-edit-selected) is outlined solid and named. The jump-nav's wrapper lays out no box of
+    its own (parts.css), so it is never the name's containing block.
+  */
+  [data-edit-bridge] main [data-edit-section]:not(:has(> .hx-jumpnav)) {
+    position: relative;
+  }
+  [data-edit-bridge][data-preview-pick] main [data-edit-section] {
+    cursor: pointer;
+  }
+  [data-edit-bridge][data-preview-pick]
+    main
+    [data-edit-section]:hover:not(:has([data-edit-section]:hover)) {
+    outline: 2px dashed var(--color-3);
+    outline-offset: -2px;
+  }
+  [data-edit-bridge] main [data-edit-section][data-edit-selected] {
+    outline: 2px solid var(--color-3);
+    outline-offset: -2px;
+  }
+  [data-edit-bridge] main [data-edit-section][data-edit-selected]::before,
+  [data-edit-bridge][data-preview-pick]
+    main
+    [data-edit-section]:hover:not(:has([data-edit-section]:hover))::before {
+    content: attr(data-edit-label);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 60;
+    padding: 4px 9px;
+    background: var(--color-3);
+    color: #fff;
+    font-family: var(--font-2), system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    pointer-events: none;
+  }
+
+  /* ── Phones and tablets ────────────────────────────────────────────── */
+  @media (max-width: 960px) {
+    .hx-custom .custom__row[data-layout='1-1-1-1'] {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .hx-custom .custom__cards[data-columns='4'] {
+      --cards: 2;
+    }
+  }
+  @media (max-width: 760px) {
+    /* After the layouts, so one column wins at the same specificity. */
+    .hx-custom .custom__row[data-layout] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-custom .custom__row[data-phone-order='reverse'] {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+    .hx-custom .custom__cards {
+      --cards: 1;
+    }
+    .hx-custom .custom__cards[data-columns] {
+      --cards: 1;
+    }
+    .hx-custom .custom__el[data-hide='phone'] {
+      display: none;
+    }
+    .hx-custom .custom__frame[data-kind='embed'] {
+      height: 480px;
+    }
+  }
+  @media (min-width: 761px) {
+    .hx-custom .custom__el[data-hide='desktop'] {
+      display: none;
+    }
+  }
+}
+
+/* Entrance motion, as each element scrolls in (only when the site's motion is on). */
+@layer scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      [data-8b-live] .hx-custom .custom__el:not([data-motion='none']) {
+        animation: custom-fade linear both;
+        animation-timeline: view();
+        /* Done once the element's top is 240px in: tall elements (a column of cards) are never
+           left half-faded while they are read. */
+        animation-range: entry 0% entry 240px;
+      }
+      [data-8b-live] .hx-custom .custom__el[data-motion='rise'] {
+        animation-name: custom-rise;
+      }
+      [data-8b-live] .hx-custom .custom__el[data-motion='slide'] {
+        animation-name: custom-slide;
+      }
+      [data-8b-live] .hx-custom .custom__el[data-motion='reveal'] {
+        animation-name: custom-reveal;
+      }
+    }
+  }
+  @keyframes custom-fade {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes custom-rise {
+    from {
+      opacity: 0;
+      translate: 0 32px;
+    }
+  }
+  @keyframes custom-slide {
+    from {
+      opacity: 0;
+      translate: 48px 0;
+    }
+  }
+  @keyframes custom-reveal {
+    from {
+      clip-path: inset(0 0 100% 0);
+    }
+    to {
+      clip-path: inset(0 0 0 0);
+    }
+  }
+}

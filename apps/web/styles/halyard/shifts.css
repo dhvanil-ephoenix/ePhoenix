@@ -1,0 +1,266 @@
+/* Halyard (8B, MIT; notice in styles/tokens.css): the shifts section and its scroll scene. #shifts is .hx-shifts; svh gaps are clamped. */
+
+@layer sections {
+  .hx-shifts {
+    padding: clamp(74px, 16svh, 120px) var(--space-1) clamp(64px, 14svh, 112px);
+  }
+  .hx-shifts .shifts__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start; /* ePhoenix: the title starts level with the text beside it. */
+    gap: 24px 5vw;
+    margin-bottom: clamp(37px, 8svh, 64px);
+  }
+  .hx-shifts .shifts__head h2 {
+    max-width: var(--title-measure);
+  }
+  .hx-shifts .shifts__lead {
+    max-width: 30rem;
+  }
+  .hx-shifts .shifts__list {
+    list-style: none;
+    padding: 0;
+  }
+  .hx-shifts .shifts__row {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(76px, 9vw, 136px) minmax(0, 1fr);
+    align-items: center;
+    gap: 10px 3vw;
+    padding: 36px 0 30px;
+  }
+  .hx-shifts .shifts__row .m-rule {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+  .hx-shifts .shifts__from {
+    color: var(--color-9);
+  }
+  .hx-shifts .shifts__word {
+    position: relative;
+    display: inline-block;
+  }
+  .hx-shifts .shifts__tape {
+    position: absolute;
+    left: -5%;
+    right: -5%;
+    top: 46%;
+    height: 0.13em;
+    background: var(--color-3);
+    transform: rotate(-2.2deg);
+    transform-origin: 0 50%;
+    clip-path: polygon(0 24%, 5% 0, 96% 12%, 100% 64%, 95% 100%, 3% 84%);
+  }
+  .hx-shifts .shifts__arrow {
+    width: 100%;
+    height: clamp(30px, 3.3vw, 50px);
+  }
+  .hx-shifts .shifts__note {
+    grid-column: 3;
+    max-width: 30rem;
+    color: var(--color-9);
+  }
+  @media (max-width: 760px) {
+    .hx-shifts .shifts__head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-shifts .shifts__row {
+      grid-template-columns: 58px minmax(0, 1fr);
+      gap: 10px 14px;
+      padding: 26px 0 24px;
+    }
+    .hx-shifts .shifts__from {
+      grid-column: 1 / -1;
+    }
+    .hx-shifts .shifts__arrow {
+      grid-column: 1;
+      height: 24px;
+    }
+    .hx-shifts .shifts__to {
+      grid-column: 2;
+    }
+    .hx-shifts .shifts__note {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+@layer scenes {
+  [data-8b-live] {
+    --ease-power2-inout: linear(
+      0,
+      0.0001,
+      0.0005,
+      0.0017,
+      0.004,
+      0.0078,
+      0.0135,
+      0.0214,
+      0.032,
+      0.0456,
+      0.0625,
+      0.0832,
+      0.108,
+      0.1373,
+      0.1715,
+      0.2109,
+      0.256,
+      0.3071,
+      0.3645,
+      0.4287,
+      0.5,
+      0.5713,
+      0.6355,
+      0.6929,
+      0.744,
+      0.7891,
+      0.8285,
+      0.8627,
+      0.892,
+      0.9168,
+      0.9375,
+      0.9544,
+      0.968,
+      0.9786,
+      0.9865,
+      0.9922,
+      0.996,
+      0.9983,
+      0.9995,
+      0.9999,
+      1
+    );
+    --ease-power3-out: linear(
+      0,
+      0.0963,
+      0.1855,
+      0.2679,
+      0.3439,
+      0.4138,
+      0.478,
+      0.5367,
+      0.5904,
+      0.6392,
+      0.6836,
+      0.7237,
+      0.7599,
+      0.7924,
+      0.8215,
+      0.8474,
+      0.8704,
+      0.8907,
+      0.9085,
+      0.924,
+      0.9375,
+      0.9491,
+      0.959,
+      0.9674,
+      0.9744,
+      0.9802,
+      0.985,
+      0.9888,
+      0.9919,
+      0.9943,
+      0.9961,
+      0.9974,
+      0.9984,
+      0.9991,
+      0.9995,
+      0.9998,
+      0.9999,
+      1,
+      1,
+      1,
+      1
+    );
+  }
+  [data-8b-live] .hx-shifts .shifts__list > li {
+    view-timeline: --shifts-item block;
+    view-timeline-inset: 0;
+  }
+  [data-8b-live] .hx-shifts .shifts__list > li > .shifts__from > .shifts__word > .shifts__tape {
+    animation-name: shifts-span-shifts-tape-scale;
+    animation-timeline: --shifts-item;
+    animation-range: cover 10vh cover 37.7895vh;
+    animation-timing-function: var(--ease-power2-inout);
+    animation-fill-mode: both;
+    transform: none;
+    rotate: -2.2deg;
+  }
+  [data-8b-live] .hx-shifts .shifts__list > li > .m-arrow {
+    animation-timeline: --shifts-item;
+    animation-range: cover 25.1579vh cover 50.4211vh;
+    animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1), var(--ease-power3-out);
+    animation-fill-mode: both;
+    transform: none;
+    transform-origin: 0% 50%;
+  }
+  [data-8b-live] .hx-shifts .shifts__list > li > .shifts__to {
+    animation-name: shifts-p-m-text-5-translate, shifts-p-m-text-5-opacity;
+    animation-timeline: --shifts-item;
+    animation-range: cover 35.2632vh cover 58vh;
+    animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
+    animation-fill-mode: both;
+    transform: none;
+  }
+  @keyframes shifts-span-shifts-tape-scale {
+    0% {
+      scale: 0 1;
+    }
+    100% {
+      scale: 1;
+    }
+  }
+  @keyframes shifts-span-m-arrow-translate-d {
+    0% {
+      translate: -59.902% 0px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes shifts-span-m-arrow-translate-m {
+    0% {
+      translate: -34.8px 0px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes shifts-span-m-arrow-scale {
+    0% {
+      scale: 0.2 1;
+    }
+    100% {
+      scale: 1;
+    }
+  }
+  @keyframes shifts-p-m-text-5-translate {
+    0% {
+      translate: 56px 0px;
+    }
+    100% {
+      translate: 0px 0px;
+    }
+  }
+  @keyframes shifts-p-m-text-5-opacity {
+    0% {
+      opacity: 0.15;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  @media (min-width: 761px) {
+    [data-8b-live] .hx-shifts .shifts__list > li > .m-arrow {
+      animation-name: shifts-span-m-arrow-translate-d, shifts-span-m-arrow-scale;
+    }
+  }
+  @media (max-width: 760px) {
+    [data-8b-live] .hx-shifts .shifts__list > li > .m-arrow {
+      animation-name: shifts-span-m-arrow-translate-m, shifts-span-m-arrow-scale;
+    }
+  }
+}

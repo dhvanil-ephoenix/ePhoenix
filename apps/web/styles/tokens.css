@@ -1,0 +1,92 @@
+/*
+  Design tokens for the public site.
+
+  Design system: "Halyard", the marketing agency website template by 8B
+  (https://github.com/8bsite/marketing-agency-website-template, native build): its "tokens" part,
+  with the four brand colours fed from site settings and the fonts self-hosted (lib/fonts.ts).
+
+  MIT License
+
+  Copyright (c) 2026 8B (https://8b.com)
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+*/
+
+/*
+  Cascade order: tokens, then the base atoms, then the sections and their scroll scenes.
+*/
+@layer tokens, base, atoms, layout, sections, scenes, choices;
+
+@layer tokens {
+  :root {
+    /*
+      Brand colours: the single place for them. site_settings.theme overrides these four on <html>
+      (app/layout.tsx). The defaults are ePhoenix's logo colours: the blue of its X (#0a7dd1, the
+      mean of the logo's gradient) and a cool charcoal close to its wordmark.
+    */
+    --color-primary: #0a7dd1; /* logo blue: the arrow, sessions sheet, tape, link sweep, duotone */
+    --color-secondary: #5d5d62; /* caption grey: secondary text, notes, roles, old measures */
+    --color-dark: #1b1d21; /* ink: text, outlines, rules, the filled button */
+    --color-tint: #f0f0f0; /* cool grey ground, the scrolled nav bar, the phone menu */
+
+    /* Halyard's palette roles in the logo's blues. 1, 2, 3 and 9 follow the brand; the rest are papers. */
+    --color-1: var(--color-tint);
+    --color-2: var(--color-dark);
+    --color-3: var(--color-primary);
+    --color-4: #a9d4f5; /* sky paper: loose bits, grain over the sheet and the arrow */
+    --color-5: #0b1c2e; /* navy paper: dark bits, the ground behind photos */
+    --color-6: #4f6f8c; /* steel pieces inside the arrow and the dark bits */
+    --color-7: #0d5aa6; /* deep blue: the pills, the nav call to action, text on hover (AA on 1 and 10) */
+    --color-8: #ffffff; /* text on the pills */
+    --color-9: var(--color-secondary);
+    --color-10: #f8f9fa; /* plate: caption plates, session strips, the cover, form fields */
+    --color-error: #c62f37; /* form errors only: never the brand colour */
+
+    --font-1: var(--font-serif), 'Source Serif 4 Fallback', Georgia, serif;
+    --font-2: var(--font-sans), 'Geist Fallback', Arial, sans-serif;
+    --radius-1: 999px;
+    --shadow-1: 0 40px 70px -40px color-mix(in srgb, var(--color-2) 45%, transparent);
+    --space-1: clamp(20px, 3.6vw, 56px);
+
+    /*
+      ePhoenix: one vertical rhythm for the sections Halyard has no original for, on the same scale
+      as its own (12–16svh), bounded so tall screens get no oversized gaps.
+    */
+    --pad-top: clamp(64px, 14svh, 112px);
+    --pad-bottom: clamp(55px, 12svh, 96px);
+    --head-gap: clamp(28px, 6svh, 48px);
+
+    /*
+      ePhoenix type scale: every size a section uses comes from here, so the whole site's type can
+      be tuned in one place. About 20% under Halyard's sizes as first capped (display 80, heading
+      56, title 32, lead 24, body 18). The HTML stays the same: h1/h2/h3 keep their tags and only
+      their size changes.
+    */
+    --text-display: clamp(34px, 4.4vw, 64px); /* the hero headline */
+    --text-page: clamp(30px, 3.6vw, 52px); /* an inner page's h1 */
+    --text-heading: clamp(28px, 3.1vw, 44px); /* a section heading */
+    --text-title: clamp(20px, 1.7vw, 26px); /* a card or item title */
+    --text-feature: clamp(22px, 2.1vw, 32px); /* a pull quote, a call to action's title */
+    --text-stack: clamp(16px, 1.5vw, 22px); /* the thin uppercase stacks */
+    --text-lead: clamp(17px, 0.6vw + 11px, 20px); /* the line under a heading */
+    --text-body: clamp(15px, 0.25vw + 12.5px, 17px); /* running text */
+    /* How long a heading may run before it wraps: one width for every section and page title. */
+    --title-measure: 34ch;
+  }
+}

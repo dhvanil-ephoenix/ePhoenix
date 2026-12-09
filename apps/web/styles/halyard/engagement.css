@@ -1,0 +1,181 @@
+/*
+  Ways to work with us (components/halyard/engagement.tsx): a card per way of working, side by
+  side and level, the button pinned to each card's foot. The recommended card swaps the palette's
+  ground and ink roles (as the dark sheet does), so its text, rules and button turn over with it,
+  and it sits raised. Hover lifts a card and draws its top rule in the logo blue. Two to a row
+  below 1024px, one below 700px.
+*/
+@layer sections {
+  .hx-engage {
+    --engage-ink: var(--color-2);
+    --engage-ground: var(--color-1);
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+  .hx-engage .engage__list {
+    display: grid;
+    grid-template-columns: repeat(var(--engage-count, 3), minmax(0, 1fr));
+    align-items: stretch;
+    gap: clamp(12px, 1.6vw, 24px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-engage .engage__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+    padding: clamp(24px, 2.6vw, 40px);
+    border: 1px solid color-mix(in srgb, var(--color-2) 12%, transparent);
+    background: var(--color-10);
+    color: var(--color-2);
+    transition:
+      translate 0.5s cubic-bezier(0.2, 0.7, 0.1, 1),
+      box-shadow 0.5s ease;
+  }
+  .hx-engage .engage__card::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    right: -1px;
+    left: -1px;
+    height: 3px;
+    background: var(--color-3);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.6s cubic-bezier(0.7, 0, 0.2, 1);
+  }
+  .hx-engage .engage__card:focus-within::before {
+    transform: none;
+  }
+  @media (hover: hover) {
+    .hx-engage .engage__card:hover {
+      translate: 0 -6px;
+      box-shadow: 0 30px 60px -36px rgb(0 0 0 / 0.35);
+    }
+    .hx-engage .engage__card:hover::before {
+      transform: none;
+    }
+  }
+
+  .hx-engage .engage__num {
+    color: var(--color-9);
+    font-family: var(--font-2);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.12em;
+  }
+  .hx-engage .engage__name {
+    margin: 0;
+  }
+  .hx-engage .engage__card[data-recommended] .engage__name {
+    padding-right: 7.5rem;
+  }
+  .hx-engage .engage__badge {
+    position: absolute;
+    top: clamp(20px, 2.2vw, 32px);
+    right: clamp(20px, 2.2vw, 32px);
+    margin: 0;
+    padding: 7px 12px;
+    border-radius: var(--radius-1);
+    background: var(--color-4);
+    color: var(--color-5);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .hx-engage .engage__tagline {
+    margin: 0;
+    color: var(--color-9);
+  }
+  .hx-engage .engage__best {
+    display: grid;
+    gap: 4px;
+    margin: 0;
+    padding-top: 14px;
+    border-top: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent);
+  }
+  .hx-engage .engage__label {
+    color: var(--color-9);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* What it includes: a checked list. */
+  .hx-engage .engage__points {
+    display: grid;
+    gap: 10px;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .hx-engage .engage__points li {
+    position: relative;
+    padding-left: 30px;
+  }
+  .hx-engage .engage__points li::before {
+    content: '';
+    position: absolute;
+    top: 0.2em;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--engage-tick, var(--color-3)) 16%, transparent);
+  }
+  .hx-engage .engage__points li::after {
+    content: '';
+    position: absolute;
+    top: calc(0.2em + 4px);
+    left: 6.5px;
+    width: 5px;
+    height: 9px;
+    border: solid var(--engage-tick, var(--color-3));
+    border-width: 0 1.6px 1.6px 0;
+    rotate: 45deg;
+  }
+  .hx-engage .engage__action {
+    margin: auto 0 0;
+    padding-top: 12px;
+  }
+
+  /* The recommended card: ground and ink trade places, and it sits raised. */
+  .hx-engage .engage__card[data-recommended] {
+    --color-1: var(--engage-ink);
+    --color-2: var(--engage-ground);
+    --color-9: color-mix(in srgb, var(--engage-ground) 74%, transparent);
+    --color-10: var(--engage-ink);
+    --engage-tick: var(--color-4);
+    border-color: var(--engage-ink);
+    background: var(--engage-ink);
+    color: var(--engage-ground);
+    box-shadow: 0 40px 80px -48px rgb(0 0 0 / 0.55);
+  }
+  @media (min-width: 1024px) {
+    .hx-engage .engage__card[data-recommended] {
+      translate: 0 -12px;
+    }
+  }
+  @media (min-width: 1024px) and (hover: hover) {
+    .hx-engage .engage__card[data-recommended]:hover {
+      translate: 0 -18px;
+    }
+  }
+
+  @media (max-width: 1023.98px) {
+    .hx-engage .engage__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 699.98px) {
+    .hx-engage .engage__list {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hx-engage .engage__card,
+    .hx-engage .engage__card::before {
+      transition: none;
+    }
+  }
+}

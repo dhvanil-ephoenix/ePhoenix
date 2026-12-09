@@ -1,0 +1,77 @@
+{
+  "$comment": "Content the extractor cannot read from the live HTML, plus the import's content decisions. Values marked 'live' come from the live site 1:1 (its JS bundle or visible text); 'decision' entries are this import's choices, all editable in the admin afterwards.",
+  "stats": [
+    { "value": "7+", "label": "Years of agency experience" },
+    { "value": "100+", "label": "Successfully projects done" },
+    { "value": "10+", "label": "AI solutions implemented" },
+    { "value": "90+", "label": "Clients satisfied & retention" }
+  ],
+  "team": [
+    {
+      "name": "Hardik Ramoliya",
+      "role": "CEO & Founder",
+      "linkedin": "https://www.linkedin.com/in/rhardik/"
+    },
+    {
+      "name": "Pinal Ramoliya",
+      "role": "Chief Technology Officer",
+      "linkedin": "https://www.linkedin.com/in/pinal-kothiya-a6b61014a/"
+    },
+    { "name": "Bharat Bhimani", "role": "Project Manager / BA", "linkedin": null },
+    { "name": "Dhvanil Pansuriya", "role": "Technical Lead", "linkedin": null }
+  ],
+  "hero": {
+    "$comment": "decision: messages are neutral claims taken from live copy (meta description and counters), max 48 chars.",
+    "headline": "Empowering your digital journey",
+    "subline": "Where innovation meets excellence. Transform your business with top-tier mobile apps, websites and marketing strategies.",
+    "highlight": "Where Innovation Meets Excellence",
+    "primaryCta": { "label": "Let's Work Together", "href": "/contact" },
+    "secondaryCta": { "label": "Explore Services", "href": "/services" },
+    "messages": [
+      "MVPs shipped in 8–12 weeks",
+      "100+ projects delivered",
+      "10+ AI solutions in production"
+    ],
+    "proof": [
+      { "icon": "check", "text": "7+ years of agency experience" },
+      { "icon": "check", "text": "90+ clients satisfied & retained" }
+    ],
+    "image": "generated/hero-engineering-team.png",
+    "imageAlt": "Software engineers reviewing a data dashboard together in a studio office at dusk"
+  },
+  "aboutSoftwareCards": {
+    "$comment": "decision: the live intro for this block is lorem ipsum, so it is dropped; each card links to its service page and uses that page's meta description.",
+    "Software Development": "/services",
+    "MVP Development Services": "/services/mvp-development-services",
+    "Web Application Development": "/services/web-application-development",
+    "Mobile Application Development": "/services/mobile-application-development",
+    "Legacy System Modernization": "/services/legacy-system-modernization",
+    "Custom Integration Solutions": "/services/custom-integration-solutions"
+  },
+  "leadForm": {
+    "heading": "Let's Work Together",
+    "intro": "Great! We're excited to hear from you and let's start something special together",
+    "submitLabel": "Send Message",
+    "successMessage": "Thanks for reaching out. We'll get back to you within 24 hours."
+  },
+  "selectors": {
+    "$comment": "Headings (as they appear on the live site) used to find each source section.",
+    "homeWhy": "Why Choose ePhoenix for Your Digital Transformation?",
+    "homeStatsHeading": "Why Choose ePhoenix",
+    "homeExpertise": "Our Expertise, Your Advantage",
+    "testimonials": "What Our Clients Say",
+    "faq": "Have any Question?",
+    "logoWall": "Trusted by Teams Around the World",
+    "aboutStory": "Reliable IT Support & Innovative Digital Solutions",
+    "aboutValues": "Our Core Values",
+    "aboutMission": "Our Mission",
+    "aboutVision": "Our Vision",
+    "aboutTeam": "Meet the creative minds behind our success",
+    "aboutSoftware": "Types of Custom Software We Develop",
+    "clientsOutcomes": "Outcomes We've Engineered for Our Clients",
+    "clientsIndustries": "Across Every Industry That Matters",
+    "clientsCta": "Ready to Build Something Great"
+  },
+  "statsUsedOn": ["/", "/about"],
+  "knownBrokenMedia": ["/images/industries/security/solutions/threat-detection.webp"]
+}

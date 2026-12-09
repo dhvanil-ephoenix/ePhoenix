@@ -1,0 +1,362 @@
+/*
+  The tabs, accordion and comparison blocks (components/halyard/panels.tsx) and the jump-nav rail
+  layout (components/blocks/page-sections.tsx), in the theme's language: the section head, 1px
+  rules, the display serif, torn shards and the logo blue for what stands out.
+*/
+
+@layer sections {
+  .hx-tabsblock,
+  .hx-stack,
+  .hx-accordion,
+  .hx-compare {
+    padding: var(--sec-top) var(--space-1) var(--sec-bottom);
+  }
+
+  /* ── Tabs ───────────────────────────────────────────────────────────── */
+  .hx-tabsblock .tabsblock__panel {
+    display: grid;
+    gap: 24px clamp(20px, 3vw, 48px);
+    align-items: start;
+  }
+  .hx-tabsblock .tabsblock__panel--media {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  .hx-tabsblock .tabsblock__copy {
+    display: grid;
+    gap: 16px;
+  }
+  .hx-tabsblock .tabsblock__photo {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  @media (max-width: 760px) {
+    .hx-tabsblock .tabsblock__panel--media {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  /*
+    ── Stacked cards (tabs, stack layout) ──────────────────────────────
+    Each item is a large plate: the copy on the left, the photo on the right. On wide, tall enough
+    screens every card sticks a little lower than the one before (--stack-i), so each one slides
+    up over the last and the edges of the earlier ones show above it, like a stack.
+  */
+  .hx-stack .stack__list {
+    --stack-top: calc(var(--nav-clear, 92px) + 8px);
+    --stack-step: 14px;
+    display: grid;
+    gap: clamp(16px, 2.4vw, 28px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  /*
+    ePhoenix: each card has the theme's cut corners (pages.css .hx-sheet), drawn on layers behind
+    its content: ::before is the hairline's colour, ::after the plate 1px inside it, so the
+    hairline follows the diagonals too. The shadow is a drop shadow, so it follows the cut shape.
+  */
+  .hx-stack .stack__card {
+    --card-cut: 22px;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    gap: clamp(24px, 3vw, 48px);
+    align-items: center;
+    padding: clamp(24px, 3vw, 48px);
+    filter: drop-shadow(0 -6px 14px rgb(0 0 0 / 0.07));
+  }
+  .hx-stack .stack__card::before,
+  .hx-stack .stack__card::after {
+    --cut: var(--card-cut);
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: color-mix(in srgb, var(--color-2) 10%, var(--color-10));
+    clip-path: polygon(
+      var(--cut) 0,
+      calc(100% - var(--cut)) 0,
+      100% var(--cut),
+      100% calc(100% - var(--cut)),
+      calc(100% - var(--cut)) 100%,
+      var(--cut) 100%,
+      0 calc(100% - var(--cut)),
+      0 var(--cut)
+    );
+    pointer-events: none;
+  }
+  /* 1px in on every side, the diagonals included (a 1px inset shortens each cut by 2 - √2). */
+  .hx-stack .stack__card::after {
+    --cut: calc(var(--card-cut) - 0.59px);
+    inset: 1px;
+    background: var(--color-10);
+  }
+  @media (max-width: 960px) {
+    .hx-stack .stack__card {
+      --card-cut: 14px;
+    }
+  }
+  .hx-stack .stack__card--media {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
+  .hx-stack .stack__copy {
+    display: grid;
+    align-content: start;
+    gap: 16px;
+  }
+  .hx-stack .stack__mark {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+  }
+  .hx-stack .stack__icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+  }
+  .hx-stack .stack__num {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    background: color-mix(in srgb, var(--color-7) 12%, transparent);
+    color: var(--color-7);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+  .hx-stack .stack__label {
+    color: var(--color-9);
+  }
+  .hx-stack .stack__title {
+    margin: 0;
+  }
+  /* A numbered list in the text reads as ruled 01–04 rows. */
+  .hx-stack .stack__body ol {
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: stack-row;
+  }
+  .hx-stack .stack__body ol > li {
+    display: grid;
+    grid-template-columns: 3.2ch minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px 0;
+    border-top: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent);
+    counter-increment: stack-row;
+  }
+  .hx-stack .stack__body ol > li::before {
+    content: counter(stack-row, decimal-leading-zero);
+    color: var(--color-7);
+    font-weight: 600;
+  }
+  .hx-stack .stack__action {
+    margin: 8px 0 0;
+  }
+  .hx-stack .stack__photo {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    aspect-ratio: 4 / 3;
+  }
+  @media (min-width: 961px) and (min-height: 720px) {
+    /*
+      ePhoenix: every card as tall as the tallest, so the stack only ever shows the earlier cards'
+      edges above the top one, never a taller card's bottom peeking out below it.
+    */
+    .hx-stack .stack__list {
+      grid-auto-rows: 1fr;
+    }
+    .hx-stack .stack__card {
+      position: sticky;
+      top: calc(var(--stack-top) + var(--stack-i, 0) * var(--stack-step));
+      min-height: min(560px, calc(100svh - var(--stack-top) - 6 * var(--stack-step) - 24px));
+    }
+  }
+  @media (max-width: 860px) {
+    .hx-stack .stack__card--media {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-stack .stack__photo {
+      order: -1;
+      min-height: 0;
+      aspect-ratio: 16 / 9;
+    }
+  }
+
+  /* ── Accordion ──────────────────────────────────────────────────────── */
+  .hx-accordion[data-layout='split'] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: 32px 5vw;
+    align-items: start;
+  }
+  .hx-accordion[data-layout='split'] .hx-head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-bottom: 0;
+  }
+  .hx-accordion .accordion__head {
+    display: grid;
+    gap: clamp(24px, 4svh, 36px);
+  }
+  .hx-accordion[data-layout='stacked'] .accordion__head {
+    margin-bottom: var(--head-gap);
+  }
+  .hx-accordion .accordion__photo {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .hx-accordion[data-layout='stacked'] .accordion__photo {
+    display: none;
+  }
+  @media (max-width: 860px) {
+    .hx-accordion[data-layout='split'] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hx-accordion .accordion__photo {
+      display: none;
+    }
+  }
+
+  /* ── Comparison ─────────────────────────────────────────────────────── */
+  .hx-compare .compare__frame {
+    overflow-x: auto;
+  }
+  .hx-compare .compare__table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  .hx-compare .compare__table :is(th, td) {
+    padding: 18px clamp(12px, 1.6vw, 24px);
+    border-bottom: 1px dashed color-mix(in srgb, var(--color-2) 28%, transparent);
+    text-align: start;
+    vertical-align: top;
+  }
+  .hx-compare .compare__table thead :is(th, td) {
+    border-bottom: 1px solid var(--color-2);
+  }
+  .hx-compare .compare__table thead th {
+    color: var(--color-9);
+  }
+  .hx-compare .compare__table tbody th {
+    width: 26%;
+    font-weight: inherit;
+  }
+  .hx-compare .compare__table :is(th, td):first-child {
+    padding-inline-start: 0;
+  }
+  .hx-compare .compare__table td {
+    color: var(--color-9);
+  }
+  .hx-compare .compare__table [data-highlight] {
+    background: color-mix(in srgb, var(--color-3) 8%, transparent);
+    color: var(--color-2);
+  }
+  .hx-compare .compare__table thead th[data-highlight] {
+    color: var(--color-7);
+    box-shadow: inset 0 3px 0 var(--color-3);
+  }
+  /* Phones: each row a card, each option named beside its cell. */
+  @media (max-width: 700px) {
+    .hx-compare .compare__table,
+    .hx-compare .compare__table :is(tbody, tr, th, td) {
+      display: block;
+      width: auto;
+    }
+    .hx-compare .compare__table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .hx-compare .compare__table tr {
+      padding: 6px 0 14px;
+      border-top: 1px solid var(--color-2);
+    }
+    .hx-compare .compare__table :is(th, td) {
+      padding: 10px 0;
+      border: 0;
+    }
+    .hx-compare .compare__table td {
+      display: grid;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+      gap: 12px;
+    }
+    .hx-compare .compare__table td::before {
+      content: attr(data-label);
+      color: var(--color-9);
+      font-family: var(--font-2);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .hx-compare .compare__table td[data-highlight] {
+      padding-inline: 10px;
+    }
+  }
+
+  /* ── The jump-nav rail beside the sections after it ─────────────────── */
+  .hx-railed {
+    display: grid;
+    grid-template-columns: minmax(170px, 15rem) minmax(0, 1fr);
+    align-items: start;
+  }
+  .hx-railed .railed__nav {
+    align-self: stretch;
+    padding: 30px 6px 0 var(--space-1);
+  }
+  .hx-railed .railed__main {
+    min-width: 0;
+  }
+  /* Phones and narrow screens: the rail becomes a row of chips under the header. */
+  @media (max-width: 960px) {
+    .hx-railed {
+      display: block;
+    }
+    /* The nav sticks within the whole layout, not its own cell. */
+    .hx-railed .railed__nav {
+      display: contents;
+    }
+    .hx-railed .hx-jumpnav[data-layout='rail'] {
+      --jumpnav-top: var(--nav-bar);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 6px 6px 0;
+      padding: 8px var(--space-1);
+      background: var(--color-1);
+    }
+    body:has(.hx-nav[data-hidden]) .hx-railed .hx-jumpnav[data-layout='rail'] {
+      --jumpnav-top: 0px;
+    }
+    .hx-railed .hx-jumpnav[data-layout='rail'] :is(.jumpnav__label, .jumpnav__cta) {
+      display: none;
+    }
+    .hx-railed .hx-jumpnav[data-layout='rail'] .jumpnav__list {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      border: 0;
+      scrollbar-width: none;
+    }
+    .hx-railed .hx-jumpnav[data-layout='rail'] .jumpnav__link {
+      padding: 8px 14px;
+      border: 1px solid color-mix(in srgb, var(--color-2) 22%, transparent);
+      border-radius: var(--radius-1);
+      white-space: nowrap;
+    }
+    .hx-railed .hx-jumpnav[data-layout='rail'] .jumpnav__link[aria-current] {
+      border-color: var(--color-2);
+      background: var(--color-2);
+      color: var(--color-1);
+    }
+    .hx-railed .hx-jumpnav[data-layout='rail'] .jumpnav__link[aria-current]::before {
+      display: none;
+    }
+  }
+}
